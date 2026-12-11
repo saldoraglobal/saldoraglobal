@@ -1,2002 +1,616 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Saldora Global: an ocean-freight sales agency for US importers, booking through FMC-licensed partners, plus free import calculators, a free tariff consultation by email and tariff tools on the way." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230B1F3A'/%3E%3Cpath d='M50 56C43 44 46 31 50 27C54 31 57 44 50 56Z' fill='%23C9A227'/%3E%3Cpath d='M50 56C40 50 34 40 33 34C40 36 47 45 50 56Z' fill='%23C9A227'/%3E%3Cpath d='M50 56C60 50 66 40 67 34C60 36 53 45 50 56Z' fill='%23C9A227'/%3E%3Cpath d='M22 65q7 -4 14 0t14 0t14 0t14 0' stroke='%23C9A227' stroke-width='3' fill='none'/%3E%3Cpath d='M22 73q7 -4 14 0t14 0t14 0t14 0' stroke='%23C9A227' stroke-width='2.4' fill='none'/%3E%3C/svg%3E" />
-<link rel="canonical" href="https://saldoraglobal.com/" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Saldora Global" />
-<meta property="og:title" content="Saldora Global — Ocean Freight into the USA &amp; Importer Tariff Tools" />
-<meta property="og:description" content="Independent ocean-freight sales agency for US importers. Free import calculators and a free tariff consultation by email before you book." />
-<meta property="og:url" content="https://saldoraglobal.com/" />
-<meta property="og:image" content="https://saldoraglobal.com/assets/og-saldora.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
-<link rel="apple-touch-icon" href="assets/favicon-64.png" />
-<title>Saldora Global — Ocean Freight into the USA &amp; Importer Tariff Tools</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saldora Global — Importer of Record for the United States</title>
+<meta name="description" content="Saldora Global acts as your US Importer of Record. Foreign brands and exporters ship into the United States without a US entity — with entries filed by a licensed, CTPAT-validated customs broker.">
+<link rel="canonical" href="https://saldoraglobal.com/">
+<meta property="og:title" content="Saldora Global — Your Importer of Record in the USA">
+<meta property="og:description" content="US Importer of Record service for foreign brands, exporters and luxury goods. Ready for CBP's January 5, 2027 foreign-IOR rule.">
+<meta property="og:url" content="https://saldoraglobal.com/">
+<meta name="theme-color" content="#071528">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F3A'/%3E%3Ccircle cx='32' cy='28' r='12' fill='none' stroke='%23C9A227' stroke-width='4'/%3E%3Cpath d='M12 48q5-4 10 0t10 0t10 0t10 0' fill='none' stroke='%23C9A227' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy:#0B1F3A;
-    --navy-deep:#061426;
-    --navy-2:#10294d;
-    --gold:#C9A227;
-    --gold-soft:#E4CB6E;
-    --gold-dim:rgba(201,162,39,.35);
-    --ivory:#FBF8F1;
-    --paper:#FFFFFF;
-    --ink:#17222F;
-    --ink-soft:#4A5568;
-    --line:rgba(11,31,58,.12);
-    --card-bg:#FFFFFF;
-    --section-alt:#F3EEE1;
-    --header-bg:rgba(6,20,38,.82);
-    --shadow:0 18px 50px rgba(6,20,38,.14);
-    --radius:14px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --ivory:#0A1A30;
-      --paper:#0E2242;
-      --ink:#F2ECDC;
-      --ink-soft:#B9C2D4;
-      --line:rgba(251,248,241,.14);
-      --card-bg:#0E2242;
-      --section-alt:#08182E;
-      --shadow:0 18px 50px rgba(0,0,0,.45);
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto}
-    *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
-  }
-  body{
-    margin:0;
-    font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
-    background:var(--ivory);
-    color:var(--ink);
-    line-height:1.65;
-    font-size:16.5px;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3,.serif{font-family:"Spectral",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.15;margin:0}
-  p{margin:0}
-  a{color:inherit}
-  img{max-width:100%;display:block}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-  .gold{color:var(--gold)}
-  .label{
-    font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
-    color:var(--gold);display:flex;align-items:center;gap:12px;margin-bottom:16px;
-  }
-  .label::before{content:"";width:34px;height:1px;background:var(--gold)}
-  .label.center{justify-content:center}
-  .label.center::after{content:"";width:34px;height:1px;background:var(--gold)}
+:root{
+  --ink:#071528; --navy:#0B1F3A; --navy2:#12294A; --line:rgba(201,162,39,.22);
+  --gold:#C9A227; --gold2:#E9CF7A; --ivory:#FBF8F1; --sand:#F3EDE0; --mute:#5B6678; --white:#fff;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;
+  --r:18px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.eyebrow{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
+h2 em,h1 em{font-style:italic;color:var(--gold)}
+.lead{font-size:1.08rem;color:var(--mute);max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--ink);box-shadow:0 10px 30px -10px rgba(201,162,39,.7)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(201,162,39,.85)}
+.btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn .arr{transition:transform .35s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
 
-  /* ---------- Header ---------- */
-  header{
-    position:fixed;inset:0 0 auto 0;z-index:60;
-    background:var(--header-bg);
-    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-    border-bottom:1px solid rgba(201,162,39,.22);
-    transition:box-shadow .3s ease;
-  }
-  header.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.35)}
-  .nav{display:flex;align-items:center;gap:28px;height:74px}
-  .brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:#FBF8F1;flex:none}
-  .brand svg{width:46px;height:46px;flex:none}
-  .brand-name{font-family:"Spectral",serif;font-weight:700;font-size:1.12rem;letter-spacing:.24em;color:#FBF8F1;line-height:1}
-  .brand-sub{font-size:.58rem;font-weight:700;letter-spacing:.34em;color:var(--gold-soft);margin-top:5px;text-transform:uppercase}
-  .nav-links{display:flex;gap:30px;margin-left:auto;align-items:center}
-  .nav-links a{
-    color:rgba(251,248,241,.86);text-decoration:none;font-size:.86rem;font-weight:600;letter-spacing:.04em;
-  }
-  .nav-links a:hover{color:var(--gold-soft)}
-  .btn{
-    display:inline-flex;align-items:center;gap:9px;border-radius:999px;
-    padding:13px 26px;font-weight:700;font-size:.92rem;text-decoration:none;cursor:pointer;
-    border:1px solid transparent;transition:transform .18s ease, background .18s ease, color .18s ease;
-    font-family:inherit;
-  }
-  .btn:active{transform:translateY(1px)}
-  .btn-gold{background:var(--gold);color:#0B1F3A}
-  .btn-gold:hover{background:var(--gold-soft)}
-  .btn-ghost{background:transparent;color:#FBF8F1;border-color:rgba(251,248,241,.45)}
-  .btn-ghost:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
-  .btn-navy{background:var(--navy);color:#FBF8F1}
-  @media (prefers-color-scheme: dark){ .btn-navy{background:var(--gold);color:#0B1F3A} }
-  .btn-navy:hover{opacity:.92}
-  .btn-sm{padding:10px 20px;font-size:.84rem}
-  .menu-btn{
-    display:none;margin-left:auto;background:none;border:1px solid rgba(251,248,241,.35);
-    border-radius:10px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
-  }
-  .menu-btn span{display:block;width:20px;height:2px;background:#FBF8F1;position:relative}
-  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:#FBF8F1}
-  .menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
-  .mobile-menu{display:none;background:var(--navy-deep);border-top:1px solid rgba(201,162,39,.2);padding:10px 24px 22px}
-  .mobile-menu.open{display:block}
-  .mobile-menu a{display:block;color:#FBF8F1;text-decoration:none;padding:12px 0;font-weight:600;border-bottom:1px solid rgba(251,248,241,.08)}
-  .mobile-menu a:last-child{border-bottom:none}
-  @media (max-width:900px){
-    .nav-links{display:none}
-    .menu-btn{display:flex}
-  }
+/* rule bar */
+.rulebar{background:var(--gold);color:var(--ink);font-size:.86rem;font-weight:600;text-align:center;padding:.55rem 1rem}
+.rulebar a{text-decoration:underline;text-underline-offset:3px}
 
-  /* ---------- Hero ---------- */
-  .hero{
-    position:relative;background:var(--navy-deep);color:#FBF8F1;
-    padding:176px 0 96px;overflow:hidden;
-  }
-  .hero-bg{position:absolute;inset:0}
-  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
-  .hero-bg::after{
-    content:"";position:absolute;inset:0;
-    background:linear-gradient(100deg, rgba(6,20,38,.94) 22%, rgba(6,20,38,.78) 52%, rgba(6,20,38,.42) 100%),
-               linear-gradient(to top, rgba(6,20,38,.92), rgba(6,20,38,0) 46%);
-  }
-  .hero-inner{position:relative;z-index:2;max-width:720px}
-  .hero-eyebrow{
-    display:inline-flex;align-items:center;gap:10px;border:1px solid var(--gold-dim);
-    border-radius:999px;padding:7px 16px;font-size:.72rem;font-weight:800;
-    letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);
-    background:rgba(6,20,38,.45);margin-bottom:28px;
-  }
-  .hero h1{font-size:clamp(2.5rem,5.6vw,4.1rem);font-weight:600;letter-spacing:-.01em}
-  .hero h1 em{font-style:italic;color:var(--gold-soft)}
-  .hero-lede{margin-top:24px;font-size:1.14rem;color:rgba(251,248,241,.88);max-width:600px}
-  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
-  .hero-meta{
-    margin-top:52px;padding-top:26px;border-top:1px solid rgba(251,248,241,.18);
-    display:flex;gap:34px;flex-wrap:wrap;
-  }
-  .hero-meta div{font-size:.86rem;color:rgba(251,248,241,.75)}
-  .hero-meta strong{display:block;color:#FBF8F1;font-size:.95rem;margin-bottom:2px}
-  @media (max-width:640px){ .hero{padding:140px 0 72px} .hero-meta{gap:20px} }
+/* nav */
+header{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s}
+header.scrolled{background:rgba(7,21,40,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:.75rem;color:#fff}
+.brand svg{width:40px;height:40px}
+.brand b{font-family:var(--serif);font-size:1.55rem;font-weight:600;letter-spacing:.14em}
+.brand small{display:block;font-size:.62rem;letter-spacing:.3em;color:var(--gold2);margin-top:-4px}
+.links{display:flex;gap:2rem;align-items:center}
+.links a{color:rgba(255,255,255,.78);font-size:.9rem;font-weight:500;position:relative}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--gold);transition:width .35s var(--ease)}
+.links a:not(.btn):hover{color:#fff}.links a:not(.btn):hover::after{width:100%}
+.links .btn{padding:.65rem 1.15rem;font-size:.85rem}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
 
-  /* ---------- Sections ---------- */
-  section{padding:96px 0}
-  @media (max-width:640px){ section{padding:68px 0} }
-  .sec-head{max-width:700px;margin-bottom:52px}
-  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
-  .sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);letter-spacing:-.01em}
-  .sec-head p{margin-top:16px;color:var(--ink-soft);font-size:1.05rem}
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 700px at 78% 30%,#163763 0%,var(--navy) 45%,var(--ink) 100%);color:#fff;margin-top:-76px;padding:170px 0 120px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(circle at 70% 40%,#000 0%,transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.9rem,6.4vw,5.6rem);margin:1.1rem 0 1.4rem}
+.hero p.lead{color:rgba(255,255,255,.72);font-size:1.15rem}
+.hero .ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
+.trust{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.1)}
+.trust div{font-size:.82rem;color:rgba(255,255,255,.6)}
+.trust b{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:500;color:var(--gold2)}
+.globe{position:relative;aspect-ratio:1;width:100%;max-width:560px;margin-left:auto}
+.globe svg{width:100%;height:100%;overflow:visible}
+.arc{fill:none;stroke:url(#arcg);stroke-width:1.8;stroke-linecap:round;stroke-dasharray:6 900;animation:fly 5.5s var(--ease) infinite}
+.arc.a2{animation-delay:1.2s}.arc.a3{animation-delay:2.4s}.arc.a4{animation-delay:3.4s}.arc.a5{animation-delay:.6s}
+@keyframes fly{0%{stroke-dasharray:0 900;opacity:0}12%{opacity:1}60%{stroke-dasharray:420 900;opacity:1}100%{stroke-dasharray:420 900;stroke-dashoffset:-420;opacity:0}}
+.ring{transform-origin:280px 280px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+.floatcard{position:absolute;background:rgba(11,31,58,.78);border:1px solid var(--line);backdrop-filter:blur(10px);border-radius:14px;padding:.85rem 1rem;font-size:.78rem;color:rgba(255,255,255,.75);box-shadow:0 20px 50px -20px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
+.floatcard b{display:block;color:#fff;font-size:.92rem;font-weight:600}
+.floatcard .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3DDC97;margin-right:.4rem;box-shadow:0 0 0 4px rgba(61,220,151,.18)}
+.fc1{top:12%;left:-4%}.fc2{bottom:14%;right:-2%;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-12px)}}
 
-  /* Lane visual */
-  .lane-sec{background:var(--section-alt)}
-  .lane-visual{
-    background:var(--navy);border-radius:20px;color:#FBF8F1;padding:44px 44px 38px;
-    box-shadow:var(--shadow);position:relative;overflow:hidden;
-  }
-  .lane-visual::before{
-    content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;
-    background:radial-gradient(560px 260px at 12% 0%, rgba(201,162,39,.16), transparent 65%),
-               radial-gradient(560px 260px at 88% 100%, rgba(201,162,39,.12), transparent 65%);
-  }
-  /* Interactive origins explorer */
-  .country-selector{position:relative;display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-bottom:36px}
-  .country-selector .cs-label{
-    width:100%;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
-    color:var(--gold-soft);font-weight:800;margin-bottom:5px;
-  }
-  .chip-btn{
-    font:inherit;font-size:.92rem;font-weight:700;color:#FBF8F1;cursor:pointer;min-height:46px;
-    background:rgba(251,248,241,.05);border:1px solid rgba(201,162,39,.45);border-radius:999px;
-    padding:10px 19px;transition:background .18s ease,color .18s ease,border-color .18s ease;
-  }
-  .chip-btn em{
-    font-style:normal;font-size:.66rem;font-weight:800;letter-spacing:.1em;
-    text-transform:uppercase;color:var(--gold-soft);margin-left:7px;
-  }
-  .chip-btn:hover{border-color:var(--gold-soft)}
-  .chip-btn:focus-visible{outline:2px solid var(--gold-soft);outline-offset:2px}
-  .chip-btn.is-active{background:var(--gold);border-color:var(--gold);color:#0B1F3A}
-  .chip-btn.is-active em{color:rgba(11,31,58,.6)}
-  .chip-more{
-    font-size:.88rem;font-weight:600;color:rgba(251,248,241,.75);text-decoration:none;
-    border:1px dashed rgba(251,248,241,.3);border-radius:999px;padding:11px 18px;min-height:46px;
-    display:inline-flex;align-items:center;
-  }
-  .chip-more:hover{color:var(--gold-soft);border-color:var(--gold-dim)}
-  .explorer-grid{position:relative;display:grid;grid-template-columns:330px 1fr;gap:42px;align-items:start}
-  .ports-kicker{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft);font-weight:800;margin-bottom:8px}
-  .ports-panel h3{font-size:1.45rem}
-  .port-list{display:grid;gap:10px;margin-top:18px}
-  .port{
-    background:rgba(251,248,241,.06);border:1px solid rgba(251,248,241,.14);border-radius:10px;
-    padding:13px 17px;font-weight:600;font-size:.98rem;display:flex;justify-content:space-between;align-items:center;gap:10px;
-  }
-  button.port{
-    width:100%;font:inherit;color:#FBF8F1;text-align:left;cursor:pointer;min-height:48px;
-    transition:background .18s ease,border-color .18s ease;
-  }
-  button.port:hover,button.port:focus-visible{border-color:var(--gold-dim);background:rgba(201,162,39,.1)}
-  button.port:focus-visible{outline:2px solid var(--gold-soft);outline-offset:2px}
-  button.port .go{color:var(--gold-soft);font-size:.78rem;font-weight:800;letter-spacing:.06em;white-space:nowrap;opacity:0;transition:opacity .15s ease}
-  button.port:hover .go,button.port:focus-visible .go{opacity:1}
-  @media (hover:none){ button.port .go{opacity:.85} }
-  .ports-hint{margin-top:15px;font-size:.86rem;color:rgba(251,248,241,.58)}
-  .route-wrap{position:relative}
-  .route-wrap svg{width:100%;height:auto;display:block}
-  .graticule{fill:none;stroke:rgba(251,248,241,.05);stroke-width:1}
-  .land{fill:#17355E;stroke:rgba(201,162,39,.38);stroke-width:1;stroke-linejoin:round}
-  .route-arc{
-    fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;opacity:.72;
-    stroke-dasharray:7 7;animation:flow 1.3s linear infinite;
-  }
-  @keyframes flow{to{stroke-dashoffset:-28}}
-  .map-port-halo{fill:var(--gold);opacity:.2;animation:halo-pulse 2.4s ease-in-out infinite}
-  @keyframes halo-pulse{0%,100%{opacity:.13}50%{opacity:.3}}
-  .map-port-g{cursor:pointer}
-  .map-port-g:focus-visible{outline:none}
-  .map-port{fill:var(--gold);stroke:#0B1F3A;stroke-width:1.2}
-  .map-port-g:focus-visible .map-port{stroke:var(--gold-soft);stroke-width:2.2}
-  .gw-dot{fill:var(--gold)}
-  .gw-ring{fill:none;stroke:rgba(201,162,39,.45);stroke-width:1.4}
-  .gw-halo{fill:rgba(201,162,39,.14)}
-  .svg-us{fill:rgba(251,248,241,.32);font-family:"Manrope",sans-serif;font-size:15px;font-weight:800;letter-spacing:.5em}
-  .gw-label{
-    position:absolute;z-index:3;pointer-events:none;white-space:nowrap;text-align:center;
-    background:rgba(6,20,38,.86);border:1px solid rgba(201,162,39,.5);border-radius:9px;padding:5px 10px 6px;
-  }
-  .gw-label strong{display:block;color:#FBF8F1;font-size:.74rem;font-weight:800;line-height:1.25}
-  .gw-label span{display:block;color:var(--gold-soft);font-size:.58rem;font-weight:800;letter-spacing:.18em;margin-top:1px}
-  .gw-label--ny{transform:translate(-50%,-140%)}
-  .gw-label--la{transform:translate(-14%,60%)}
-  .map-country-label{
-    position:absolute;z-index:3;pointer-events:none;white-space:nowrap;transform:translate(-50%,-200%);
-    font-family:"Spectral",Georgia,serif;font-size:.95rem;font-weight:600;color:#FBF8F1;
-    text-shadow:0 1px 8px rgba(6,20,38,.95),0 0 2px rgba(6,20,38,.9);
-  }
-  @media (max-width:640px){
-    .gw-label{padding:4px 8px 5px}
-    .gw-label strong{font-size:.64rem}
-    .gw-label span{font-size:.5rem}
-    .map-country-label{font-size:.8rem}
-  }
-  .lane-note{position:relative;margin-top:30px;padding-top:22px;border-top:1px solid rgba(251,248,241,.14);color:rgba(251,248,241,.78);font-size:.95rem;max-width:760px}
-  @media (max-width:900px){
-    .explorer-grid{grid-template-columns:1fr;gap:30px}
-  }
-  @media (max-width:820px){
-    .lane-visual{padding:32px 24px 28px}
-  }
+/* marquee */
+.marquee{background:var(--ink);border-block:1px solid var(--line);overflow:hidden;padding:1.1rem 0}
+.track{display:flex;gap:3.5rem;width:max-content;animation:scroll 38s linear infinite}
+.track span{font-family:var(--serif);font-size:1.35rem;color:rgba(255,255,255,.55);white-space:nowrap;display:flex;align-items:center;gap:3.5rem}
+.track span::after{content:"✦";color:var(--gold);font-size:.8rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
 
-  /* Services */
-  .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-  @media (max-width:760px){ .svc-grid{grid-template-columns:1fr} }
-  .svc{
-    background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);
-    padding:34px 32px;transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
-  }
-  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--gold-dim)}
-  .svc-icon{
-    width:52px;height:52px;border-radius:12px;background:var(--navy);
-    display:flex;align-items:center;justify-content:center;margin-bottom:20px;
-  }
-  @media (prefers-color-scheme: dark){ .svc-icon{background:rgba(201,162,39,.16)} }
-  .svc-icon svg{width:27px;height:27px}
-  .svc h3{font-size:1.32rem;margin-bottom:10px}
-  .svc p{color:var(--ink-soft);font-size:.98rem}
-  .svc .svc-tag{
-    display:inline-block;margin-top:16px;font-size:.72rem;font-weight:800;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--gold);
-  }
+section{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.5rem;flex-wrap:wrap}
+.head h2{margin-top:.8rem;max-width:720px}
 
-  /* How it works */
-  .how-sec{background:var(--navy);color:#FBF8F1;position:relative;overflow:hidden}
-  .how-sec::before{
-    content:"";position:absolute;inset:0;pointer-events:none;
-    background:radial-gradient(700px 320px at 85% -10%, rgba(201,162,39,.15), transparent 60%);
-  }
-  .how-sec .sec-head p{color:rgba(251,248,241,.72)}
-  .steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-  @media (max-width:960px){ .steps{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:560px){ .steps{grid-template-columns:1fr} }
-  .step{
-    border:1px solid rgba(251,248,241,.16);border-radius:var(--radius);padding:30px 26px;
-    background:rgba(251,248,241,.04);
-  }
-  .step-num{
-    font-family:"Spectral",serif;font-size:2rem;color:var(--gold);line-height:1;
-    display:flex;align-items:center;gap:14px;margin-bottom:18px;
-  }
-  .step-num::after{content:"";flex:1;height:1px;background:rgba(201,162,39,.35)}
-  .step h3{font-size:1.18rem;margin-bottom:9px}
-  .step p{color:rgba(251,248,241,.74);font-size:.93rem}
+/* countdown */
+.rule{background:var(--ivory)}
+.rule-card{display:grid;grid-template-columns:1.2fr .8fr;gap:0;border-radius:28px;overflow:hidden;background:var(--navy);color:#fff;box-shadow:0 40px 80px -40px rgba(7,21,40,.55)}
+.rule-copy{padding:3.5rem}
+.rule-copy h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin:.9rem 0 1.2rem}
+.rule-copy p{color:rgba(255,255,255,.72);margin-bottom:1rem}
+.rule-copy .src{font-size:.78rem;color:rgba(255,255,255,.45)}
+.rule-copy .src a{text-decoration:underline}
+.count{background:linear-gradient(160deg,#173A68,#0B1F3A);border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:3rem;text-align:center;position:relative;overflow:hidden}
+.count::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;border:1px solid var(--line);animation:spin 40s linear infinite;border-top-color:var(--gold)}
+.count .num{font-family:var(--serif);font-size:clamp(5rem,10vw,8rem);line-height:1;color:var(--gold2);position:relative}
+.count .lbl{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;color:rgba(255,255,255,.6);position:relative;margin-top:.6rem}
+.count .date{position:relative;margin-top:1.4rem;font-weight:600}
 
-  /* About */
-  .about-grid{display:grid;grid-template-columns:400px 1fr;gap:56px;align-items:start}
-  @media (max-width:900px){ .about-grid{grid-template-columns:1fr} }
-  .founder-card{
-    background:var(--navy);color:#FBF8F1;border-radius:20px;padding:40px 36px;text-align:center;
-    box-shadow:var(--shadow);position:sticky;top:126px;
-  }
-  @media (max-width:900px){ .founder-card{position:static} }
-  .founder-card svg.mark{width:104px;height:104px;margin:0 auto 20px}
-  .founder-card h3{font-size:1.5rem}
-  .founder-card .role{color:var(--gold-soft);font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-top:8px}
-  .founder-card p{color:rgba(251,248,241,.75);font-size:.93rem;margin-top:18px}
-  .founder-facts{margin-top:24px;padding-top:22px;border-top:1px solid rgba(251,248,241,.15);display:grid;gap:12px;text-align:left}
-  .founder-facts div{display:flex;gap:11px;font-size:.9rem;color:rgba(251,248,241,.85);align-items:flex-start}
-  .founder-facts svg{width:17px;height:17px;flex:none;margin-top:3px}
-  .about-copy h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:20px}
-  .about-copy p{color:var(--ink-soft);margin-bottom:18px;font-size:1.03rem}
-  .about-copy p strong{color:var(--ink)}
-  .about-points{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--line)}
-  .about-point{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line);align-items:flex-start}
-  .about-point .n{
-    font-family:"Spectral",serif;color:var(--gold);font-size:1.3rem;line-height:1.2;flex:none;width:30px;
-  }
-  .about-point h3{font-size:1.08rem;margin-bottom:4px}
-  .about-point p{margin:0;font-size:.95rem}
+/* what */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{background:#fff;border:1px solid #ECE4D2;border-radius:var(--r);padding:2rem 1.6rem;transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .5s}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(11,31,58,.35);border-color:var(--gold)}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:1.4rem}
+.ico svg{width:24px;height:24px;stroke:var(--gold2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.5rem;margin-bottom:.5rem}
+.card p{color:var(--mute);font-size:.94rem}
 
-  /* Quote */
-  .quote-sec{background:var(--section-alt)}
-  .quote-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:52px;align-items:start}
-  @media (max-width:900px){ .quote-grid{grid-template-columns:1fr} }
-  .quote-copy h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:18px}
-  .quote-copy p{color:var(--ink-soft);margin-bottom:16px}
-  .send-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:11px}
-  .send-list li{display:flex;gap:12px;align-items:flex-start;font-size:.97rem}
-  .send-list svg{width:19px;height:19px;flex:none;margin-top:3px}
-  .direct-box{
-    margin-top:30px;background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
-  }
-  .direct-box h3{font-size:1.02rem;margin-bottom:8px;font-family:"Manrope",sans-serif;font-weight:800}
-  .direct-box a{color:var(--gold);font-weight:700;text-decoration:none;word-break:break-all}
-  .direct-box a:hover{text-decoration:underline}
-  .direct-box p{font-size:.9rem;color:var(--ink-soft);margin:6px 0 0}
-  form.quote-form{
-    background:var(--card-bg);border:1px solid var(--line);border-radius:20px;
-    padding:36px;box-shadow:var(--shadow);
-  }
-  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  @media (max-width:560px){ .form-row{grid-template-columns:1fr} form.quote-form{padding:26px 22px} }
-  .field{margin-bottom:18px}
-  .field label{display:block;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
-  .field label span{color:var(--gold)}
-  .field input,.field select,.field textarea{
-    width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:10px;
-    font:inherit;font-size:.97rem;background:var(--ivory);color:var(--ink);
-  }
-  @media (prefers-color-scheme: dark){ .field input,.field select,.field textarea{background:#08182E} }
-  .field input:focus,.field select:focus,.field textarea:focus{
-    outline:2px solid var(--gold);outline-offset:1px;border-color:transparent;
-  }
-  .field textarea{resize:vertical;min-height:86px}
-  .form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
-  .btn-outline{
-    background:transparent;color:var(--ink);border:1px solid var(--line);
-  }
-  .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
-  .form-note{font-size:.84rem;color:var(--ink-soft);margin-top:16px}
-  .form-status{font-size:.9rem;font-weight:700;margin-top:12px;display:none}
-  .form-status.show{display:block;color:#2E7D43}
-  @media (prefers-color-scheme: dark){ .form-status.show{color:#7BC98A} }
+/* who */
+.who{background:var(--sand)}
+.who-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.who-item{position:relative;background:var(--ivory);border-radius:var(--r);padding:2.2rem;overflow:hidden;border:1px solid #E6DCC6}
+.who-item .n{font-family:var(--serif);font-size:4rem;line-height:1;color:rgba(201,162,39,.25);position:absolute;right:1.4rem;top:1rem}
+.who-item h3{font-size:1.7rem;margin-bottom:.5rem;max-width:80%}
+.who-item p{color:var(--mute)}
 
-  /* FAQ */
-  .faq-list{max-width:820px;margin:0 auto;display:grid;gap:14px}
-  .faq{
-    background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-  }
-  .faq button{
-    width:100%;background:none;border:none;cursor:pointer;text-align:left;
-    padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:18px;
-    font:inherit;font-weight:700;font-size:1.03rem;color:var(--ink);
-  }
-  .faq .chev{
-    flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold-dim);
-    display:flex;align-items:center;justify-content:center;transition:transform .25s ease;
-  }
-  .faq .chev svg{width:14px;height:14px}
-  .faq.open .chev{transform:rotate(180deg)}
-  .faq-body{display:none;padding:0 28px 26px;color:var(--ink-soft);font-size:.98rem;max-width:680px}
-  .faq.open .faq-body{display:block}
+/* luxury */
+.lux{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.lux::before{content:"";position:absolute;right:-200px;top:-200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%)}
+.lux .lead{color:rgba(255,255,255,.65)}
+.lux-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative}
+.lux-list{display:grid;gap:1rem}
+.lux-row{display:flex;gap:1.2rem;padding:1.4rem 1.5rem;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02);transition:background .4s,border-color .4s}
+.lux-row:hover{background:rgba(201,162,39,.07);border-color:var(--gold)}
+.lux-row b{font-family:var(--serif);font-size:1.3rem;font-weight:500;color:var(--gold2);min-width:2.2rem}
+.lux-row h4{font-size:1rem;margin-bottom:.2rem}
+.lux-row p{font-size:.9rem;color:rgba(255,255,255,.6)}
+.cats{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
+.cats span{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.85rem;color:rgba(255,255,255,.8)}
 
-  /* Final CTA */
-  .cta-band{
-    background:var(--navy-deep);color:#FBF8F1;text-align:center;padding:88px 0;position:relative;overflow:hidden;
-  }
-  .cta-band::before{
-    content:"";position:absolute;inset:0;pointer-events:none;
-    background:radial-gradient(640px 300px at 50% 120%, rgba(201,162,39,.2), transparent 65%);
-  }
-  .cta-band svg.mark{width:72px;height:72px;margin:0 auto 24px;position:relative}
-  .cta-band h2{font-size:clamp(2rem,4vw,3rem);position:relative}
-  .cta-band p{color:rgba(251,248,241,.78);margin:18px auto 34px;max-width:540px;position:relative}
-  .cta-band .btn{position:relative}
+/* process */
+.steps{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2rem}
+.steps::before{content:"";position:absolute;top:27px;left:5%;right:5%;height:1px;background:#E2D7BF}
+.steps .bar{position:absolute;top:27px;left:5%;height:1px;width:0;background:var(--gold);transition:width 2.2s var(--ease)}
+.steps.in .bar{width:90%}
+.step{position:relative;text-align:center;padding:0 .4rem}
+.step .c{width:56px;height:56px;margin:0 auto 1.3rem;border-radius:50%;background:var(--ivory);border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:1.35rem;color:var(--navy);position:relative;z-index:1;transition:background .5s,color .5s}
+.step:hover .c{background:var(--navy);color:var(--gold2)}
+.step h3{font-size:1.3rem;margin-bottom:.4rem}
+.step p{font-size:.88rem;color:var(--mute)}
 
-  /* Footer */
-  footer{background:var(--navy-deep);color:rgba(251,248,241,.72);padding:56px 0 42px;border-top:1px solid rgba(201,162,39,.25)}
-  .foot-grid{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;margin-bottom:36px}
-  .foot-brand{display:flex;gap:13px;align-items:center;color:#FBF8F1;text-decoration:none}
-  .foot-brand svg{width:40px;height:40px}
-  .foot-col h4{color:#FBF8F1;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px;font-family:"Manrope",sans-serif}
-  .foot-col a{display:block;color:rgba(251,248,241,.72);text-decoration:none;margin-bottom:9px;font-size:.94rem}
-  .foot-col a:hover{color:var(--gold-soft)}
-  .foot-col p{font-size:.94rem;margin-bottom:9px}
-  .compliance{
-    border-top:1px solid rgba(251,248,241,.12);padding-top:26px;font-size:.85rem;line-height:1.7;
-    color:rgba(251,248,241,.58);max-width:860px;
-  }
-  .compliance strong{color:rgba(251,248,241,.85)}
-  .foot-base{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:22px;font-size:.82rem;color:rgba(251,248,241,.45)}
+/* compliance */
+.comp{background:var(--sand)}
+.comp-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.check{background:var(--ivory);border:1px solid #E6DCC6;border-radius:16px;padding:1.4rem}
+.check h4{display:flex;align-items:center;gap:.6rem;font-size:1rem;margin-bottom:.35rem}
+.check h4::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='%23071528' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;flex:none}
+.check p{font-size:.88rem;color:var(--mute)}
+.money{margin-top:2rem;padding:1.6rem;border-radius:16px;background:var(--navy);color:#fff}
+.money h4{font-family:var(--serif);font-size:1.5rem;font-weight:500;color:var(--gold2);margin-bottom:.4rem}
+.money p{font-size:.92rem;color:rgba(255,255,255,.72)}
 
-  /* ---------- Announcement strip ---------- */
-  .announce{
-    background:var(--gold);color:#0B1F3A;text-align:center;
-    font-size:.78rem;font-weight:700;letter-spacing:.04em;padding:8px 16px;
-  }
-  .announce a{color:#0B1F3A;text-decoration:underline;text-underline-offset:2px}
-  [id]{scroll-margin-top:126px}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+details{border-bottom:1px solid #E2D7BF;padding:1.4rem 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-family:var(--serif);font-size:1.4rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-family:var(--sans);font-size:1.5rem;transition:transform .4s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);margin-top:.8rem;max-width:640px}
 
-  /* ---------- Statement band ---------- */
-  .statement{padding:88px 0;text-align:center;border-bottom:1px solid var(--line)}
-  .statement .rule{width:1px;height:52px;background:var(--gold);margin:0 auto 38px}
-  .statement p.big{
-    font-family:"Spectral",Georgia,serif;font-size:clamp(1.7rem,3.4vw,2.55rem);
-    line-height:1.3;font-weight:500;max-width:880px;margin:0 auto;
-  }
-  .statement p.big em{color:var(--gold)}
-  .statement .sig{margin-top:32px;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:800}
-  @media (max-width:640px){ .statement{padding:60px 0} }
+/* contact */
+.contact{background:radial-gradient(900px 500px at 20% 0%,#163763,var(--navy) 50%,var(--ink));color:#fff}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start}
+.contact .lead{color:rgba(255,255,255,.7)}
+.mail{display:inline-block;margin-top:1.6rem;font-family:var(--serif);font-size:1.6rem;color:var(--gold2);border-bottom:1px solid var(--line)}
+form{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:24px;padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{font-size:.78rem;letter-spacing:.06em;color:rgba(255,255,255,.65);display:grid;gap:.4rem}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;color:#fff;background:rgba(7,21,40,.6);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.85rem 1rem;transition:border-color .3s,box-shadow .3s}
+select option{color:#000}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.15)}
+form .btn{grid-column:1/-1;justify-content:center;border:0;cursor:pointer}
+.formnote{grid-column:1/-1;font-size:.76rem;color:rgba(255,255,255,.45)}
 
-  /* ---------- Featured service ---------- */
-  .svc.featured{grid-column:1 / -1;border-color:var(--gold);background:linear-gradient(135deg,var(--card-bg) 60%,rgba(201,162,39,.08))}
-  .svc .badge{
-    display:inline-block;background:var(--gold);color:#0B1F3A;font-family:"Manrope",sans-serif;
-    font-size:.64rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
-    border-radius:999px;padding:4px 11px;margin-left:10px;vertical-align:middle;
-  }
+footer{background:var(--ink);color:rgba(255,255,255,.55);padding:70px 0 40px;font-size:.86rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot h5{color:#fff;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1rem}
+.foot a{display:block;margin-bottom:.5rem}.foot a:hover{color:var(--gold2)}
+.legal{padding-top:2rem;font-size:.76rem;line-height:1.7;color:rgba(255,255,255,.42)}
 
-  /* ---------- Tariff consultation ---------- */
-  .tariff-sec{background:var(--section-alt)}
-  .tariff-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:stretch}
-  @media (max-width:900px){ .tariff-grid{grid-template-columns:1fr} }
-  .t-card{background:var(--card-bg);border:1px solid var(--line);border-radius:20px;padding:34px 32px;box-shadow:var(--shadow)}
-  .t-card.navy{background:var(--navy);color:#FBF8F1;border-color:transparent}
-  .t-card h3{font-size:1.3rem;margin-bottom:14px}
-  .t-card ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  .t-card li{display:flex;gap:12px;align-items:flex-start;font-size:.97rem}
-  .t-card li svg{width:19px;height:19px;flex:none;margin-top:3px}
-  .t-card.navy li{color:rgba(251,248,241,.86)}
-  .t-card p.small{font-size:.86rem;color:var(--ink-soft);margin-top:18px}
-  .t-card.navy p.small{color:rgba(251,248,241,.62)}
-  .t-cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
-  .free-pill{display:inline-block;background:var(--gold);color:#0B1F3A;font-family:"Manrope",sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;border-radius:999px;padding:7px 16px}
-  .free-row{margin-bottom:18px}
-  .t-divider{border:none;border-top:1px solid var(--line);margin:26px 0 20px}
-  .t-card h4{font-family:"Manrope",sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+.hero .rv{transition-duration:1.3s}
 
-  /* ---------- CTA actions ---------- */
-  .cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+@media (max-width:980px){
+  .hero-grid,.rule-card,.lux-grid,.comp-grid,.faq-grid,.contact-grid{grid-template-columns:1fr}
+  .globe{max-width:440px;margin:0 auto}
+  .cards{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr;gap:2rem}.steps::before,.steps .bar{display:none}
+  .step{display:grid;grid-template-columns:56px 1fr;gap:1.2rem;text-align:left}.step .c{margin:0}
+  .count{border-left:0;border-top:1px solid var(--line)}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .links{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:var(--ink);padding:1.5rem;gap:1.2rem;border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .burger{display:block}
+  section{padding:84px 0}
+  .hero{padding:140px 0 80px}
+  .cards,.who-grid,.checks{grid-template-columns:1fr}
+  form{grid-template-columns:1fr;padding:1.5rem}
+  .rule-copy{padding:2.2rem}
+  .fc1{left:0}.fc2{right:0}
+  .foot{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
 
-  /* Reveal — content is visible by default; entering the viewport plays a one-time rise */
-  .reveal.in{animation:rise .7s ease both}
-  @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-  @media (prefers-reduced-motion: reduce){ .reveal.in{animation:none} }
+/* ——— v2 polish ——— */
+::selection{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem}
+.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));flex:none}
+section:not(.hero):not(.lux):not(.contact):not(.rule):not(.who):not(.comp){background-image:radial-gradient(rgba(11,31,58,.05) 1px,transparent 1.4px);background-size:22px 22px}
+.globe{z-index:0}
+.globe::after{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%);z-index:-1}
+.btn{letter-spacing:.01em}
+.btn:active{transform:translateY(0) scale(.98)}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.card:hover::before{transform:scaleX(1)}
+.count .num{text-shadow:0 0 60px rgba(233,207,122,.35)}
+.hms{position:relative;margin-top:.9rem;font-size:.82rem;letter-spacing:.14em;color:rgba(255,255,255,.55);text-transform:uppercase}
+.hms b{color:var(--gold2);font-weight:600}
+.marquee:hover .track{animation-play-state:paused}
+.step:hover .c{box-shadow:0 0 0 6px rgba(201,162,39,.15)}
+details summary{transition:color .3s}
+details summary:hover{color:var(--navy)}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.35)}
+.who-item{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.who-item:hover{transform:translateY(-6px);box-shadow:0 26px 50px -28px rgba(11,31,58,.3)}
+.rulebar{box-shadow:0 1px 0 rgba(7,21,40,.15)}
+header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transparent)}
 
-  /* ---------- Ask Saldora chat ---------- */
-  .chat-fab{
-    position:fixed;right:20px;bottom:20px;z-index:90;
-    display:inline-flex;align-items:center;gap:9px;
-    background:var(--gold);color:#0B1F3A;border:none;border-radius:999px;
-    padding:14px 22px;font:inherit;font-weight:800;font-size:.92rem;cursor:pointer;
-    box-shadow:0 12px 32px rgba(6,20,38,.35);transition:background .18s ease,transform .18s ease;
-  }
-  .chat-fab:hover{background:var(--gold-soft)}
-  .chat-fab:active{transform:translateY(1px)}
-  .chat-fab svg{width:20px;height:20px;flex:none}
-  .chat-fab:focus-visible,.chat-panel button:focus-visible,.chat-panel input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-  .chat-panel{
-    position:fixed;right:20px;bottom:88px;z-index:91;
-    width:min(384px,calc(100vw - 32px));height:min(580px,calc(100dvh - 116px));
-    background:var(--paper);border:1px solid var(--line);border-radius:18px;
-    box-shadow:0 24px 60px rgba(6,20,38,.32);
-    display:none;flex-direction:column;overflow:hidden;
-  }
-  .chat-panel.open{display:flex}
-  .chat-head{
-    background:var(--navy);color:#FBF8F1;display:flex;align-items:center;gap:11px;
-    padding:14px 16px;flex:none;
-  }
-  .chat-head svg{width:36px;height:36px;flex:none}
-  .chat-head-text{line-height:1.25;min-width:0}
-  .chat-head-text strong{display:block;font-family:"Spectral",serif;font-size:1.02rem;letter-spacing:.02em}
-  .chat-head-text span{display:block;font-size:.72rem;color:var(--gold-soft);font-weight:600;letter-spacing:.04em}
-  .chat-close{
-    margin-left:auto;background:none;border:1px solid rgba(251,248,241,.35);color:#FBF8F1;
-    width:34px;height:34px;border-radius:9px;font-size:1.15rem;line-height:1;cursor:pointer;flex:none;
-  }
-  .chat-close:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
-  .chat-gate{padding:22px 20px 18px;overflow-y:auto}
-  .chat-gate-intro{font-size:.95rem;color:var(--ink-soft);margin-bottom:18px}
-  .chat-field{margin-bottom:14px}
-  .chat-field label{display:block;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
-  .chat-field label span{color:var(--gold)}
-  .chat-field input{
-    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;
-    font:inherit;font-size:.95rem;background:var(--ivory);color:var(--ink);
-  }
-  @media (prefers-color-scheme: dark){ .chat-field input{background:#08182E} }
-  .chat-gate-note{font-size:.85rem;color:var(--ink-soft);margin:2px 0 14px}
-  .chat-error{display:none;font-size:.86rem;font-weight:700;color:#B3261E;margin-bottom:12px}
-  .chat-error.show{display:block}
-  @media (prefers-color-scheme: dark){ .chat-error{color:#F2A49E} }
-  .chat-start{width:100%;justify-content:center}
-  .chat-main{display:flex;flex-direction:column;flex:1;min-height:0}
-  .chat-main[hidden]{display:none}
-  .chat-log{
-    flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;
-    background:var(--ivory);
-  }
-  @media (prefers-color-scheme: dark){ .chat-log{background:#08182E} }
-  .chat-msg{
-    max-width:86%;padding:11px 14px;border-radius:14px;font-size:.92rem;line-height:1.55;
-    white-space:pre-wrap;overflow-wrap:break-word;
-  }
-  .chat-msg.bot{
-    background:var(--card-bg);border:1px solid var(--line);color:var(--ink);
-    border-bottom-left-radius:4px;align-self:flex-start;
-  }
-  .chat-msg.user{
-    background:var(--gold);color:#0B1F3A;font-weight:600;
-    border-bottom-right-radius:4px;align-self:flex-end;
-  }
-  .chat-msg.typing{color:var(--ink-soft);font-style:italic}
-  .chat-chips{
-    display:flex;gap:8px;flex-wrap:wrap;padding:10px 12px 2px;flex:none;background:var(--paper);
-  }
-  .chat-chip{
-    font:inherit;font-size:.78rem;font-weight:700;color:var(--ink);cursor:pointer;
-    background:transparent;border:1px solid var(--gold-dim);border-radius:999px;padding:7px 12px;
-  }
-  .chat-chip:hover{border-color:var(--gold);color:var(--gold)}
-  .chat-input-row{
-    display:flex;gap:9px;padding:12px;flex:none;background:var(--paper);
-    border-top:1px solid var(--line);
-  }
-  .chat-input-row input{
-    flex:1;min-width:0;padding:12px 14px;border:1px solid var(--line);border-radius:999px;
-    font:inherit;font-size:.95rem;background:var(--ivory);color:var(--ink);
-  }
-  @media (prefers-color-scheme: dark){ .chat-input-row input{background:#08182E} }
-  .chat-send{
-    flex:none;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
-    background:var(--gold);color:#0B1F3A;display:flex;align-items:center;justify-content:center;
-  }
-  .chat-send:hover{background:var(--gold-soft)}
-  .chat-send svg{width:19px;height:19px}
-  .chat-foot{
-    flex:none;padding:9px 16px;font-size:.8rem;color:var(--ink-soft);
-    border-top:1px solid var(--line);background:var(--paper);text-align:center;
-  }
-  .chat-foot a{color:var(--gold);font-weight:700;text-decoration:none}
-  .chat-foot a:hover{text-decoration:underline}
-  @media (max-width:640px){
-    .chat-fab{right:16px;bottom:16px;padding:13px 19px}
-    .chat-panel{right:8px;left:8px;width:auto;bottom:78px;height:min(600px,calc(100dvh - 96px))}
-  }
-  /* ---------- Free Tools (added Oct 2026) ---------- */
-  [hidden]{display:none!important}
-  .nav-links{gap:22px}
-  .nav-links a{white-space:nowrap}
-  @media (max-width:1180px){.nav-links{display:none!important}.menu-btn{display:inline-flex!important}}
-
-  .tools-sec{background:var(--ivory)}
-  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .tl-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
-  @media (max-width:900px){.tl-grid{grid-template-columns:minmax(0,1fr)}}
-  .tl-console{background:var(--navy);color:#FBF8F1;border-radius:20px;box-shadow:var(--shadow);overflow:hidden;min-width:0}
-  .tl-bar{display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:space-between;padding:14px 18px;border-bottom:1px solid rgba(251,248,241,.12);font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:rgba(251,248,241,.7)}
-  .tl-ex{color:var(--gold-soft)}
-  .tl-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px 18px}
-  @media (max-width:480px){.tl-in{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  .tl-in label{display:grid;gap:4px;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(251,248,241,.65);min-width:0}
-  .tl-in input{width:100%;min-width:0;background:rgba(251,248,241,.06);border:1px solid rgba(251,248,241,.18);border-radius:8px;color:#FBF8F1;font:600 .95rem "Manrope",system-ui,sans-serif;padding:8px 9px;font-variant-numeric:tabular-nums;color-scheme:dark}
-  .tl-in input:focus{outline:2px solid var(--gold);outline-offset:1px}
-  .tl-in input[aria-invalid="true"]{border-color:#FF8A80}
-  .tl-err{color:#FFB4A9;font-size:.84rem;padding:0 18px 10px;margin:0}
-  .tl-err:empty{display:none}
-  .tl-out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(251,248,241,.12)}
-  .tl-out div{padding:14px 18px;display:grid;gap:2px;border-right:1px solid rgba(251,248,241,.12);min-width:0}
-  .tl-out div:last-child{border-right:0}
-  @media (max-width:480px){.tl-out{grid-template-columns:minmax(0,1fr)}.tl-out div{border-right:0;border-bottom:1px solid rgba(251,248,241,.12)}}
-  .tl-out span,.tl-t span,.tl-total span{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(251,248,241,.65)}
-  .tl-out b{font-family:"Spectral",Georgia,serif;font-size:1.35rem;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .tl-fill{padding:14px 18px;border-top:1px solid rgba(251,248,241,.12);display:grid;gap:7px}
-  .tl-t{display:flex;justify-content:space-between;gap:10px}
-  .tl-t b{font-variant-numeric:tabular-nums;font-size:.9rem}
-  .tl-meter{height:8px;border-radius:999px;background:rgba(251,248,241,.1);overflow:hidden;margin-bottom:4px}
-  .tl-meter i{display:block;height:100%;width:0;background:var(--gold);border-radius:999px;transition:width .3s ease}
-  .tl-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 18px;border-top:1px solid rgba(201,162,39,.35)}
-  .tl-total b{font-family:"Spectral",Georgia,serif;font-size:1.9rem;font-weight:600;color:var(--gold-soft);font-variant-numeric:tabular-nums}
-  .tl-note{font-size:.76rem;color:rgba(251,248,241,.6);padding:0 18px 14px;margin:0}
-  .tl-cards{display:grid;gap:14px;min-width:0}
-  .tl-card{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;display:grid;gap:8px}
-  .tl-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
-  .tl-card h3{font-size:1.25rem}
-  .tl-card p{color:var(--ink-soft);font-size:.95rem}
-  .tl-card a{color:var(--gold);font-weight:700;text-decoration:none}
-  .tl-card p a{text-decoration:underline}
-  .tl-pill{font-size:.64rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft)}
-  .tl-pill.is-live{border-color:var(--gold);color:var(--gold)}
-  .tl-lower{margin-top:28px}
-  .tl-form{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:12px;min-width:0}
-  .tl-form h3{font-size:1.35rem}
-  .tl-form p{color:var(--ink-soft);font-size:.93rem}
-  .tl-form fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 18px}
-  .tl-form fieldset label,.tl-consent{display:flex;gap:8px;align-items:flex-start;font-size:.92rem;font-weight:600}
-  .tl-form input[type=checkbox]{accent-color:var(--gold);width:16px;height:16px;margin-top:3px;flex:none}
-  .tl-row{display:flex;flex-wrap:wrap;gap:10px}
-  .tl-row input{flex:1 1 200px;min-width:0;border:1px solid var(--line);background:var(--ivory);color:var(--ink);border-radius:999px;padding:12px 18px;font:500 1rem "Manrope",system-ui,sans-serif}
-  .tl-privacy{font-size:.8rem!important}
-  .tl-privacy a{color:inherit}
-  .form-msg{font-weight:700;font-size:.9rem;color:var(--ink)!important;min-height:1.2em}
-  .form-msg.is-error{color:#B42318!important}
-  @media (prefers-color-scheme: dark){.form-msg.is-error{color:#FF8A80!important}}
-  .tl-planner{border-color:var(--gold-dim)}
-  .tl-lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card-bg)}
-  @media (max-width:720px){.tl-lines{grid-template-columns:minmax(0,1fr)}}
-  .tl-lines>div{padding:24px 26px;display:grid;gap:12px;align-content:start}
-  .tl-lines>div+div{border-left:1px solid var(--line)}
-  @media (max-width:720px){.tl-lines>div+div{border-left:0;border-top:1px solid var(--line)}}
-  .tl-lines h3{font-size:1.2rem}
-  .tl-lines ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.95rem}
-  .tl-lines li{display:flex;gap:10px}
-  .tl-lines li::before{content:"✓";color:var(--gold);font-weight:800}
-  .tl-lines .no li{color:var(--ink-soft)}
-  .tl-lines .no li::before{content:"✕";color:var(--ink-soft)}
-  .lane-guides{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-  .lane-guides span{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);margin-right:6px}
-  .lane-guides a{text-decoration:none;border:1px solid var(--line);background:var(--card-bg);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.88rem}
-  .lane-guides a:hover{border-color:var(--gold)}
-  /* ---------- Homepage top (rebuilt Oct 2026): motion is lateral travel + fades only ---------- */
-  .sg-shine{position:relative;overflow:hidden;isolation:isolate}
-  .sg-shine::after{content:"";position:absolute;top:0;bottom:0;left:0;width:55%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:translateX(-230%);transition:transform .65s ease;pointer-events:none}
-  .sg-shine:hover::after{transform:translateX(330%)}
-  .btn-gold.sg-shine{background:linear-gradient(180deg,var(--gold-soft),var(--gold))}
-
-  .sg-hero{position:relative;background:var(--navy-deep);color:#FBF8F1;overflow:hidden;padding:0}
-  .sg-hero-bg{position:absolute;inset:0;overflow:hidden}
-  .sg-hero-bg img{width:108%;max-width:none;height:100%;object-fit:cover;object-position:center 60%}
-  .sg-hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(6,20,38,.95) 18%,rgba(6,20,38,.72) 55%,rgba(6,20,38,.5))}
-  .sg-routes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-  .sg-routes path{fill:none;stroke:var(--gold);stroke-width:1.4;stroke-dasharray:3 9;opacity:.45}
-  .sg-routes circle{fill:var(--gold-soft)}
-  .sg-hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:150px;padding-bottom:40px}
-  @media (max-width:980px){.sg-hero-grid{grid-template-columns:minmax(0,1fr);padding-top:130px}}
-  .sg-eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-soft)}
-  .sg-hero h1{color:#fff;font-size:clamp(2.4rem,5vw,4rem);line-height:1.06;margin:18px 0 20px;letter-spacing:-.01em;text-wrap:balance}
-  .sg-hero h1 em{font-style:italic;color:var(--gold-soft);display:block}
-  .sg-lede{font-size:1.14rem;color:rgba(251,248,241,.86);max-width:600px}
-  .sg-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-
-  .sg-voyage{background:rgba(6,20,38,.62);border:1px solid rgba(201,162,39,.35);border-radius:20px;padding:24px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 30px 80px -30px rgba(0,0,0,.6);min-width:0}
-  .sg-v-top{display:flex;justify-content:space-between;align-items:center;font-size:.68rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:rgba(251,248,241,.6)}
-  .sg-v-tag{color:var(--navy-deep);background:var(--gold);padding:4px 10px;border-radius:999px;letter-spacing:.14em}
-  .sg-v-ports{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;margin:20px 0 22px}
-  .sg-v-ports b{display:block;font-family:"Spectral",Georgia,serif;font-size:1.15rem;color:#fff;white-space:nowrap}
-  .sg-v-ports span{font-size:.74rem;color:rgba(251,248,241,.6)}
-  .sg-v-ports .r{text-align:right}
-  .sg-v-line{position:relative;height:28px;min-width:60px}
-  .sg-v-line i{position:absolute;left:0;right:0;top:50%;border-top:2px dashed rgba(201,162,39,.55)}
-  .sg-v-line svg{position:absolute;top:0;left:0;width:28px;height:28px;color:var(--gold-soft);background:var(--navy-deep);border-radius:50%;padding:3px}
-  .sg-v-steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:v}
-  .sg-v-steps li{position:relative;padding:0 0 16px 36px;display:grid;gap:2px;counter-increment:v}
-  .sg-v-steps li::before{content:counter(v);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-soft);font-size:.72rem;font-weight:800;display:grid;place-items:center}
-  .sg-v-steps li:not(:last-child)::after{content:"";position:absolute;left:11.5px;top:26px;bottom:2px;width:1px;background:rgba(201,162,39,.35)}
-  .sg-v-steps b{color:#fff;font-size:.95rem}
-  .sg-v-steps span{font-size:.82rem;color:rgba(251,248,241,.66)}
-  .sg-v-note{font-size:.74rem;color:rgba(251,248,241,.55);margin-top:4px}
-  .sg-v-note a{color:inherit}
-
-  .sg-meta{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(201,162,39,.28);border:1px solid rgba(201,162,39,.28);border-radius:14px;overflow:hidden;margin:28px 0 56px}
-  .sg-meta div{background:rgba(6,20,38,.78);padding:16px 18px;display:grid;gap:2px}
-  .sg-meta b{font-family:"Spectral",Georgia,serif;font-size:1.08rem;color:#fff}
-  .sg-meta span{font-size:.8rem;color:rgba(251,248,241,.7)}
-  @media (max-width:860px){.sg-meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-  .sg-ticker{background:var(--gold);color:var(--navy-deep);overflow:hidden;border-block:1px solid rgba(6,20,38,.15)}
-  .sg-track{display:flex;width:max-content;gap:0}
-  .sg-track span{white-space:nowrap;padding:13px 28px;font-weight:800;font-size:.86rem;letter-spacing:.04em;position:relative}
-  .sg-track span::after{content:"◆";position:absolute;right:-6px;font-size:.55rem;top:50%;transform:translateY(-50%);opacity:.55}
-
-  .sg-label{font-size:.74rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-  .sg-head{max-width:720px;margin-bottom:44px}
-  .sg-head.center{margin-left:auto;margin-right:auto;text-align:center}
-  .sg-head h2{font-size:clamp(1.9rem,3.8vw,2.8rem);margin-top:12px;text-wrap:balance}
-  .sg-head h2 em{font-style:italic;color:var(--gold)}
-  .sg-head p:not(.sg-label){margin-top:14px;color:var(--ink-soft);font-size:1.05rem}
-
-  .sg-two{background:var(--ivory);overflow-x:clip}
-  .sg-offers{overflow-x:clip}
-  .sg-desks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-  @media (max-width:900px){.sg-desks{grid-template-columns:minmax(0,1fr)}}
-  .sg-desk{border-radius:22px;padding:36px 34px;display:grid;gap:16px;align-content:start;position:relative;overflow:hidden;min-width:0}
-  .sg-desk-freight{background:var(--navy);color:#FBF8F1;box-shadow:var(--shadow);border:1px solid var(--gold-dim)}
-  .sg-desk-freight::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(520px 240px at 100% 0%,rgba(201,162,39,.2),transparent 65%)}
-  .sg-desk-tools{background:var(--card-bg);border:1px solid var(--gold-dim)}
-  .sg-desk-num{font-size:.7rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-  .sg-desk h3{font-size:2rem;position:relative}
-  .sg-desk-freight h3{color:#fff}
-  .sg-desk-lede{font-size:1.02rem;position:relative}
-  .sg-desk-freight .sg-desk-lede{color:rgba(251,248,241,.8)}
-  .sg-desk-tools .sg-desk-lede{color:var(--ink-soft)}
-  .sg-desk ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0;position:relative}
-  .sg-desk li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.92rem}
-  .sg-desk-freight li{border-color:rgba(251,248,241,.12);color:rgba(251,248,241,.72)}
-  .sg-desk-tools li{color:var(--ink-soft)}
-  .sg-desk li b{font-weight:700}
-  .sg-desk-freight li b{color:#fff}
-  .sg-desk-tools li b{color:var(--ink)}
-  .sg-desk-ctas{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:10px;position:relative}
-
-  .sg-link{font-weight:800;font-size:.92rem;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--gold-dim);display:inline-block;transition:transform .25s ease,border-color .25s ease}
-  .sg-link:hover{border-color:var(--gold);transform:translateX(4px)}
-  .sg-desk-freight .sg-link,.sg-link.light{color:var(--gold-soft)}
-
-  .sg-offers{background:var(--section-alt)}
-  .sg-offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-  @media (max-width:900px){.sg-offer-grid{grid-template-columns:minmax(0,1fr)}}
-  .sg-offer,.sg-free{position:relative;background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px 24px;overflow:hidden;display:grid;gap:10px;align-content:start;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
-  .sg-offer::before,.sg-free::before{content:"";position:absolute;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--gold),var(--gold-soft));transform:translateX(-101%);transition:transform .5s ease}
-  .sg-offer:hover,.sg-free:hover{transform:translateX(4px);border-color:var(--gold);box-shadow:var(--shadow)}
-  .sg-offer:hover::before,.sg-free:hover::before{transform:translateX(0)}
-  .sg-offer h3,.sg-free h3{font-size:1.32rem;margin-top:4px}
-  .sg-offer p,.sg-free p{color:var(--ink-soft);font-size:.95rem}
-  .sg-offer p a{color:inherit}
-  .sg-offer .sg-link,.sg-free .sg-link{justify-self:start;margin-top:6px}
-  .sg-pill{justify-self:start;display:inline-block;padding:5px 12px;border-radius:999px;background:var(--navy);color:var(--gold-soft);font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-  .sg-pill.live{background:var(--gold);color:var(--navy-deep)}
-  .sg-free-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
-  @media (max-width:900px){.sg-free-row{grid-template-columns:minmax(0,1fr)}}
-  .sg-free{background:var(--ivory)}
-  .sg-ladder{margin-top:24px;background:var(--navy);border-radius:var(--radius);padding:22px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;color:#FBF8F1}
-  .sg-ladder-label{font-size:.7rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft)}
-  .sg-ladder ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 0;font-size:.93rem}
-  .sg-ladder li{display:flex;align-items:center;color:rgba(251,248,241,.85)}
-  .sg-ladder li:not(:last-child)::after{content:"→";color:var(--gold);font-weight:800;margin:0 12px}
-  .sg-ladder li b{color:#fff}
-  .sg-ladder .sg-link{margin-left:auto}
-  .sg-fine{text-align:center;color:var(--ink-soft);font-size:.86rem;margin-top:20px}
-  @media (prefers-color-scheme: dark){ .sg-pill{background:var(--navy-2)} .sg-desk-tools li b{color:var(--ink)} }
-
-  /* motion */
-  @media (prefers-reduced-motion: no-preference){
-    .sg-hero-bg img{animation:sgDrift 32s ease-in-out infinite alternate}
-    @keyframes sgDrift{from{transform:translateX(0)}to{transform:translateX(-5%)}}
-    .sg-routes path{animation:sgFlow 9s linear infinite}
-    @keyframes sgFlow{to{stroke-dashoffset:-240}}
-    .sg-hero-copy>*,.sg-voyage,.sg-meta{animation:sgIn .9s cubic-bezier(.22,.8,.3,1) both}
-    .sg-hero-copy>*:nth-child(2){animation-delay:.1s}
-    .sg-hero-copy>*:nth-child(3){animation-delay:.2s}
-    .sg-hero-copy>*:nth-child(4){animation-delay:.3s}
-    .sg-voyage{animation-name:sgInR;animation-delay:.35s}
-    .sg-meta{animation-delay:.5s}
-    @keyframes sgIn{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:none}}
-    @keyframes sgInR{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:none}}
-    .sg-v-line svg{animation:sgSail 7s ease-in-out infinite}
-    @keyframes sgSail{0%{left:0}50%{left:calc(100% - 28px)}100%{left:0}}
-    .sg-v-steps li{animation:sgIn .7s cubic-bezier(.22,.8,.3,1) both}
-    .sg-v-steps li:nth-child(1){animation-delay:.6s}.sg-v-steps li:nth-child(2){animation-delay:.75s}
-    .sg-v-steps li:nth-child(3){animation-delay:.9s}.sg-v-steps li:nth-child(4){animation-delay:1.05s}
-    .sg-track{animation:sgTick 60s linear infinite}
-    .sg-ticker:hover .sg-track{animation-play-state:paused}
-    @keyframes sgTick{to{transform:translateX(-50%)}}
-    /* scroll reveals: JS adds .sg-pre only to elements below the fold, so content stays visible without JS */
-    .sg-pre.sg-in-left{opacity:0;transform:translateX(-40px)}
-    .sg-pre.sg-in-right{opacity:0;transform:translateX(40px)}
-    .sg-in-left,.sg-in-right{transition:opacity .8s cubic-bezier(.22,.8,.3,1) var(--d,0s),transform .8s cubic-bezier(.22,.8,.3,1) var(--d,0s)}
-    .sg-ladder li{transition:opacity .5s ease,transform .5s ease}
-    .sg-pre .sg-ladder li,.sg-ladder.sg-pre li{opacity:0;transform:translateX(-14px)}
-    .sg-ladder li:nth-child(2){transition-delay:.15s}.sg-ladder li:nth-child(3){transition-delay:.3s}
-    .sg-ladder li:nth-child(4){transition-delay:.45s}.sg-ladder li:nth-child(5){transition-delay:.6s}
-  }
-  .tl-lower .tl-lines{margin-top:0}
-  .tl-lower .tl-lines{grid-template-columns:minmax(0,1fr)}
-  .tl-lower .tl-lines>div+div{border-left:0;border-top:1px solid var(--line)}
-  @media (max-width:640px){
-    .sg-hero-grid{padding-top:178px}
-    .sg-v-ports{grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);gap:8px}
-    .sg-v-ports b{white-space:normal;font-size:1rem}
-    .sg-v-line{min-width:0}
-    .sg-voyage{padding:20px 18px}
-    .sg-ladder{padding:20px}
-    .sg-ladder .sg-link{margin-left:0}
-    .sg-desk{padding:28px 22px}
-    .sg-desk li{flex-direction:column;gap:2px}
-  }
-
-  /* Blog flash — latest article band (additive, Nov 2026) */
-  .sg-blog-flash{background:var(--navy);color:#FBF8F1;padding:54px 0 58px;border-bottom:1px solid var(--gold-dim)}
-  .sg-blog-flash h2{font-size:clamp(1.65rem,3.4vw,2.45rem);margin-top:12px;text-wrap:balance;max-width:840px}
-  .sg-blog-flash-line{margin:16px 0 26px;font-size:1.05rem;line-height:1.6;color:rgba(251,248,241,.85);max-width:660px}
-  @media (max-width:640px){.sg-blog-flash{padding:42px 0 46px}}
+/* ——— chat assistant ——— */
+.chatbtn{position:fixed;right:22px;bottom:22px;z-index:90;display:inline-flex;align-items:center;gap:.55rem;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--ink);border:0;border-radius:999px;padding:.85rem 1.3rem;font:600 .92rem var(--sans);cursor:pointer;box-shadow:0 16px 40px -12px rgba(201,162,39,.8);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.chatbtn:hover{transform:translateY(-2px);box-shadow:0 22px 48px -14px rgba(201,162,39,.9)}
+.chatbtn svg{width:20px;height:20px}
+.chatpanel{position:fixed;right:22px;bottom:86px;z-index:91;width:min(380px,calc(100vw - 32px));height:min(560px,calc(100dvh - 120px));background:#fff;border:1px solid #E6DCC6;border-radius:22px;box-shadow:0 40px 90px -30px rgba(7,21,40,.5);display:none;flex-direction:column;overflow:hidden}
+.chatpanel.open{display:flex}
+.chathead{background:var(--navy);color:#fff;padding:1rem 1.2rem;display:flex;align-items:center;gap:.8rem}
+.chathead .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));display:grid;place-items:center;font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1.05rem;flex:none}
+.chathead b{display:block;font-size:.98rem}
+.chathead small{color:rgba(255,255,255,.6);font-size:.74rem}
+.chathead .x{margin-left:auto;background:none;border:0;color:rgba(255,255,255,.75);font-size:1.3rem;cursor:pointer;line-height:1}
+.chatbody{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem;background:var(--ivory)}
+.msg{max-width:86%;padding:.65rem .9rem;border-radius:16px;font-size:.9rem;line-height:1.5;animation:msgin .3s var(--ease)}
+@keyframes msgin{from{opacity:0;transform:translateY(6px)}}
+.msg.bot{background:#fff;border:1px solid #ECE4D2;border-bottom-left-radius:4px;align-self:flex-start}
+.msg.user{background:var(--navy);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.msg a{color:var(--gold);text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:.7rem 1rem;background:var(--ivory);border-top:1px solid #ECE4D2}
+.chip{border:1px solid var(--gold);background:#fff;color:var(--navy);border-radius:999px;padding:.38rem .8rem;font:500 .78rem var(--sans);cursor:pointer;transition:background .3s,color .3s}
+.chip:hover{background:var(--navy);color:var(--gold2)}
+.chatinput{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid #ECE4D2;background:#fff}
+.chatinput input{flex:1;color:var(--ink);background:var(--ivory);border:1px solid #E2D7BF;border-radius:999px;padding:.6rem 1rem;font-size:.9rem}
+.chatinput input::placeholder{color:#9AA3B2}
+.chatinput button{background:var(--navy);color:var(--gold2);border:0;border-radius:999px;padding:.6rem 1.1rem;font:600 .88rem var(--sans);cursor:pointer}
+.typing{display:inline-flex;gap:4px;padding:.8rem .9rem}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+@media (max-width:760px){.chatpanel{right:16px;bottom:82px}.chatbtn{right:16px;bottom:16px}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Saldora Global","url":"https://saldoraglobal.com/","email":"info@saldoraglobal.com","description":"US Importer of Record service for foreign brands, exporters and luxury goods.","address":{"@type":"PostalAddress","addressLocality":"New York","addressCountry":"US"}}
+</script>
 </head>
 <body>
 
-<!-- ======== SVG DEFS: Saldora lotus-and-waves mark ======== -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <g id="saldora-mark">
-      <circle cx="50" cy="50" r="48" fill="#0B1F3A"/>
-      <circle cx="50" cy="50" r="44.5" fill="none" stroke="#C9A227" stroke-width="1"/>
-      <g fill="#C9A227" stroke="#0B1F3A" stroke-width="1.1">
-        <path transform="translate(50 56) rotate(-77)" d="M0 0C-5.6 -6.4 -3.4 -13.6 0 -16C3.4 -13.6 5.6 -6.4 0 0Z"/>
-        <path transform="translate(50 56) rotate(77)" d="M0 0C-5.6 -6.4 -3.4 -13.6 0 -16C3.4 -13.6 5.6 -6.4 0 0Z"/>
-        <path transform="translate(50 56) rotate(-55)" d="M0 0C-6 -8.3 -3.6 -17.7 0 -20.8C3.6 -17.7 6 -8.3 0 0Z"/>
-        <path transform="translate(50 56) rotate(55)" d="M0 0C-6 -8.3 -3.6 -17.7 0 -20.8C3.6 -17.7 6 -8.3 0 0Z"/>
-        <path transform="translate(50 56) rotate(-33)" d="M0 0C-6.4 -9.9 -3.8 -21.1 0 -24.8C3.8 -21.1 6.4 -9.9 0 0Z"/>
-        <path transform="translate(50 56) rotate(33)" d="M0 0C-6.4 -9.9 -3.8 -21.1 0 -24.8C3.8 -21.1 6.4 -9.9 0 0Z"/>
-        <path transform="translate(50 56) rotate(-11)" d="M0 0C-6.8 -11.5 -4.1 -24.5 0 -28.8C4.1 -24.5 6.8 -11.5 0 0Z"/>
-        <path transform="translate(50 56) rotate(11)" d="M0 0C-6.8 -11.5 -4.1 -24.5 0 -28.8C4.1 -24.5 6.8 -11.5 0 0Z"/>
-      </g>
-      <circle cx="50" cy="56" r="2" fill="#0B1F3A" stroke="#C9A227" stroke-width="1"/>
-      <g fill="none" stroke="#C9A227" stroke-linecap="round">
-        <path d="M20 63q7.5 -3.6 15 0t15 0t15 0t15 0" stroke-width="2.2"/>
-        <path d="M20 69.5q7.5 -3.6 15 0t15 0t15 0t15 0" stroke-width="1.8"/>
-        <path d="M20 76q7.5 -3.6 15 0t15 0t15 0t15 0" stroke-width="1.4"/>
-      </g>
-    </g>
-  </defs>
-</svg>
+<div class="rulebar">New CBP rule from January 5, 2027: foreign importers must be CTPAT-validated or use a CTPAT-validated broker. <a href="#rule">See what it means →</a></div>
 
-<header id="site-header">
-  <div class="announce" role="note">FREE tariff consultation by email — no cost, no obligation &nbsp;·&nbsp; <a href="#tariffs">Request yours</a></div>
+<header id="top">
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Saldora Global — home">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#saldora-mark"/></svg>
-      <span>
-        <span class="brand-name">SALDORA</span>
-        <span class="brand-sub" style="display:block">Global · Freight &amp; Tools</span>
-      </span>
+    <a class="brand" href="#top" aria-label="Saldora Global home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9CF7A"/><stop offset="1" stop-color="#B8902A"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#0B1F3A" stroke="rgba(201,162,39,.4)"/><g transform="translate(32 27)" fill="url(#lg)"><path id="pt" d="M0 -15 C5 -9 5 -3 0 0 C-5 -3 -5 -9 0 -15Z"/><use href="#pt" transform="rotate(45)"/><use href="#pt" transform="rotate(90)"/><use href="#pt" transform="rotate(135)"/><use href="#pt" transform="rotate(180)" opacity=".6"/><use href="#pt" transform="rotate(225)" opacity=".8"/><use href="#pt" transform="rotate(270)"/><use href="#pt" transform="rotate(315)"/><circle r="3" fill="#0B1F3A"/></g><path d="M10 47q5.5-4 11 0t11 0t11 0t11 0" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"/><path d="M14 53q4.5-3 9 0t9 0t9 0t9 0" fill="none" stroke="#C9A227" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span><b>SALDORA</b><small>IMPORTER OF RECORD</small></span>
     </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#desks">Freight Desk</a>
-      <a href="#offers">Importer Tools</a>
-      <a href="#lane">Lanes</a>
-      <a href="#tariffs">Tariff Consultation</a>
-      <a href="calculator.html">Calculator</a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <nav class="links">
+      <a href="#service">Service</a>
+      <a href="#who">Who it's for</a>
+      <a href="#luxury">Luxury &amp; furniture</a>
+      <a href="#process">Process</a>
       <a href="#faq">FAQ</a>
-      <a href="/blog.html">Blog</a>
-      <a class="btn btn-gold btn-sm sg-shine" href="#quote">Request a Quote</a>
+      <a class="btn btn-gold" href="#contact">Get IOR Coverage</a>
     </nav>
-    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span></button>
-  </div>
-  <div class="mobile-menu" id="mobile-menu">
-    <a href="#desks">Freight Desk</a>
-    <a href="#offers">Importer Tools</a>
-    <a href="#lane">Lanes</a>
-    <a href="#tariffs">Tariff Consultation</a>
-    <a href="calculator.html">Shipment Calculator</a>
-    <a href="#how">How It Works</a>
-    <a href="#faq">FAQ</a>
-    <a href="/blog.html">Blog</a>
-    <a href="#quote">Request a Quote</a>
   </div>
 </header>
 
-<main id="top">
-
-    <!-- ======== HERO (rebuilt Oct 2026) ======== -->
-  <section class="sg-hero" aria-labelledby="sg-h1">
-    <div class="sg-hero-bg" aria-hidden="true"><img src="assets/hero-port.jpg" alt=""></div>
-    <svg class="sg-routes" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path id="sg-r1" d="M1500 560 C 1180 470, 1020 250, 760 250 S 330 380, -60 300"/>
-      <path id="sg-r2" d="M1500 640 C 1240 600, 1080 420, 820 410 S 380 520, -60 470"/>
-      <path id="sg-r3" d="M1500 470 C 1260 380, 1120 150, 880 150 S 420 230, -60 150"/>
-      <circle r="4"><animateMotion dur="26s" repeatCount="indefinite" rotate="auto"><mpath href="#sg-r1"/></animateMotion></circle>
-      <circle r="3.5"><animateMotion dur="34s" begin="-12s" repeatCount="indefinite"><mpath href="#sg-r2"/></animateMotion></circle>
-      <circle r="3"><animateMotion dur="30s" begin="-20s" repeatCount="indefinite"><mpath href="#sg-r3"/></animateMotion></circle>
-    </svg>
-    <div class="wrap sg-hero-grid">
-      <div class="sg-hero-copy">
-        <p class="sg-eyebrow">Saldora Global · Freight Desk &amp; Importer Tools</p>
-        <h1 id="sg-h1">Ocean freight into the USA. <em>Tariff clarity before you book.</em></h1>
-        <p class="sg-lede">Two desks, one standard. Our freight desk books ocean cargo into US ports through FMC-licensed partners. Our importer tools show you the tariffs, landed cost and paperwork before you commit.</p>
-        <div class="sg-ctas">
-          <a class="btn btn-gold sg-shine" href="#quote">Request a Freight Quote</a>
-          <a class="btn btn-ghost sg-shine" href="#offers">Explore Importer Tools</a>
-        </div>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow rv">US Importer of Record Service</div>
+      <h1 class="rv d1">Your goods.<br>Our name on the <em>entry.</em></h1>
+      <p class="lead rv d2">No US company? No problem. Saldora Global acts as your Importer of Record, so your products clear US Customs and reach your buyers, Amazon or 3PL warehouse, compliant from day one.</p>
+      <div class="ctas rv d3">
+        <a class="btn btn-gold" href="#contact">Request IOR Coverage <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#process">See how it works</a>
       </div>
-
-      <aside class="sg-voyage" aria-label="How a Saldora shipment moves">
-        <div class="sg-v-top"><span>Illustrative voyage</span><span class="sg-v-tag">Home lane</span></div>
-        <div class="sg-v-ports">
-          <div><b>Nhava Sheva</b><span>India</span></div>
-          <div class="sg-v-line" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M3 15h18l-2 4H5l-2-4Zm3-1V9h5v5m1 0V6h5v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-          <div class="r"><b>New York / NJ</b><span>US East Coast</span></div>
-        </div>
-        <ol class="sg-v-steps">
-          <li><b>Tariff check</b><span>Free written consultation before you book</span></li>
-          <li><b>Confirmed quote</b><span>Priced by our FMC-licensed partner, named on the quote</span></li>
-          <li><b>Booked &amp; coordinated</b><span>Documents lined up with your licensed customs broker</span></li>
-          <li><b>Delivered</b><span>To your door or warehouse, one contact throughout</span></li>
-        </ol>
-        <p class="sg-v-note">Typical transit about 35–40 days via the Cape (<a href="https://gofreight.com/blog/shipping-from-india-to-usa">GoFreight, 2026</a>). Sailings are confirmed on every quotation.</p>
-      </aside>
-    </div>
-    <div class="wrap">
-      <div class="sg-meta">
-        <div><b>Free</b><span>Tariff consultation by email</span></div>
-        <div><b>9 origin lanes</b><span>India home lane · others on enquiry</span></div>
-        <div><b>FMC-licensed</b><span>Partner named on every quotation</span></div>
-        <div><b>Free calculator</b><span>Landed cost in minutes, no sign-up</span></div>
+      <div class="trust rv d4">
+        <div><b>CTPAT-ready</b>Entries via a validated broker</div>
+        <div><b>Duties pre-funded</b>No surprise bills</div>
+        <div><b>5-year</b>Records kept for CBP</div>
       </div>
     </div>
-  </section>
-
-  <!-- ======== BLOG FLASH — latest article ======== -->
-  <section class="sg-blog-flash" id="blog" aria-labelledby="sg-blog-flash-h">
-    <div class="wrap">
-      <p class="sg-label">New on the Blog</p>
-      <h2 id="sg-blog-flash-h">FCL vs LCL from Jebel Ali: which fits your shipment</h2>
-      <p class="sg-blog-flash-line">The whole box or a share of one: how FCL and LCL are charged and handled, the 13–15 CBM rule of thumb, and which fits your volume.</p>
-      <a class="btn btn-gold sg-shine" href="/blog-fcl-vs-lcl-from-jebel-ali.html">Read the article →</a>
-    </div>
-  </section>
-
-  <!-- ======== LANE TICKER ======== -->
-  <div class="sg-ticker" aria-label="Lanes we quote into the USA">
-    <div class="sg-track">
-      <span>Nhava Sheva → New York / New Jersey</span><span>Mundra → Savannah</span><span>Chennai → Los Angeles / Long Beach</span><span>Jebel Ali → Norfolk</span><span>Shanghai → Los Angeles / Long Beach</span><span>Ho Chi Minh City → Houston</span><span>Hamburg → New York / New Jersey</span><span>Genoa → Savannah</span><span>Yokohama → Los Angeles / Long Beach</span><span>Busan → Los Angeles / Long Beach</span><span>Kaohsiung → Houston</span>
-      <span aria-hidden="true">Nhava Sheva → New York / New Jersey</span><span aria-hidden="true">Mundra → Savannah</span><span aria-hidden="true">Chennai → Los Angeles / Long Beach</span><span aria-hidden="true">Jebel Ali → Norfolk</span><span aria-hidden="true">Shanghai → Los Angeles / Long Beach</span><span aria-hidden="true">Ho Chi Minh City → Houston</span><span aria-hidden="true">Hamburg → New York / New Jersey</span><span aria-hidden="true">Genoa → Savannah</span><span aria-hidden="true">Yokohama → Los Angeles / Long Beach</span><span aria-hidden="true">Busan → Los Angeles / Long Beach</span><span aria-hidden="true">Kaohsiung → Houston</span>
+    <div class="globe rv d2" aria-hidden="true">
+      <svg viewBox="0 0 560 560">
+        <defs>
+          <radialGradient id="sph" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#1F4A80"/><stop offset=".6" stop-color="#0F2A4E"/><stop offset="1" stop-color="#081A33"/></radialGradient>
+          <linearGradient id="arcg" x1="0" x2="1"><stop offset="0" stop-color="#E9CF7A" stop-opacity="0"/><stop offset=".5" stop-color="#E9CF7A"/><stop offset="1" stop-color="#C9A227"/></linearGradient>
+          <clipPath id="cp"><circle cx="280" cy="280" r="210"/></clipPath>
+        </defs>
+        <circle cx="280" cy="280" r="250" fill="none" stroke="rgba(201,162,39,.12)"/>
+        <g class="ring"><circle cx="280" cy="280" r="250" fill="none" stroke="rgba(201,162,39,.5)" stroke-dasharray="2 14"/><circle cx="530" cy="280" r="4" fill="#E9CF7A"/></g>
+        <circle cx="280" cy="280" r="210" fill="url(#sph)"/>
+        <g clip-path="url(#cp)" fill="none" stroke="rgba(255,255,255,.09)">
+          <ellipse cx="280" cy="280" rx="210" ry="70"/><ellipse cx="280" cy="280" rx="210" ry="140"/>
+          <line x1="70" y1="280" x2="490" y2="280"/>
+          <ellipse cx="280" cy="280" rx="70" ry="210"/><ellipse cx="280" cy="280" rx="140" ry="210"/>
+          <line x1="280" y1="70" x2="280" y2="490"/>
+        </g>
+        <g clip-path="url(#cp)" fill="rgba(201,162,39,.16)">
+          <path d="M120 170q40-30 90-20t60 40q-10 30-50 30t-60 30q-30 0-40-30t0-50z"/>
+          <path d="M300 150q50-20 110 0t60 50q-20 40-70 40t-80-20q-30-30-20-70z"/>
+          <path d="M330 290q40 0 60 30t-10 70q-30 30-60 10t-20-60q5-40 30-50z"/>
+          <path d="M160 300q30-10 50 20t0 80q-20 30-40 10t-20-60q0-40 10-50z"/>
+        </g>
+        <circle cx="430" cy="320" r="210" fill="none" stroke="none"/>
+        <!-- US destination -->
+        <circle cx="175" cy="215" r="5" fill="#E9CF7A"/><circle class="pulse" cx="175" cy="215" r="5" fill="none" stroke="#E9CF7A"/>
+        <!-- origins -->
+        <circle cx="395" cy="250" r="3.5" fill="#fff"/><circle cx="440" cy="200" r="3.5" fill="#fff"/><circle cx="330" cy="185" r="3.5" fill="#fff"/><circle cx="365" cy="330" r="3.5" fill="#fff"/><circle cx="460" cy="260" r="3.5" fill="#fff"/>
+        <path class="arc" d="M395 250 Q290 110 175 215"/>
+        <path class="arc a2" d="M440 200 Q310 60 175 215"/>
+        <path class="arc a3" d="M330 185 Q250 120 175 215"/>
+        <path class="arc a4" d="M365 330 Q260 230 175 215"/>
+        <path class="arc a5" d="M460 260 Q330 90 175 215"/>
+      </svg>
+      <div class="floatcard fc1"><span class="dot"></span>Entry status<b>Released by CBP</b></div>
+      <div class="floatcard fc2">Duties<b>Pre-funded · Paid on arrival</b></div>
     </div>
   </div>
+</section>
 
-  <!-- ======== TWO BUSINESSES ======== -->
-  <section class="sg-two" id="desks" aria-labelledby="sg-two-h">
-    <div class="wrap">
-      <div class="sg-head">
-        <p class="sg-label">One company, two ways to help</p>
-        <h2 id="sg-two-h">Book the freight. <em>Know the cost first.</em></h2>
-        <p>Use either desk on its own, or both together. Most importers start with a free tool and end with a booked container.</p>
-      </div>
-      <div class="sg-desks">
-        <article class="sg-desk sg-desk-freight sg-in-left">
-          <div class="sg-desk-num">Desk 01</div>
-          <h3>Freight Desk</h3>
-          <p class="sg-desk-lede">Ocean freight into the USA, sold as a disclosed agent of an FMC-licensed forwarder / NVOCC.</p>
-          <ul>
-            <li><b>FCL &amp; LCL</b> full and shared containers</li>
-            <li><b>Door-to-door</b> origin pickup to your warehouse</li>
-            <li><b>Customs coordination</b> through licensed customs brokers</li>
-            <li><b>India home lane</b> plus 8 origins on enquiry</li>
-          </ul>
-          <div class="sg-desk-ctas"><a class="btn btn-gold sg-shine" href="#quote">Request a Quote</a><a class="sg-link" href="#lane">See the lanes →</a></div>
-        </article>
-        <article class="sg-desk sg-desk-tools sg-in-right">
-          <div class="sg-desk-num">Desk 02</div>
-          <h3>Importer Tools</h3>
-          <p class="sg-desk-lede">Calculators, tariff reviews and readiness kits, so the duty bill never surprises you.</p>
-          <ul>
-            <li><b>Shipment Calculator</b> free, available now</li>
-            <li><b>Tariff Consultation</b> free, by email</li>
-            <li><b>ISF-Readiness Kit</b> coming soon · $29</li>
-            <li><b>Tariff Watch</b> coming soon · $79/month</li>
-            <li><b>Tariff Exposure Review</b> coming soon · $249</li>
-          </ul>
-          <div class="sg-desk-ctas"><a class="btn btn-navy sg-shine" href="calculator.html">Open the Calculator</a><a class="sg-link" href="#offers">See all tools →</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Luxury furniture</span><span>Designer lighting</span><span>Fine textiles</span><span>Leather goods</span><span>Home décor</span><span>Jewellery &amp; accessories</span><span>Premium apparel</span><span>Art &amp; collectibles</span><span>Direct-to-consumer brands</span><span>Amazon FBA inventory</span>
+  <span>Luxury furniture</span><span>Designer lighting</span><span>Fine textiles</span><span>Leather goods</span><span>Home décor</span><span>Jewellery &amp; accessories</span><span>Premium apparel</span><span>Art &amp; collectibles</span><span>Direct-to-consumer brands</span><span>Amazon FBA inventory</span>
+</div></div>
 
-  <!-- ======== OFFERS ======== -->
-  <section class="sg-offers" id="offers" aria-labelledby="sg-off-h">
-    <div class="wrap">
-      <div class="sg-head center">
-        <p class="sg-label">What Saldora sells</p>
-        <h2 id="sg-off-h">Tariff clarity, <em>priced in the open.</em></h2>
-        <p>Three paid services, priced where you can see them, plus the free tools and the freight desk they sit on top of.</p>
+<section class="rule" id="rule">
+  <div class="wrap">
+    <div class="rule-card rv">
+      <div class="rule-copy">
+        <div class="eyebrow">The January 5, 2027 rule</div>
+        <h2>The rules for foreign importers are <em>changing.</em></h2>
+        <p>Under CBP's interim final rule, from January 5, 2027 a foreign importer of record can only enter goods for consumption if it is CTPAT-validated, or uses a licensed customs broker that is.</p>
+        <p>A US mailing address or US incorporation on its own will no longer make a company a US importer. If you've been importing as a foreign company, your setup may stop working. Saldora gives you a compliant path, without building a US entity yourself.</p>
+        <p class="src">Source: CBP, <a href="https://www.federalregister.gov/documents/2026/11/06/2026-22735/heightened-requirements-for-foreign-importers-of-record" target="_blank" rel="noopener">"Heightened Requirements for Foreign Importers of Record,"</a> Federal Register, Nov 6, 2026.</p>
       </div>
-      <div class="sg-offer-grid">
-        <article class="sg-offer sg-in-left">
-          <span class="sg-pill">Coming soon · $29</span>
-          <h3>ISF-Readiness Kit</h3>
-          <p>Checklists and templates so your filer gets complete ISF data on time. Late or inaccurate ISF filings can draw liquidated damages of up to $5,000 per violation (<a href="https://www.ghy.com/trade-talk/us-importer-security-filing-isf/">source</a>).</p>
-          <a class="sg-link" href="#waitlist" data-pick="ISF-Readiness Kit launch">Get the launch notice →</a>
-        </article>
-        <article class="sg-offer sg-in-left" style="--d:.12s">
-          <span class="sg-pill">Coming soon · $79/month</span>
-          <h3>Tariff Watch</h3>
-          <p>Duty-change alerts on the HTS codes and origins you import. Each alert will be checked by a person before it reaches you, with the dollar impact in plain English.</p>
-          <a class="sg-link" href="#waitlist" data-pick="Tariff Watch waitlist">Join the waitlist →</a>
-        </article>
-        <article class="sg-offer sg-in-left" style="--d:.24s">
-          <span class="sg-pill">Coming soon · $249</span>
-          <h3>Tariff Exposure Review</h3>
-          <p>A deeper written review of the duties and additional tariffs across your product line, dated and sourced. General information, confirmed by a licensed customs broker.</p>
-          <a class="sg-link" href="#waitlist" data-pick="Tariff Exposure Review waitlist">Join the waitlist →</a>
-        </article>
-      </div>
-      <div class="sg-free-row">
-        <article class="sg-free sg-in-right">
-          <span class="sg-pill live">Free · Available now</span>
-          <h3>Shipment Calculator</h3>
-          <p>CBM, chargeable weight, container capacity and a US landed-cost estimate with duty, MPF and HMF. No sign-up.</p>
-          <a class="sg-link" href="calculator.html">Open the calculator →</a>
-        </article>
-        <article class="sg-free sg-in-right" style="--d:.12s">
-          <span class="sg-pill live">Free · By email</span>
-          <h3>Free Tariff Consultation</h3>
-          <p>Send your lane and goods; get a written reply on the tariff picture and what to confirm with your broker, before you book.</p>
-          <a class="sg-link" href="#tariffs">How it works →</a>
-        </article>
-      </div>
-      <div class="sg-ladder sg-in-left">
-        <span class="sg-ladder-label">The Saldora ladder</span>
-        <ol>
-          <li>Free tools</li><li>ISF Kit · $29</li><li>Tariff Watch · $79/mo</li><li>Exposure Review · $249</li><li><b>Freight booked with FMC-licensed partners</b></li>
-        </ol>
-        <a class="sg-link light" href="#quote">Request a freight quote →</a>
-      </div>
-      <p class="sg-fine">Paid products are not on sale yet. Join the waitlist and we'll email you at launch. No card, no obligation.</p>
-    </div>
-  </section>
-
-  <!-- ======== LANE ======== -->
-  <section class="lane-sec" id="lane">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="label">The Lane</div>
-        <h2>Worldwide origins. <span class="gold">One destination: the USA.</span></h2>
-        <p>Our home lane is India to the United States. From there, Saldora is built to grow desk by desk across Asia and Europe, always into one destination: the USA.</p>
-      </div>
-      <div class="lane-visual reveal">
-        <div class="country-selector" id="country-selector" role="group" aria-label="Choose an origin country">
-          <span class="cs-label">Choose an origin country — see its ports &amp; US gateways</span>
-          <button type="button" class="chip-btn is-active" data-country="india" aria-pressed="true">India<em>Home lane</em></button>
-          <button type="button" class="chip-btn" data-country="uae" aria-pressed="false">UAE · Dubai</button>
-          <button type="button" class="chip-btn" data-country="china" aria-pressed="false">China</button>
-          <button type="button" class="chip-btn" data-country="vietnam" aria-pressed="false">Vietnam</button>
-          <button type="button" class="chip-btn" data-country="korea" aria-pressed="false">South Korea</button>
-          <button type="button" class="chip-btn" data-country="japan" aria-pressed="false">Japan</button>
-          <button type="button" class="chip-btn" data-country="taiwan" aria-pressed="false">Taiwan</button>
-          <button type="button" class="chip-btn" data-country="germany" aria-pressed="false">Germany</button>
-          <button type="button" class="chip-btn" data-country="italy" aria-pressed="false">Italy</button>
-          <a class="chip-more" href="#quote">+ more on enquiry</a>
-        </div>
-        <div class="explorer-grid">
-          <div class="ports-panel">
-            <div class="ports-kicker">Origin ports</div>
-            <h3 id="ports-country">India</h3>
-            <div class="port-list" id="ports-list"></div>
-            <p class="ports-hint">Tap a port — in this list or on the map — to start a quote from there. Every lane runs to both US gateways.</p>
-          </div>
-          <div class="route-wrap">
-            <svg id="route-svg" viewBox="0 0 1000 500" role="img" aria-label="World map with illustrative routes from India to New York / New Jersey and Los Angeles / Long Beach">
-              <defs>
-                <marker id="arrow-head" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                  <path d="M0 0 L10 5 L0 10 z" fill="#C9A227"/>
-                </marker>
-              </defs>
-              <path class="graticule" d="M100 0 V500 M200 0 V500 M300 0 V500 M400 0 V500 M500 0 V500 M600 0 V500 M700 0 V500 M800 0 V500 M900 0 V500 M0 100 H1000 M0 200 H1000 M0 300 H1000 M0 400 H1000"/>
-              <g aria-hidden="true">
-                <path class="land" d="M33 59 L53 45 L97 45 L139 45 L172 49 L200 52 L236 49 L250 56 L261 73 L267 94 L272 108 L281 87 L286 73 L300 73 L319 80 L333 101 L322 115 L306 136 L294 150 L289 164 L281 175 L275 185 L278 196 L275 203 L272 192 L264 189 L253 189 L242 189 L231 196 L231 210 L236 224 L247 224 L256 217 L256 231 L269 238 L278 259 L286 266 L278 262 L264 248 L250 241 L236 234 L222 227 L208 220 L200 210 L194 206 L186 189 L178 178 L172 171 L164 164 L158 150 L156 129 L150 115 L136 98 L114 84 L92 80 L78 84 L61 91 L50 84 L39 77 Z"/>
-                <path class="land" d="M375 80 L411 52 L439 42 L431 21 L403 10 L367 17 L347 35 L344 52 L356 70 Z"/>
-                <path class="land" d="M286 266 L303 252 L322 255 L339 262 L356 273 L361 287 L378 297 L403 318 L394 336 L389 360 L372 374 L356 388 L342 409 L339 427 L328 434 L319 451 L314 469 L311 479 L306 479 L297 458 L297 423 L300 395 L306 367 L306 353 L292 343 L283 322 L278 308 L275 294 L281 283 L286 276 Z"/>
-                <path class="land" d="M483 168 L472 185 L461 203 L456 220 L453 234 L456 248 L464 262 L475 273 L489 273 L506 269 L517 276 L525 276 L525 297 L533 315 L536 332 L536 353 L539 371 L545 392 L553 406 L569 409 L581 399 L589 388 L592 381 L597 367 L600 350 L606 332 L608 315 L611 297 L614 283 L622 269 L633 255 L642 248 L630 252 L619 248 L617 241 L611 238 L608 220 L603 206 L597 192 L594 189 L592 182 L589 182 L575 178 L558 178 L542 178 L531 171 L528 161 L514 161 L500 164 L492 168 Z"/>
-                <path class="land" d="M475 161 L475 140 L494 136 L497 129 L489 122 L497 115 L506 112 L514 105 L522 101 L522 91 L514 87 L514 80 L522 70 L533 63 L544 52 L561 45 L583 45 L611 52 L644 52 L683 49 L722 45 L764 42 L800 35 L839 38 L875 42 L911 45 L944 49 L978 56 L994 63 L994 70 L978 77 L972 80 L956 87 L942 105 L936 112 L933 94 L919 84 L900 98 L894 112 L892 129 L881 133 L869 140 L861 143 L853 150 L839 157 L833 164 L836 178 L836 188 L831 199 L822 210 L808 217 L800 224 L797 238 L800 248 L794 259 L789 269 L783 280 L781 287 L775 269 L772 255 L769 241 L764 234 L758 231 L753 217 L747 213 L739 220 L731 231 L725 241 L722 245 L717 259 L711 255 L706 241 L700 224 L697 217 L689 210 L678 206 L669 203 L658 199 L656 196 L650 199 L642 203 L639 196 L642 206 L653 206 L661 213 L664 213 L658 224 L653 231 L644 238 L631 245 L622 248 L619 245 L617 234 L611 220 L606 213 L600 203 L597 192 L597 185 L600 171 L594 164 L583 164 L575 161 L564 161 L561 154 L553 147 L542 140 L536 133 L519 136 L517 140 L508 143 L500 154 L497 157 L494 161 L486 164 Z"/>
-                <path class="land" d="M486 115 L494 108 L497 101 L492 94 L486 87 L481 91 L478 101 L483 108 L486 112 Z"/>
-                <path class="land" d="M861 182 L867 175 L875 171 L883 168 L889 164 L892 154 L894 140 L892 133 L886 140 L883 157 L878 168 L869 171 L864 178 Z"/>
-                <path class="land" d="M850 168 L858 168 L858 157 L853 150 L847 157 Z"/>
-                <path class="land" d="M836 201 L840 205 L836 212 L832 206 Z"/>
-                <path class="land" d="M519 136 L525 136 L531 136 L536 133 L539 136 L542 143 L550 147 L550 150 L547 154 L544 157 L544 154 L542 150 L536 147 L531 143 L528 140 L522 136 Z"/>
-                <path class="land" d="M764 273 L775 283 L786 297 L794 311 L792 311 L781 301 L769 283 Z"/>
-                <path class="land" d="M803 287 L811 280 L822 273 L831 283 L828 294 L819 301 L808 297 L803 290 Z"/>
-                <path class="land" d="M794 311 L806 311 L817 315 L817 318 L803 318 L794 315 Z"/>
-                <path class="land" d="M864 294 L878 297 L892 301 L906 308 L917 322 L908 322 L897 315 L883 304 L869 301 L864 297 Z"/>
-                <path class="land" d="M817 367 L814 381 L819 399 L825 409 L839 409 L853 402 L861 402 L867 402 L872 406 L878 413 L883 416 L889 423 L900 423 L908 423 L917 420 L922 406 L925 392 L925 378 L919 364 L911 357 L906 353 L897 343 L894 332 L894 329 L892 350 L886 353 L878 346 L878 336 L875 332 L869 329 L864 332 L858 339 L850 339 L844 346 L839 350 L831 357 L825 360 Z"/>
-                <path class="land" d="M622 346 L628 343 L636 339 L639 350 L633 364 L631 374 L625 378 L622 371 L619 357 Z"/>
-              </g>
-              <text class="svg-us" x="228" y="176" text-anchor="middle">USA</text>
-              <g id="map-arcs"></g>
-              <g id="map-ports"></g>
-              <g aria-hidden="true">
-                <circle class="gw-halo" cx="294" cy="148" r="16"/>
-                <circle class="gw-ring" cx="294" cy="148" r="10"/>
-                <circle class="gw-dot" cx="294" cy="148" r="5.5"/>
-                <circle class="gw-halo" cx="172" cy="172" r="16"/>
-                <circle class="gw-ring" cx="172" cy="172" r="10"/>
-                <circle class="gw-dot" cx="172" cy="172" r="5.5"/>
-              </g>
-            </svg>
-            <div class="gw-label gw-label--ny" style="left:29.4%;top:29.6%" aria-hidden="true"><strong>New York / New Jersey</strong><span>US EAST COAST</span></div>
-            <div class="gw-label gw-label--la" style="left:17.2%;top:34.4%" aria-hidden="true"><strong>Los Angeles / Long Beach</strong><span>US WEST COAST</span></div>
-            <div class="map-country-label" id="map-country-label" aria-hidden="true">India</div>
-          </div>
-        </div>
-        <p class="lane-note">Illustrative lanes — routings, sailings and availability are confirmed with every quotation.</p>
-      </div>
-      <div class="lane-guides" aria-label="Lane guides"><span>Lane guides</span><a href="india.html">India</a><a href="uae.html">UAE · Dubai</a><a href="china.html">China</a><a href="vietnam.html">Vietnam</a><a href="germany.html">Germany</a><a href="italy.html">Italy</a><a href="japan.html">Japan</a><a href="south-korea.html">South Korea</a><a href="taiwan.html">Taiwan</a></div>
-    </div>
-  </section>
-
-  <!-- ======== SERVICES ======== -->
-  <section id="services">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="label">What We Do</div>
-        <h2>Freight sales, done properly.</h2>
-        <p>Saldora Global is a sales agency, not a carrier. We find the right sailing and price for your cargo through FMC-licensed partners, help you understand the tariff picture before you commit — and stay with the shipment until it is delivered.</p>
-      </div>
-      <div class="svc-grid">
-        <article class="svc featured reveal">
-          <div class="svc-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/><circle cx="19" cy="7" r="1.2"/></svg>
-          </div>
-          <h3>Free Tariff Consultation — by Email <span class="badge">Free</span></h3>
-          <p>Before you place an order, email us the basics of your shipment. We review the current US tariff landscape for your origin country, how duties are calculated, what Section 301 and reciprocal tariffs mean in practice, and the classification questions your goods raise — and reply in writing, so you know the shape of the bill before the cargo sails. It is general information only: final classification and duty are always confirmed by a licensed customs broker.</p>
-          <span class="svc-tag">Free · by email · written reply · no obligation</span>
-        </article>
-        <article class="svc reveal">
-          <div class="svc-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-4 9 4v8l-9 4-9-4z"/><path d="M3 8l9 4 9-4"/><path d="M12 12v8"/></svg>
-          </div>
-          <h3>FCL — Full Container Load</h3>
-          <p>Dedicated 20ft and 40ft containers for importers with regular or larger-volume cargo. We match your shipment to sailings and equipment through our partner forwarder, and confirm the full landed picture before you commit.</p>
-          <span class="svc-tag">Best for regular importers</span>
-        </article>
-        <article class="svc reveal">
-          <div class="svc-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4z"/><path d="M13 4h7v7h-7z"/><path d="M4 13h7v7H4z"/><path d="M13 13h7v7h-7z"/></svg>
-          </div>
-          <h3>LCL — Less Than Container Load</h3>
-          <p>Smaller shipment? Share container space and pay for the volume you use. A practical way for growing importers to bring in samples, first orders, and mixed cargo without waiting to fill a container.</p>
-          <span class="svc-tag">Best for smaller &amp; first shipments</span>
-        </article>
-        <article class="svc reveal">
-          <div class="svc-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V7l9-4 9 4v10"/><path d="M3 17h18"/><path d="M10 21v-6h4v6"/><path d="M10 17h4"/></svg>
-          </div>
-          <h3>Door-to-Door Coordination</h3>
-          <p>Port-to-port is rarely the whole journey. Through our partner forwarder we coordinate the full movement — origin handling, ocean leg, US arrival, and final delivery to your warehouse or door — as one managed booking.</p>
-          <span class="svc-tag">One booking, start to finish</span>
-        </article>
-        <article class="svc reveal">
-          <div class="svc-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><path d="M10 12h5"/><path d="M10 16h5"/></svg>
-          </div>
-          <h3>Customs-Clearance Coordination</h3>
-          <p>US customs entry is handled by licensed customs brokers. We coordinate your documents — commercial invoice, packing list, bill of lading — with the broker through our partner, so clearance is ready when the vessel arrives, not after.</p>
-          <span class="svc-tag">Via licensed customs brokers</span>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======== FREE EMAIL TARIFF CONSULTATION ======== -->
-  <section class="tariff-sec" id="tariffs">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="label">Free Tariff Consultation — by Email</div>
-        <div class="free-row"><span class="free-pill">Free</span></div>
-        <h2>Free tariff consultation — <span class="gold">by email.</span></h2>
-        <p>US tariffs on imported goods have changed repeatedly and can shift with little notice. Email us the basics of your shipment and our freight desk will review the tariff picture for your lane and your goods — and reply in writing, free of charge, before you book anything.</p>
-      </div>
-      <div class="tariff-grid">
-        <div class="t-card navy reveal">
-          <h3>What to send us</h3>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>What the goods are</strong> — a plain description is fine, plus how they are packed if you know it</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Origin port &amp; country</strong> — where the cargo ships from (e.g. Nhava Sheva, India)</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>US destination</strong> — port, city, or delivery ZIP</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>FCL or LCL, and rough volume / weight</strong> — container size, or total kg and CBM; an estimate is fine</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Any timing pressure</strong> — a ready date, a hard deadline, or simply "no rush"</span></li>
-          </ul>
-          <div class="t-cta">
-            <a class="btn btn-gold" href="mailto:info@saldoraglobal.com?subject=Enquiry&amp;body=FREE%20TARIFF%20CONSULTATION%20REQUEST%0A%0A1.%20What%20the%20goods%20are%20%28plain%20description%29%3A%0A2.%20Origin%20port%20%2F%20country%3A%0A3.%20US%20destination%3A%0A4.%20FCL%20or%20LCL%2C%20and%20rough%20volume%20%2F%20weight%3A%0A5.%20Any%20timing%20pressure%20or%20deadline%3A%0A%0AName%20%26%20company%3A">Request your free consultation</a>
-            <a class="btn btn-ghost" href="#quote">Request a Quote</a>
-          </div>
-          <p class="small">The button opens your email app with the checklist above as a fill-in template — just complete the lines and press send. Nothing is sent or stored by this page.</p>
-        </div>
-        <div class="t-card reveal">
-          <h3>What you receive</h3>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span>A written reply reviewing <strong>what the tariff picture looks like for your lane and your goods</strong> — the duties and additional tariffs that may apply, dated to the day we write</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span>The <strong>classification and duty questions your shipment raises</strong> — what will need pinning down, and why it matters to your landed cost</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>What to verify before booking</strong> — with your supplier and with a licensed customs broker — so nothing surprises you at entry</span></li>
-          </ul>
-          <hr class="t-divider" />
-          <h4>What it is — and is not</h4>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M6 12h12"/></svg><span><strong>General information only.</strong> The consultation is not a binding HTS classification and not a final duty figure — both are confirmed by a licensed customs broker for your actual entry.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M6 12h12"/></svg><span><strong>No freight rates or bookings.</strong> The consultation itself produces no rates and books nothing. If you want pricing afterwards, it comes separately, in writing, from our FMC-licensed partner.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M6 12h12"/></svg><span><strong>Not customs brokerage.</strong> We do not file entries with US Customs and Border Protection or act for you before CBP.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M6 12h12"/></svg><span><strong>Not legal advice.</strong> For legal questions about trade remedies or compliance, consult a trade attorney.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M6 12h12"/></svg><span><strong>No guarantees.</strong> Tariff rates can change after we reply. Every figure we share is dated and marked as an estimate.</span></li>
-          </ul>
-          <p class="small">Consultations are general educational guidance to help you plan. We work alongside licensed customs brokers and introduce one if you need one.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======== FREE TOOLS (added Oct 2026) ======== -->
-  <section class="tools-sec" id="tools">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">Free Tools</div>
-        <h2>Try the numbers right here.</h2>
-        <p>A quick landed-cost check, launch notices for the paid tools, and a free 2027 planner. Send any result to our freight desk for a quote from our FMC-licensed partner.</p>
-      </div>
-
-      <div class="tl-grid">
-        <div class="tl-console" aria-labelledby="tl-h">
-          <div class="tl-bar"><span id="tl-h">Quick estimate · Ocean</span><span class="tl-ex">Example figures · edit them</span></div>
-          <div class="tl-in">
-            <label for="q-ctn">Cartons<input id="q-ctn" type="number" min="0" step="1" inputmode="numeric" value="120"></label>
-            <label for="q-dim">L × W × H cm<input id="q-dim" type="text" value="60x40x45" autocomplete="off"></label>
-            <label for="q-kg">kg per carton<input id="q-kg" type="number" min="0" step="any" value="18.5"></label>
-            <label for="q-val">Goods value USD<input id="q-val" type="number" min="0" step="any" value="18500"></label>
-            <label for="q-duty">Duty % you were given<input id="q-duty" type="number" min="0" step="any" value="6.5"></label>
-            <label for="q-fr">Freight USD<input id="q-fr" type="number" min="0" step="any" value="1450"></label>
-          </div>
-          <p class="tl-err" id="q-err" role="alert"></p>
-          <div class="tl-out">
-            <div><span>Volume</span><b id="r-cbm">–</b></div>
-            <div><span>LCL chargeable</span><b id="r-wm">–</b></div>
-            <div><span>Duty + MPF + HMF</span><b id="r-fees">–</b></div>
-          </div>
-          <div class="tl-fill">
-            <div class="tl-t"><span>20′ container · volume</span><b id="r-vol">–</b></div>
-            <div class="tl-meter"><i id="r-vbar"></i></div>
-            <div class="tl-t"><span>20′ container · payload</span><b id="r-wt">–</b></div>
-            <div class="tl-meter"><i id="r-wbar"></i></div>
-          </div>
-          <div class="tl-total"><span>Landed cost estimate</span><b id="r-total">–</b></div>
-          <p class="tl-note">Capacity estimate only: it doesn't check carton fit or stacking. Fees use the FY2026 MPF limits. Not a classification or a final duty figure; confirm with a licensed customs broker.</p>
-          <a class="btn btn-gold btn-sm" href="calculator.html" style="margin:0 18px 18px">Open the full calculator →</a>
-        </div>
-
-        <form class="tl-form" id="waitlist" data-signup="tools-waitlist" data-success="Thanks. We'll email you when what you picked is ready." novalidate>
-          <h3>Get notified at launch</h3>
-          <p>Pick what you want to hear about. Each choice is tagged, so you only get emails about what you ticked.</p>
-          <fieldset>
-            <legend class="sr">Notify me about</legend>
-            <label><input type="checkbox" name="intent" value="Tariff Watch waitlist"> Tariff Watch</label>
-            <label><input type="checkbox" name="intent" value="Tariff Exposure Review waitlist"> Tariff Exposure Review</label>
-            <label><input type="checkbox" name="intent" value="ISF-Readiness Kit launch"> ISF-Readiness Kit</label>
-          </fieldset>
-          <label for="wl-email" class="sr">Email address</label>
-          <div class="tl-row"><input id="wl-email" type="email" placeholder="you@company.com" autocomplete="email" required><button class="btn btn-navy" type="submit">Notify me</button></div>
-          <label class="tl-consent"><input type="checkbox" name="consent"> Saldora Global may email me about the items I ticked.</label>
-          <p class="tl-privacy">We use your email only for what you ticked and never sell or share it. Sign-ups reach our inbox through FormSubmit. To unsubscribe, reply "unsubscribe" to any email or write to <a href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a>.</p>
-          <p class="form-msg" role="status"></p>
-        </form>
-      </div>
-
-      <div class="tl-grid tl-lower">
-        <form class="tl-form tl-planner" data-signup="planner" data-intent="Mini Yearly Planner 2027" data-reveal="planner-link" data-success="Thanks. Your planner is ready below." novalidate>
-          <div class="label">Free download</div>
-          <h3>Mini Yearly Planner 2027</h3>
-          <p>A one-page 2027 calendar with US federal holidays and a customs cheat sheet, so you can plan sailings around cut-offs.</p>
-          <label for="pl-email" class="sr">Email address</label>
-          <div class="tl-row"><input id="pl-email" type="email" placeholder="you@company.com" autocomplete="email" required><button class="btn btn-gold" type="submit">Get the planner</button></div>
-          <label class="tl-consent"><input type="checkbox" name="consent"> Saldora Global may email me the planner and occasional tariff updates.</label>
-          <p class="tl-privacy">Unsubscribe any time by replying "unsubscribe" or writing to <a href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a>. We never sell or share your email.</p>
-          <p class="form-msg" role="status"></p>
-          <a id="planner-link" class="btn btn-outline btn-sm" href="assets/saldora-mini-yearly-planner-2027.pdf" download hidden>Download the planner (PDF)</a>
-        </form>
-        <div class="tl-lines">
-        <div><h3>What we do</h3><ul>
-          <li>Free calculators and tariff consultations, marked as estimates</li>
-          <li>Sell ocean freight as a disclosed agent of an FMC-licensed forwarder / NVOCC</li>
-          <li>Coordinate documents with our partner and licensed customs brokers</li>
-          <li>Explain duties in plain English, dated to the day we write</li></ul></div>
-        <div class="no"><h3>What we don't do</h3><ul>
-          <li>Give binding HTS classifications or final duty figures</li>
-          <li>File customs entries or ISF with CBP</li>
-          <li>Issue bills of lading, or contract with carriers in our own name</li>
-          <li>Act as a customs broker, carrier or licensed intermediary</li></ul></div>
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======== HOW IT WORKS ======== -->
-  <section class="how-sec" id="how">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="label">How It Works</div>
-        <h2>From enquiry to delivery, in four steps.</h2>
-        <p>No portals to learn, no call centres. You deal with Saldora; our FMC-licensed partner forwarder / NVOCC operates the booking.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal">
-          <div class="step-num">01</div>
-          <h3>Enquiry &amp; free tariff review</h3>
-          <p>Tell us the origin, destination, cargo, and ready date — two minutes, no obligation. Ask for the free email tariff consultation and we will review the duty picture in writing before you decide.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step-num">02</div>
-          <h3>Quote from a licensed partner</h3>
-          <p>Our partner forwarder / NVOCC prices the shipment. You receive a clear quotation with its validity and what it includes — no rate is ever quoted before the partner confirms it.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step-num">03</div>
-          <h3>Booking &amp; documents</h3>
-          <p>On your approval, the partner books the sailing and issues the transport documents. We coordinate paperwork and keep you updated as the cargo moves.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step-num">04</div>
-          <h3>Arrival &amp; delivery</h3>
-          <p>Customs entry is coordinated through licensed brokers, and delivery is arranged to your door or warehouse. One contact — us — the whole way.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======== QUOTE ======== -->
-  <section class="quote-sec" id="quote">
-    <div class="wrap">
-      <div class="quote-grid">
-        <div class="quote-copy reveal">
-          <div class="label">Request a Quote</div>
-          <h2>Tell us what&rsquo;s moving. We&rsquo;ll do the rest.</h2>
-          <p>Fill in the form and your email app will open with everything addressed to our freight desk — just press send. Prefer to write your own email? Send these details to <strong>info@saldoraglobal.com</strong>:</p>
-          <ul class="send-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Origin port</strong> — where the cargo is (e.g. Nhava Sheva)</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>US destination</strong> — port, city, or delivery ZIP</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Cargo description</strong> — what it is and how it is packed</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Weight &amp; volume</strong> — total kg and CBM, or container size</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Ready date</strong> — when the cargo can move</span></li>
-          </ul>
-          <div class="direct-box">
-            <h3>Freight desk</h3>
-            <a href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a>
-            <p>For all enquiries — quotes, bookings, and general questions.</p>
-            <p>Saldora Global · Staten Island, New York</p>
-          </div>
-        </div>
-        <form class="quote-form reveal" id="quote-form">
-          <div class="form-row">
-            <div class="field">
-              <label for="f-origin">Origin port <span>*</span></label>
-              <input id="f-origin" name="origin" type="text" placeholder="e.g. Nhava Sheva, India" required />
-            </div>
-            <div class="field">
-              <label for="f-dest">US destination <span>*</span></label>
-              <input id="f-dest" name="destination" type="text" placeholder="e.g. New York / warehouse ZIP" required />
-            </div>
-          </div>
-          <div class="field">
-            <label for="f-cargo">Cargo description <span>*</span></label>
-            <textarea id="f-cargo" name="cargo" placeholder="What is the cargo, and how is it packed? (cartons, pallets, crates…)" required></textarea>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="f-weight">Weight &amp; volume <span>*</span></label>
-              <input id="f-weight" name="weight" type="text" placeholder="e.g. 4,200 kg · 18 CBM" required />
-            </div>
-            <div class="field">
-              <label for="f-ready">Ready date</label>
-              <input id="f-ready" name="ready" type="date" />
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="f-type">Shipment type</label>
-              <select id="f-type" name="type">
-                <option value="">Not sure yet</option>
-                <option>FCL — full container</option>
-                <option>LCL — shared container</option>
-                <option>Door-to-door</option>
-                <option>Tariff consultation only</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="f-name">Your name &amp; company</label>
-              <input id="f-name" name="name" type="text" placeholder="Name · Company" />
-            </div>
-          </div>
-          <div class="field">
-            <label for="f-tariff">Free email tariff consultation?</label>
-            <select id="f-tariff" name="tariff">
-              <option>Yes — please review my tariffs by email</option>
-              <option>No — quote only</option>
-            </select>
-          </div>
-          <div class="form-actions">
-            <button type="submit" class="btn btn-navy">Compose Quote Email</button>
-            <button type="button" class="btn btn-outline" id="copy-btn">Copy Details</button>
-          </div>
-          <p class="form-status" id="form-status" role="status"></p>
-          <p class="form-note">This opens your email app addressed to info@saldoraglobal.com — nothing is sent or stored by this page. Quotations are issued by an FMC-licensed partner forwarder / NVOCC and confirmed in writing before any booking.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======== FAQ ======== -->
-  <section id="faq">
-    <div class="wrap">
-      <div class="sec-head center reveal">
-        <div class="label center">Questions</div>
-        <h2>Straight answers, up front.</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq reveal">
-          <button type="button" aria-expanded="false">What is the free email tariff consultation?
-            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Email us five things — what the goods are, the origin port and country, the US destination, FCL or LCL with rough volume and weight, and any timing pressure — and our freight desk replies in writing: the tariff picture for your lane and goods, the classification and duty questions your shipment raises, and what to verify before booking. It is completely free and carries no obligation. It is general information only — not a binding HTS classification or a final duty figure — and it includes no freight rates and makes no booking.</div>
-        </div>
-        <div class="faq reveal">
-          <button type="button" aria-expanded="false">Will you give me my exact HTS code and duty rate?
-            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">No. We explain how classification and duty work and show you the likely range, but the final HTS code and duty rate for a specific entry must be confirmed by a licensed customs broker. We are happy to introduce one, and our partner forwarder can coordinate clearance through one.</div>
-        </div>
-        <div class="faq reveal">
-          <button type="button" aria-expanded="false">Who issues my bill of lading?
-            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Your bill of lading is issued by our licensed partner forwarder / NVOCC (or the ocean carrier through them) — never by Saldora Global. We are the sales agency that arranges your booking; the FMC-licensed partner is the transportation intermediary of record, and it is named on every quotation.</div>
-        </div>
-        <div class="faq reveal">
-          <button type="button" aria-expanded="false">How does pricing work?
-            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Ocean rates move with capacity, season, and surcharges, so we never publish or promise a rate in advance. Send an enquiry and our partner prices your exact shipment; your written quotation states the rate, what it includes, and how long it stays valid. If you accept, that confirmed quote is what you book at.</div>
-        </div>
-        <div class="faq reveal">
-          <button type="button" aria-expanded="false">Which ports do you cover?
-            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Our core lane is India to the USA — Nhava Sheva, Mundra, and Chennai into US gateways including New York / New Jersey, Norfolk, Savannah, Houston, and Los Angeles / Long Beach, with final delivery arranged inland. Other origins — including China, Vietnam, South Korea, Japan, Taiwan, Germany and Italy — are handled on enquiry as our partner network allows — ask, and we will give you an honest yes or no.</div>
-        </div>
-        <div class="faq reveal">
-          <button type="button" aria-expanded="false">What cargo can I ship?
-            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Most general commercial cargo — consumer goods, textiles, machinery, furniture, building materials, and similar — moves as FCL or LCL. Hazardous, perishable, or regulated goods need full disclosure up front and are subject to our partner&rsquo;s and the carrier&rsquo;s acceptance. Tell us exactly what the cargo is in your enquiry and we will confirm before anything is booked.</div>
-        </div>
-        <div class="faq reveal">
-          <button type="button" aria-expanded="false">How do I get started?
-            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Send the five details in the quote form above — origin, destination, cargo, weight / volume, and ready date — to info@saldoraglobal.com. We review it, include a free email tariff consultation if you want one, our licensed partner prices it, and you receive a written quotation. There is no fee and no obligation for a quote or a consultation, and no booking is made until you approve one in writing.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======== CTA ======== -->
-  <div class="cta-band">
-    <div class="wrap">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#saldora-mark"/></svg>
-      <h2>Your next container starts<br />with one honest conversation.</h2>
-      <p>Start with a free tariff consultation by email, get a confirmed quote, and ship with one accountable contact. Wherever your cargo starts, the destination is the same — and so is the standard of care.</p>
-      <div class="cta-actions">
-        <a class="btn btn-gold" href="#quote">Request a Quote</a>
-        <a class="btn btn-ghost" href="#tariffs">Request Your Free Consultation</a>
+      <div class="count">
+        <div class="num" id="days">—</div>
+        <div class="lbl" id="dayslbl">days to go</div>
+        <div class="date">January 5, 2027</div>
+        <div class="hms" id="hms"></div>
       </div>
     </div>
   </div>
+</section>
 
-</main>
+<section id="service">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow rv">What an Importer of Record does</div><h2 class="rv d1">We stand behind your shipment <em>at the border.</em></h2></div>
+      <p class="lead rv d2">The Importer of Record is the party legally responsible to US Customs. We take that role, so you can sell in America without opening an office there.</p>
+    </div>
+    <div class="cards">
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Customs entry</h3><p>Entries filed with CBP through our licensed, CTPAT-validated customs broker partner, under our importer number.</p></div>
+      <div class="card rv d1"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3>Classification</h3><p>Every product reviewed for its tariff code, duty rate and any added tariffs before it ships.</p></div>
+      <div class="card rv d2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><h3>Duties &amp; fees</h3><p>You pre-fund duties and fees. We pay CBP on arrival and send you a clear statement.</p></div>
+      <div class="card rv d3"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Compliance</h3><p>Partner-agency checks (FDA, CPSC, Lacey Act), recordkeeping and post-entry support.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow rv">Who it's for</div><h2 class="rv d1">Built for brands that sell into America <em>from abroad.</em></h2></div>
+    </div>
+    <div class="who-grid">
+      <div class="who-item rv"><span class="n">01</span><h3>Foreign e-commerce brands</h3><p>Selling on Amazon, Shopify or marketplaces, shipping stock into US warehouses with no US entity of your own.</p></div>
+      <div class="who-item rv d1"><span class="n">02</span><h3>Exporters selling DDP</h3><p>You quote US buyers "delivered, duties paid", so the import responsibility is yours. We carry it for you.</p></div>
+      <div class="who-item rv d2"><span class="n">03</span><h3>Luxury &amp; furniture houses</h3><p>High-value pieces for showrooms, designers and private clients, where valuation and documentation must be exact.</p></div>
+      <div class="who-item rv d3"><span class="n">04</span><h3>Companies importing for own use</h3><p>Equipment, fixtures or exhibition goods for a US project, office or trade show.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="lux" id="luxury">
+  <div class="wrap lux-grid">
+    <div>
+      <div class="eyebrow rv">Our specialty</div>
+      <h2 class="rv d1">High-value goods deserve a <em>higher standard.</em></h2>
+      <p class="lead rv d2" style="margin-top:1.2rem">We focus on luxury and premium categories, where one container can carry six figures in value and every detail on the entry matters.</p>
+      <div class="cats rv d3"><span>Designer furniture</span><span>Solid &amp; exotic woods</span><span>Lighting</span><span>Rugs &amp; textiles</span><span>Leather</span><span>Décor &amp; art objects</span></div>
+    </div>
+    <div class="lux-list">
+      <div class="lux-row rv"><b>i.</b><div><h4>Valuation done right</h4><p>CBP looks closely at high-value goods. We check invoices, assists and pricing so declared value holds up.</p></div></div>
+      <div class="lux-row rv d1"><b>ii.</b><div><h4>Lacey Act for wood</h4><p>Wood furniture needs species and country-of-harvest declarations. We collect them before the goods sail.</p></div></div>
+      <div class="lux-row rv d2"><b>iii.</b><div><h4>Protected materials</h4><p>Rare woods, exotic leathers and similar materials can need CITES permits. We flag them early.</p></div></div>
+      <div class="lux-row rv d3"><b>iv.</b><div><h4>White-glove coordination</h4><p>One accountable contact from booking to delivery, working with your freight forwarder and warehouse.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow rv">How it works</div><h2 class="rv d1">Five steps from your factory <em>to your US buyer.</em></h2></div>
+      <p class="lead rv d2">Clear stages, written confirmations and no surprises at the port.</p>
+    </div>
+    <div class="steps" id="steps">
+      <div class="bar"></div>
+      <div class="step rv"><div class="c">1</div><div><h3>Onboard</h3><p>We verify your company and products and sign a clear IOR agreement.</p></div></div>
+      <div class="step rv d1"><div class="c">2</div><div><h3>Classify &amp; quote</h3><p>Tariff codes, duty estimate and agency requirements, quoted in writing.</p></div></div>
+      <div class="step rv d2"><div class="c">3</div><div><h3>Pre-fund</h3><p>You fund duties and our fee before arrival. No credit risk, no delays.</p></div></div>
+      <div class="step rv d3"><div class="c">4</div><div><h3>Clear</h3><p>Entry filed by our licensed, CTPAT-validated broker partner. Duties paid to CBP.</p></div></div>
+      <div class="step rv d4"><div class="c">5</div><div><h3>Deliver &amp; record</h3><p>Goods released to your warehouse or buyer. Records kept for five years.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="comp" id="compliance">
+  <div class="wrap comp-grid">
+    <div>
+      <div class="eyebrow rv">Compliance first</div>
+      <h2 class="rv d1">Being the Importer of Record is a <em>responsibility.</em> We treat it that way.</h2>
+      <p class="lead rv d2" style="margin-top:1.2rem">Every client and shipment is vetted before we put our name on it. That protects you, and keeps your goods moving.</p>
+      <div class="money rv d3"><h4>Your money, handled cleanly</h4><p>Duties are pre-funded and itemised against each entry. You see exactly what CBP charged, what we paid, and our fee, on one statement.</p></div>
+    </div>
+    <div class="checks">
+      <div class="check rv"><h4>Know-your-importer checks</h4><p>Company, ownership and product verification, as the new rule expects.</p></div>
+      <div class="check rv d1"><h4>Tariff classification review</h4><p>Codes checked against the current tariff schedule and any added duties.</p></div>
+      <div class="check rv d2"><h4>Partner-agency rules</h4><p>FDA, CPSC, USDA and Lacey Act requirements identified before shipping.</p></div>
+      <div class="check rv d3"><h4>Continuous customs bond</h4><p>Entries backed by a bond, as CBP requires for commercial imports.</p></div>
+      <div class="check rv"><h4>Five-year recordkeeping</h4><p>Entry documents stored and ready for any CBP request.</p></div>
+      <div class="check rv d1"><h4>Post-entry support</h4><p>CBP questions and corrections handled promptly and properly.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <div class="eyebrow rv">Questions</div>
+      <h2 class="rv d1">Straight answers, <em>up front.</em></h2>
+      <p class="lead rv d2" style="margin-top:1.2rem">Can't find yours? Write to us. A specialist replies within one business day.</p>
+    </div>
+    <div class="rv d1">
+      <details open><summary>What is an Importer of Record?</summary><p>The IOR is the party legally responsible to US Customs and Border Protection for an import: making sure goods are correctly classified and valued, that duties and fees are paid, and that all rules are met. Foreign companies without a US entity often use an IOR service.</p></details>
+      <details><summary>Do I need a US company to use Saldora?</summary><p>No. That's the point of the service. We act as the importer so you can sell into the US without setting up a US entity.</p></details>
+      <details><summary>How does the January 5, 2027 rule affect me?</summary><p>From that date, foreign importers of record must be CTPAT-validated or use a licensed, CTPAT-validated customs broker. If you currently import as a foreign company, your existing setup may need to change. Tell us how you import today and we'll explain your options.</p></details>
+      <details><summary>Who files the customs entry?</summary><p>Entries are filed by our licensed, CTPAT-validated customs broker partner. Saldora coordinates the full IOR service and is your single point of contact.</p></details>
+      <details><summary>How are duties paid?</summary><p>You pre-fund the estimated duties and fees before your goods arrive. We pay CBP and send you an itemised statement. Any difference is settled transparently.</p></details>
+      <details><summary>What goods won't you take?</summary><p>We don't act as IOR for counterfeit or restricted goods, or for shipments we can't verify. We focus on premium, well-documented products, especially furniture, décor, textiles and luxury goods.</p></details>
+      <details><summary>How much does it cost?</summary><p>Pricing depends on shipment value, frequency and product complexity. You'll get a written quote before anything ships, with our fee shown separately from duties.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow rv">Get started</div>
+      <h2 class="rv d1">Ship into America <em>with confidence.</em></h2>
+      <p class="lead rv d2" style="margin-top:1.2rem">Tell us what you import. We'll reply with how we'd handle it, what's required, and a written quote.</p>
+      <a class="mail rv d3" href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a>
+      <p class="rv d3" style="margin-top:1rem;color:rgba(255,255,255,.55);font-size:.9rem">Saldora Global · New York, USA</p>
+    </div>
+    <form class="rv d2" id="f">
+      <label>Your name<input name="name" required></label>
+      <label>Company<input name="company" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Country of origin<input name="origin" placeholder="e.g. India, Italy, Vietnam" required></label>
+      <label class="full">What do you import?<input name="goods" placeholder="e.g. solid teak dining furniture" required></label>
+      <label>Typical shipment value (USD)<select name="value"><option>Under $25,000</option><option>$25,000 – $100,000</option><option>$100,000 – $500,000</option><option>Over $500,000</option></select></label>
+      <label>How often?<select name="freq"><option>One-off / first shipment</option><option>Monthly</option><option>Weekly</option><option>Several per week</option></select></label>
+      <label class="full">Where do the goods go in the US?<select name="dest"><option>Amazon FBA warehouse</option><option>3PL or own warehouse</option><option>Direct to US buyers (DDP)</option><option>Showroom / project site</option><option>Not sure yet</option></select></label>
+      <label class="full">Anything else?<textarea name="notes" rows="3" placeholder="How you import today, timelines, questions"></textarea></label>
+      <button class="btn btn-gold" type="submit">Request IOR Coverage <span class="arr">→</span></button>
+      <p class="formnote">This opens your email app with your details filled in. Nothing is stored by this page.</p>
+    </form>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
-    <div class="foot-grid">
+    <div class="foot">
       <div>
-        <a class="foot-brand" href="#top">
-          <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#saldora-mark"/></svg>
-          <span>
-            <span class="brand-name" style="font-size:1rem">SALDORA</span>
-            <span class="brand-sub" style="display:block">Global · Freight &amp; Tools</span>
-          </span>
-        </a>
-        <p style="margin-top:16px;font-size:.92rem;max-width:300px">Independent ocean-freight sales agency for US importers, with a free tariff consultation by email. Worldwide origins, one destination: the USA.</p>
+        <a class="brand" href="#top" style="margin-bottom:1rem"><span><b>SALDORA</b><small>IMPORTER OF RECORD</small></span></a>
+        <p style="max-width:340px">US Importer of Record services for foreign brands, exporters and luxury goods. Worldwide origins, one destination: the United States.</p>
       </div>
-      <div class="foot-col">
-        <h4>Explore</h4>
-        <a href="#desks">Freight Desk</a>
-        <a href="#offers">Importer Tools</a>
-        <a href="#lane">Lanes</a>
-        <a href="#tariffs">Tariff Consultation</a>
-        <a href="calculator.html">Shipment Calculator</a>
-        <a href="#how">How It Works</a>
-        <a href="#faq">FAQ</a>
-      </div>
-      <div class="foot-col">
-        <h4>Contact</h4>
-        <a href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a>
-        <p>Staten Island, New York, USA</p>
-        <a href="#quote">Request a quote →</a>
-      </div>
+      <div><h5>Explore</h5><a href="#service">Service</a><a href="#who">Who it's for</a><a href="#luxury">Luxury &amp; furniture</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+      <div><h5>Contact</h5><a href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a><a href="#contact">Request IOR coverage</a><span>New York, USA</span></div>
     </div>
-    <div class="compliance">
-      <strong>Compliance note:</strong> Saldora Global is an independent sales agency and holds no FMC ocean transportation intermediary licence. Ocean transportation is provided by an FMC-licensed ocean transportation intermediary, named on every quotation. Saldora Global does not operate vessels and does not issue bills of lading. <strong>Tariff consultations</strong> are general educational guidance only — not customs brokerage, not a binding classification, and not legal advice. Saldora Global does not transact customs business with U.S. Customs and Border Protection; final HTS classification and duty are confirmed by a licensed customs broker. The free email tariff consultation is general information only — it provides no freight rates and makes no booking. Tariff information can change without notice.
-    </div>
-    <div class="foot-base">
-      <span>© 2026 Saldora Global · Staten Island, NY</span>
-      <span>saldoraglobal.com</span>
-    </div>
+    <p class="legal"><b>Important:</b> Customs entries are filed by a licensed, CTPAT-validated customs broker partner. Saldora Global coordinates Importer of Record services and acts as the importer of record under written agreement with each client. Information on this site is general and is not legal advice; tariff rates and regulations change without notice. Acceptance of any client or shipment is subject to verification.<br>© <span id="yr">2026</span> Saldora Global. All rights reserved.</p>
   </div>
 </footer>
 
-<!-- ======== ASK SALDORA — on-site assistant ======== -->
-<button type="button" class="chat-fab" id="chat-fab" aria-haspopup="dialog" aria-expanded="false">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7a8.5 8.5 0 1 1 16.1-3.8z"/></svg>
-  Ask Saldora
+<script>
+(function(){
+  // sticky header
+  var h=document.querySelector('header');
+  var onS=function(){h.classList.toggle('scrolled',scrollY>30)};onS();addEventListener('scroll',onS,{passive:true});
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv,#steps').forEach(function(el){io.observe(el)});
+  // countdown
+  var target=new Date('2027-01-05T00:00:00-05:00'),now=new Date(),d=Math.ceil((target-now)/864e5);
+  var n=document.getElementById('days'),l=document.getElementById('dayslbl');
+  if(d>0){var i=0,step=Math.max(1,Math.round(d/40));var t=setInterval(function(){i=Math.min(d,i+step);n.textContent=i;if(i>=d)clearInterval(t)},30)}
+  else{n.textContent='Now';l.textContent='in effect'}
+  var hms=document.getElementById('hms');
+  var tick=function(){var ms=target-new Date();if(ms<=0){hms.textContent='';return}
+    var sec=Math.floor(ms/1000),hh=Math.floor(sec%86400/3600),mm=Math.floor(sec%3600/60),ss=sec%60;
+    var pad=function(x){return (x<10?'0':'')+x};
+    hms.innerHTML='plus <b>'+hh+'</b> hrs · <b>'+pad(mm)+'</b> min · <b>'+pad(ss)+'</b> sec';};
+  tick();setInterval(tick,1000);
+  document.getElementById('yr').textContent=now.getFullYear();
+  // close mobile menu on click
+  document.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.links').classList.remove('open')})});
+  // form -> mailto
+  document.getElementById('f').addEventListener('submit',function(e){
+    e.preventDefault();var f=new FormData(this),b='';
+    [['name','Name'],['company','Company'],['email','Email'],['origin','Origin country'],['goods','Goods'],['value','Typical shipment value'],['freq','Frequency'],['dest','US destination'],['notes','Notes']].forEach(function(k){b+=k[1]+': '+(f.get(k[0])||'')+'\n'});
+    location.href='mailto:info@saldoraglobal.com?subject='+encodeURIComponent('IOR coverage request — '+(f.get('company')||''))+'&body='+encodeURIComponent(b);
+  });
+})();
+</script>
+
+<button class="chatbtn" id="chatbtn" aria-label="Chat with the Saldora assistant">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1121 11.5z"/></svg>
+  Chat with us
 </button>
-
-<div class="chat-panel" id="chat-panel" role="dialog" aria-modal="false" aria-label="Ask Saldora — chat with our assistant">
-  <div class="chat-head">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#saldora-mark"/></svg>
-    <div class="chat-head-text">
-      <strong>Ask Saldora</strong>
-      <span>Quick answers from our freight desk</span>
-    </div>
-    <button type="button" class="chat-close" id="chat-close" aria-label="Close chat">&times;</button>
+<div class="chatpanel" id="chatpanel" role="dialog" aria-label="Saldora assistant chat">
+  <div class="chathead">
+    <div class="av">S</div>
+    <div><b>Saldora Assistant</b><small>Automated assistant · replies instantly</small></div>
+    <button class="x" id="chatclose" aria-label="Close chat">×</button>
   </div>
-
-  <form class="chat-gate" id="chat-gate" novalidate>
-    <p class="chat-gate-intro">Ask a quick question about shipping into the USA with Saldora. First — who are we talking to?</p>
-    <div class="chat-field">
-      <label for="chat-name">Your name <span>*</span></label>
-      <input id="chat-name" type="text" autocomplete="name" placeholder="e.g. Priya Nair" />
-    </div>
-    <div class="chat-field">
-      <label for="chat-email">Your email <span>*</span></label>
-      <input id="chat-email" type="email" autocomplete="email" placeholder="you@company.com" />
-    </div>
-    <p class="chat-gate-note">So our team can follow up by email if we can&rsquo;t answer here.</p>
-    <p class="chat-error" id="chat-error" role="alert"></p>
-    <button type="submit" class="btn btn-gold chat-start">Start chat</button>
+  <div class="chatbody" id="chatbody"></div>
+  <div class="chips" id="chatchips"></div>
+  <form class="chatinput" id="chatform">
+    <input id="chattext" placeholder="Ask about IOR, duties, the 2027 rule…" autocomplete="off">
+    <button type="submit">Send</button>
   </form>
-
-  <div class="chat-main" id="chat-main" hidden>
-    <div class="chat-log" id="chat-log" aria-live="polite"></div>
-    <div class="chat-chips" id="chat-chips">
-      <button type="button" class="chat-chip">What is the free tariff consultation?</button>
-      <button type="button" class="chat-chip">Which ports do you cover?</button>
-      <button type="button" class="chat-chip">FCL or LCL — what&rsquo;s the difference?</button>
-      <button type="button" class="chat-chip">How do I get a quote?</button>
-    </div>
-    <form class="chat-input-row" id="chat-form">
-      <input id="chat-input" type="text" placeholder="Type your question…" aria-label="Type your question" autocomplete="off" maxlength="500" />
-      <button type="submit" class="chat-send" aria-label="Send question">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg>
-      </button>
-    </form>
-  </div>
-
-  <div class="chat-foot">Prefer email? <a href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a></div>
 </div>
-
 <script>
 (function(){
-  "use strict";
-
-  /* Header shadow on scroll */
-  var header = document.getElementById("site-header");
-  function onScroll(){ header.classList.toggle("scrolled", window.scrollY > 12); }
-  window.addEventListener("scroll", onScroll, {passive:true});
-  onScroll();
-
-  /* Mobile menu */
-  var menuBtn = document.getElementById("menu-btn");
-  var mobileMenu = document.getElementById("mobile-menu");
-  menuBtn.addEventListener("click", function(){
-    var open = mobileMenu.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-  mobileMenu.addEventListener("click", function(e){
-    if (e.target.tagName === "A") {
-      mobileMenu.classList.remove("open");
-      menuBtn.setAttribute("aria-expanded", "false");
-    }
-  });
-
-  /* Reveal on scroll */
-  var revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-      });
-    }, {threshold: 0.12});
-    revealEls.forEach(function(el){ io.observe(el); });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add("in"); });
+  var panel=document.getElementById('chatpanel'),body=document.getElementById('chatbody'),
+      chips=document.getElementById('chatchips'),form=document.getElementById('chatform'),
+      text=document.getElementById('chattext'),opened=false;
+  var KB=[
+    {k:['what is an importer','what is ior','importer of record mean','meaning'],a:"The Importer of Record is the party legally responsible to US Customs and Border Protection for an import — correct classification and valuation, duties and fees paid, and every rule met. Saldora takes that role for foreign companies that have no US entity of their own."},
+    {k:['january 5','jan 5','2027 rule','new rule','ctpat'],a:"From January 5, 2027, under CBP's interim final rule, a foreign importer of record can only enter goods if it is CTPAT-validated, or uses a licensed customs broker that is. A US mailing address or incorporation on its own no longer makes a company a US importer. If you import as a foreign company today, your setup may need to change — tell us how you import now and we'll explain your options."},
+    {k:['cost','price','fee','charge','how much'],a:"Pricing depends on shipment value, frequency and product complexity. You always get a written quote before anything ships, with our fee shown separately from duties — no surprises at the port. Use the enquiry form on this page or email info@saldoraglobal.com for a quote."},
+    {k:['dut','pre-fund','prefund','pay'],a:"You pre-fund the estimated duties and fees before your goods arrive. We pay CBP on arrival and send you an itemised statement showing exactly what CBP charged, what we paid, and our fee. Any difference is settled transparently."},
+    {k:['us company','us entity','need a company','set up','incorporat'],a:"No — that's the point of the service. We act as the importer, so you can sell into the US without setting up a US entity."},
+    {k:['who files','broker','file the entry','customs entry'],a:"Entries are filed by our licensed, CTPAT-validated customs broker partner. Saldora coordinates the full IOR service and is your single point of contact."},
+    {k:['goods','products','take','accept','wont','won\'t','restrict','counterfeit'],a:"We focus on premium, well-documented products — furniture, décor, textiles, leather goods and luxury categories. We don't act as IOR for counterfeit or restricted goods, or for shipments we can't verify."},
+    {k:['furniture','wood','lacey','luxury'],a:"High-value goods are our specialty. For wood furniture we collect Lacey Act species and country-of-harvest declarations before the goods sail, and we flag materials that may need CITES permits early. Valuation is checked carefully, because CBP looks closely at high-value entries."},
+    {k:['record','five year','5 year','documents'],a:"Entry documents are kept for five years, as CBP requires, and are ready for any CBP request. Post-entry questions and corrections are handled promptly."},
+    {k:['process','how it works','steps','start'],a:"Five steps: 1) Onboard — we verify your company and products and sign an IOR agreement. 2) Classify & quote — tariff codes, duty estimate and agency requirements in writing. 3) Pre-fund duties and our fee. 4) Clear — entry filed by our broker partner, duties paid. 5) Deliver & record — goods released to your warehouse or buyer, records kept five years."},
+    {k:['amazon','fba','shopify','marketplace'],a:"Yes — we support foreign e-commerce brands shipping stock into Amazon FBA and 3PL warehouses with no US entity. Tell us your volumes through the enquiry form and we'll map out how it would work."},
+    {k:['human','person','contact','email','phone','talk'],a:"You can reach a specialist at info@saldoraglobal.com — replies come within one business day. Or use the enquiry form on this page and we'll come back with how we'd handle your shipment and a written quote."},
+    {k:['hello','hi','hey'],a:"Hello — welcome to Saldora Global. Ask me anything about importing into the US: the Importer of Record service, duties, or the January 5, 2027 rule."},
+    {k:['thank'],a:"You're welcome. If you'd like a written quote, the enquiry form on this page is the fastest route — or email info@saldoraglobal.com."}
+  ];
+  var FALLBACK="I can answer questions about the Importer of Record service, duties and fees, and the January 5, 2027 rule. For anything specific to your shipment, email info@saldoraglobal.com or use the enquiry form — a specialist replies within one business day.";
+  var STARTERS=["What is an Importer of Record?","What changes on January 5, 2027?","How much does it cost?","How are duties paid?","What goods do you take?"];
+  function add(t,who){var d=document.createElement('div');d.className='msg '+who;d.innerHTML=t;body.appendChild(d);body.scrollTop=body.scrollHeight;return d}
+  function answer(q){
+    var t=document.createElement('div');t.className='msg bot typing';t.innerHTML='<i></i><i></i><i></i>';body.appendChild(t);body.scrollTop=body.scrollHeight;
+    var low=q.toLowerCase(),best=null,score=0;
+    KB.forEach(function(e){var sc=0;e.k.forEach(function(k){if(low.indexOf(k)>-1)sc+=k.length});if(sc>score){score=sc;best=e}});
+    setTimeout(function(){t.remove();add(best?best.a:FALLBACK,'bot')},650);
   }
-
-  /* FAQ accordion */
-  document.querySelectorAll(".faq > button").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      var item = btn.parentElement;
-      var wasOpen = item.classList.contains("open");
-      document.querySelectorAll(".faq.open").forEach(function(f){
-        f.classList.remove("open");
-        f.querySelector("button").setAttribute("aria-expanded", "false");
-      });
-      if (!wasOpen) {
-        item.classList.add("open");
-        btn.setAttribute("aria-expanded", "true");
-      }
-    });
-  });
-
-  /* Quote form -> mailto composer + copy */
-  var form = document.getElementById("quote-form");
-  var status = document.getElementById("form-status");
-  var copyBtn = document.getElementById("copy-btn");
-
-  function val(id){ return document.getElementById(id).value.trim(); }
-
-  function buildBody(){
-    var lines = [
-      "QUOTE REQUEST — Saldora Global",
-      "------------------------------",
-      "Origin port: " + (val("f-origin") || "—"),
-      "US destination: " + (val("f-dest") || "—"),
-      "Cargo description: " + (val("f-cargo") || "—"),
-      "Weight & volume: " + (val("f-weight") || "—"),
-      "Ready date: " + (val("f-ready") || "To be confirmed"),
-      "Shipment type: " + (val("f-type") || "Not sure yet"),
-      "Name & company: " + (val("f-name") || "—"),
-      "Free email tariff consultation: " + (val("f-tariff") || "—"),
-      "",
-      "Please send a quotation via your FMC-licensed partner forwarder / NVOCC."
-    ];
-    return lines.join("\n");
-  }
-
-  function showStatus(msg){
-    status.textContent = msg;
-    status.classList.add("show");
-  }
-
-  form.addEventListener("submit", function(e){
-    e.preventDefault();
-    if (!form.checkValidity()) { form.reportValidity(); return; }
-    var subject = "Quote request — " + val("f-origin") + " to " + val("f-dest");
-    var url = "mailto:info@saldoraglobal.com"
-      + "?subject=" + encodeURIComponent(subject)
-      + "&body=" + encodeURIComponent(buildBody());
-    var a = document.createElement("a");
-    a.href = url;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    showStatus("Your email app should now open with the quote request ready — just press send. If it didn't, use the Copy Details button and paste it into an email to info@saldoraglobal.com.");
-  });
-
-  copyBtn.addEventListener("click", function(){
-    var text = buildBody();
-    function done(){ showStatus("Details copied. Paste them into an email to info@saldoraglobal.com and send — we'll take it from there."); }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
-    } else {
-      fallbackCopy(text); done();
-    }
-  });
-
-  function fallbackCopy(text){
-    var ta = document.createElement("textarea");
-    ta.value = text;
-    ta.style.position = "fixed"; ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand("copy"); } catch (err) {}
-    document.body.removeChild(ta);
-  }
-
-  /* Interactive origins explorer — world map */
-  var GATEWAYS = { ny: { x: 294, y: 148 }, la: { x: 172, y: 172 } };
-  var COUNTRIES = {
-    india:   { name: "India", ports: [
-      { n: "Nhava Sheva (JNPT)", x: 703, y: 224 }, { n: "Mundra", x: 693, y: 211 },
-      { n: "Chennai", x: 723, y: 244 }, { n: "V.O. Chidambaranar (Tuticorin)", x: 717, y: 260 },
-      { n: "Kolkata", x: 745, y: 212 }, { n: "Cochin", x: 712, y: 255 } ] },
-    uae:     { name: "UAE", ports: [
-      { n: "Jebel Ali (Dubai)", x: 653, y: 203 }, { n: "Khalifa Port (Abu Dhabi)", x: 646, y: 208 },
-      { n: "Khor Fakkan", x: 661, y: 197 }, { n: "Port Rashid (Dubai)", x: 658, y: 207 } ] },
-    china:   { name: "China", ports: [
-      { n: "Shanghai", x: 837, y: 181 }, { n: "Ningbo-Zhoushan", x: 842, y: 187 },
-      { n: "Shenzhen", x: 817, y: 211 }, { n: "Guangzhou (Nansha)", x: 811, y: 206 },
-      { n: "Qingdao", x: 834, y: 164 }, { n: "Xiamen", x: 828, y: 205 } ] },
-    vietnam: { name: "Vietnam", ports: [
-      { n: "Ho Chi Minh City (Cat Lai)", x: 792, y: 249 }, { n: "Vung Tau (Cai Mep)", x: 800, y: 256 },
-      { n: "Haiphong", x: 796, y: 217 }, { n: "Da Nang", x: 801, y: 234 } ] },
-    korea:   { name: "South Korea", ports: [
-      { n: "Busan", x: 858, y: 168 }, { n: "Incheon", x: 851, y: 158 } ] },
-    japan:   { name: "Japan", ports: [
-      { n: "Tokyo", x: 891, y: 161 }, { n: "Yokohama", x: 884, y: 169 },
-      { n: "Kobe", x: 871, y: 166 }, { n: "Osaka", x: 878, y: 174 }, { n: "Nagoya", x: 884, y: 159 } ] },
-    taiwan:  { name: "Taiwan", ports: [
-      { n: "Kaohsiung", x: 834, y: 211 }, { n: "Keelung", x: 838, y: 202 }, { n: "Taichung", x: 830, y: 205 } ] },
-    germany: { name: "Germany", ports: [
-      { n: "Hamburg", x: 530, y: 104 }, { n: "Bremerhaven", x: 518, y: 98 } ] },
-    italy:   { name: "Italy", ports: [
-      { n: "Genoa", x: 521, y: 132 }, { n: "La Spezia", x: 530, y: 137 },
-      { n: "Livorno", x: 534, y: 142 }, { n: "Gioia Tauro", x: 544, y: 156 }, { n: "Naples", x: 539, y: 147 } ] }
-  };
-  var SVGNS = "http://www.w3.org/2000/svg";
-  var chipBtns = document.querySelectorAll("#country-selector .chip-btn");
-  var portsList = document.getElementById("ports-list");
-  var portsCountry = document.getElementById("ports-country");
-  var routeSvg = document.getElementById("route-svg");
-  var mapArcs = document.getElementById("map-arcs");
-  var mapPorts = document.getElementById("map-ports");
-  var mapCountryLabel = document.getElementById("map-country-label");
-
-  function startQuote(port, countryName){
-    var originInput = document.getElementById("f-origin");
-    originInput.value = port + ", " + countryName;
-    document.getElementById("quote").scrollIntoView({ behavior: "smooth", block: "start" });
-    window.setTimeout(function(){ originInput.focus({ preventScroll: true }); }, 650);
-    showStatus("Origin set to " + port + ", " + countryName + " — add your cargo details and send, or tell us the US destination and we'll route it to New York / New Jersey or Los Angeles / Long Beach.");
-  }
-
-  function selectCountry(key){
-    var c = COUNTRIES[key];
-    if (!c) return;
-    chipBtns.forEach(function(b){
-      var active = b.getAttribute("data-country") === key;
-      b.classList.toggle("is-active", active);
-      b.setAttribute("aria-pressed", active ? "true" : "false");
-    });
-    portsCountry.textContent = c.name;
-
-    portsList.innerHTML = "";
-    c.ports.forEach(function(p){
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "port";
-      var name = document.createElement("span");
-      name.textContent = p.n;
-      var go = document.createElement("span");
-      go.className = "go";
-      go.textContent = "Quote →";
-      b.appendChild(name);
-      b.appendChild(go);
-      b.addEventListener("click", function(){ startQuote(p.n, c.name); });
-      portsList.appendChild(b);
-    });
-
-    routeSvg.setAttribute("aria-label",
-      "World map with illustrative routes from " + c.name + " to New York / New Jersey and Los Angeles / Long Beach");
-    while (mapArcs.firstChild) mapArcs.removeChild(mapArcs.firstChild);
-    while (mapPorts.firstChild) mapPorts.removeChild(mapPorts.firstChild);
-    var sx = 0, sy = 0;
-    c.ports.forEach(function(p){
-      sx += p.x; sy += p.y;
-      [GATEWAYS.ny, GATEWAYS.la].forEach(function(g){
-        var mx = (p.x + g.x) / 2;
-        var my = (p.y + g.y) / 2 - Math.hypot(g.x - p.x, g.y - p.y) * 0.16;
-        var arc = document.createElementNS(SVGNS, "path");
-        arc.setAttribute("d", "M" + p.x + " " + p.y + " Q" + mx.toFixed(1) + " " + my.toFixed(1) + " " + g.x + " " + g.y);
-        arc.setAttribute("class", "route-arc");
-        arc.setAttribute("marker-end", "url(#arrow-head)");
-        mapArcs.appendChild(arc);
-      });
-      var grp = document.createElementNS(SVGNS, "g");
-      grp.setAttribute("class", "map-port-g");
-      grp.setAttribute("tabindex", "0");
-      grp.setAttribute("role", "button");
-      grp.setAttribute("aria-label", "Start a quote from " + p.n + ", " + c.name);
-      var title = document.createElementNS(SVGNS, "title");
-      title.textContent = p.n;
-      var halo = document.createElementNS(SVGNS, "circle");
-      halo.setAttribute("cx", p.x); halo.setAttribute("cy", p.y); halo.setAttribute("r", "11");
-      halo.setAttribute("class", "map-port-halo");
-      var dot = document.createElementNS(SVGNS, "circle");
-      dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y); dot.setAttribute("r", "5");
-      dot.setAttribute("class", "map-port");
-      grp.appendChild(title);
-      grp.appendChild(halo);
-      grp.appendChild(dot);
-      grp.addEventListener("click", function(){ startQuote(p.n, c.name); });
-      grp.addEventListener("keydown", function(e){
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); startQuote(p.n, c.name); }
-      });
-      mapPorts.appendChild(grp);
-    });
-    mapCountryLabel.textContent = c.name;
-    mapCountryLabel.style.left = (sx / c.ports.length / 10) + "%";
-    mapCountryLabel.style.top = (sy / c.ports.length / 5) + "%";
-  }
-
-  chipBtns.forEach(function(b){
-    b.addEventListener("click", function(){ selectCountry(b.getAttribute("data-country")); });
-  });
-  selectCountry("india");
+  function open(){panel.classList.add('open');if(!opened){opened=true;add("Hello — I'm the Saldora assistant. Ask me about the Importer of Record service, duties, or the January 5, 2027 rule.",'bot');
+    STARTERS.forEach(function(q){var c=document.createElement('button');c.className='chip';c.type='button';c.textContent=q;c.addEventListener('click',function(){add(q,'user');answer(q)});chips.appendChild(c)});}text.focus()}
+  function close(){panel.classList.remove('open')}
+  document.getElementById('chatbtn').addEventListener('click',function(){panel.classList.contains('open')?close():open()});
+  document.getElementById('chatclose').addEventListener('click',close);
+  form.addEventListener('submit',function(e){e.preventDefault();var v=text.value.trim();if(!v)return;text.value='';add(v.replace(/</g,'&lt;'),'user');answer(v)});
 })();
 </script>
-
-<script>
-(function(){
-  "use strict";
-
-  /* ===== Ask Saldora — rule-based on-site assistant =====
-     Every visitor question is also emailed to the freight desk through the
-     FormSubmit AJAX endpoint for info@saldoraglobal.com, so the team can
-     follow up by email. The POST is fire-and-forget: if it fails, the chat
-     carries on exactly the same.
-     NOTE for the team: the very first submission triggers a one-time
-     FormSubmit activation email to info@saldoraglobal.com — click its
-     confirmation link once, and every later submission arrives as an email. */
-
-  var fab = document.getElementById("chat-fab");
-  var panel = document.getElementById("chat-panel");
-  var closeBtn = document.getElementById("chat-close");
-  var gate = document.getElementById("chat-gate");
-  var gateError = document.getElementById("chat-error");
-  var nameInput = document.getElementById("chat-name");
-  var emailInput = document.getElementById("chat-email");
-  var main = document.getElementById("chat-main");
-  var log = document.getElementById("chat-log");
-  var chips = document.getElementById("chat-chips");
-  var form = document.getElementById("chat-form");
-  var input = document.getElementById("chat-input");
-
-  var visitor = { name: "", email: "" };
-  var started = false;
-
-  function setOpen(open){
-    panel.classList.toggle("open", open);
-    fab.setAttribute("aria-expanded", open ? "true" : "false");
-    if (open) {
-      window.setTimeout(function(){
-        if (!started) { nameInput.focus(); } else { input.focus(); }
-      }, 60);
-    }
-  }
-  fab.addEventListener("click", function(){ setOpen(!panel.classList.contains("open")); });
-  closeBtn.addEventListener("click", function(){ setOpen(false); });
-  document.addEventListener("keydown", function(e){
-    if (e.key === "Escape" && panel.classList.contains("open")) setOpen(false);
-  });
-
-  function addMsg(text, who){
-    var div = document.createElement("div");
-    div.className = "chat-msg " + who;
-    div.textContent = text;
-    log.appendChild(div);
-    log.scrollTop = log.scrollHeight;
-    return div;
-  }
-
-  /* --- Gate: name + email required before chatting --- */
-  gate.addEventListener("submit", function(e){
-    e.preventDefault();
-    var name = nameInput.value.trim();
-    var email = emailInput.value.trim();
-    var ok = true, msg = "";
-    if (!name) { ok = false; msg = "Please add your name so we know who we're talking to."; }
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { ok = false; msg = "Please add a valid email address — that's where our team replies."; }
-    if (!ok) {
-      gateError.textContent = msg;
-      gateError.classList.add("show");
-      (name ? emailInput : nameInput).focus();
-      return;
-    }
-    gateError.classList.remove("show");
-    visitor.name = name;
-    visitor.email = email;
-    started = true;
-    gate.style.display = "none";
-    main.hidden = false;
-    var first = name.split(/\s+/)[0];
-    addMsg("Hi " + first + " — I'm the Saldora assistant. I can answer quick questions about our lanes and ports, the free tariff consultation, FCL vs LCL, the documents importers usually need, and how quoting works. Anything I can't answer, our team will reply to by email. What would you like to know?", "bot");
-    input.focus();
-  });
-
-  /* --- Answer bank (written from this site's content) --- */
-  var A_ABOUT = "Saldora Global is an independent ocean-freight sales agency based in Staten Island, New York. We help US importers bring cargo in from worldwide origins — India is our home lane — and every booking is placed with an FMC-licensed forwarder / NVOCC, named on your quotation. We don't operate vessels and don't issue bills of lading — we are the accountable point of contact who arranges your shipment and stays with it until delivery.";
-
-  var A_CONSULT = "The free tariff consultation is by email, costs nothing, and carries no obligation. Send us five things:\n1) What the goods are (a plain description is fine)\n2) The origin port & country\n3) The US destination\n4) FCL or LCL, with rough volume / weight\n5) Any timing pressure or deadline\n\nYou'll receive a written reply reviewing the tariff picture for your lane and your goods, the classification and duty questions your shipment raises, and what to verify before booking. Its limits: it's general information only — not a binding HTS classification and not a final duty figure (a licensed customs broker confirms those), and it includes no freight rates and makes no booking. Email the five items to info@saldoraglobal.com, or use the tariff consultation section on this page.";
-
-  var A_PORTS = "We ship from nine origin countries into the USA:\n• India (home lane): Nhava Sheva, Mundra, Chennai, V.O. Chidambaranar (Tuticorin), Kolkata, Cochin\n• UAE: Jebel Ali (Dubai), Khalifa Port (Abu Dhabi), Khor Fakkan, Port Rashid (Dubai)\n• China: Shanghai, Ningbo-Zhoushan, Shenzhen, Guangzhou (Nansha), Qingdao, Xiamen\n• Vietnam: Ho Chi Minh City (Cat Lai), Vung Tau (Cai Mep), Haiphong, Da Nang\n• South Korea: Busan, Incheon\n• Japan: Tokyo, Yokohama, Kobe, Osaka, Nagoya\n• Taiwan: Kaohsiung, Keelung, Taichung\n• Germany: Hamburg, Bremerhaven\n• Italy: Genoa, La Spezia, Livorno, Gioia Tauro, Naples\n\nEvery lane runs to both US gateways — New York / New Jersey (East Coast) and Los Angeles / Long Beach (West Coast) — with final delivery arranged inland. Other origins are handled on enquiry.";
-
-  var A_FCL = "FCL (full container load) means a dedicated 20ft or 40ft container for your cargo alone — usually best for regular importers or larger volumes. LCL (less than container load) means your cargo shares container space and you pay for the volume you use — a practical way to move samples, first orders, and smaller shipments without waiting to fill a container. As general guidance: if your cargo is approaching a full container's volume, FCL is often simpler and gentler on the goods; for a few CBM, LCL usually makes more sense. Tell our team your volume and they'll advise which fits.";
-
-  var A_QUOTE = "Getting a quote takes four steps:\n1) Enquiry — send the origin, destination, cargo and ready date (two minutes, no obligation). Ask for the free tariff consultation and we'll review the duty picture in writing first.\n2) Quote — our FMC-licensed partner forwarder / NVOCC prices your exact shipment; you receive a clear written quotation stating the rate, what it includes, and how long it stays valid. No rate is ever quoted before the partner confirms it.\n3) Booking & documents — on your approval, the partner books the sailing and issues the transport documents; we coordinate the paperwork.\n4) Arrival & delivery — customs entry is coordinated through licensed brokers, and delivery is arranged to your door or warehouse.\nOur freight desk reads every enquiry personally and replies by email — watch for a reply from info@saldoraglobal.com. You can start with the Request a Quote form on this page.";
-
-  var A_DOCS = "As general information, importers typically need:\n• A commercial invoice from the supplier (what the goods are, quantities, values)\n• A packing list (how the cargo is packed, weights and dimensions)\n• The bill of lading — issued by the licensed partner forwarder / NVOCC or the carrier once the shipment is booked, never by Saldora\nDepending on the goods, US Customs or other agencies may require more (certificates, permits, prior notices). Your licensed customs broker confirms exactly what your entry needs — we coordinate the documents with the broker through our partner so clearance is ready when the vessel arrives.";
-
-  var A_CONTACT = "You can reach our freight desk any time at info@saldoraglobal.com — we're based in Staten Island, New York. Questions asked here are also passed to the team, so feel free to simply ask here and they'll reply to " + "your email.";
-
-  var G_PRICE = "I can't quote rates or prices here — ocean rates move with capacity, season and surcharges, and Saldora never publishes or promises a price before our FMC-licensed partner confirms it for your exact shipment. I've passed your question to our team and they'll reply to your email with next steps. If you'd like, start with the free tariff consultation so the duty picture is clear before pricing.";
-
-  var G_TRANSIT = "I won't promise a transit time here — sailing schedules and transit times vary by lane, carrier and season, and they're confirmed with every quotation. I've passed your question to our team, who'll cover the realistic options for your lane in their email reply.";
-
-  var G_DUTY = "I can't give you an exact HTS code or duty rate — a final classification and duty figure for a specific entry must be confirmed by a licensed customs broker. What I can point you to is the free tariff consultation: email us the basics of your shipment and our freight desk replies in writing with the tariff picture for your lane and the classification and duty questions your goods raise, so you know what to verify before booking.";
-
-  var A_FALLBACK = "Good question — I don't have a ready answer for that one, so I'll pass it to our team and they'll reply to your email. In the meantime, you may like the free tariff consultation: send us the basics of your shipment and we'll review the tariff picture for your lane in writing, free — the tariff consultation section on this page has the checklist.";
-
-  function answerFor(qRaw){
-    var q = " " + qRaw.toLowerCase() + " ";
-    function has(){ for (var i = 0; i < arguments.length; i++) { if (q.indexOf(arguments[i]) !== -1) return true; } return false; }
-
-    /* Guardrails first: anything that needs a confirmed number goes to the team. */
-    if (has("price", "pricing", "how much", "cost", " rate", "rates", "cheap", "quote amount")) {
-      if (has("consult")) return { text: A_CONSULT, label: A_CONSULT };
-      return { text: G_PRICE, label: G_PRICE };
-    }
-    if (has("how long", "transit", "how many days", "when will", "arrive", "arrival", "delivery time", "sailing schedule", " eta", "fast")) {
-      return { text: G_TRANSIT, label: G_TRANSIT };
-    }
-    if (has("hts", "hs code", "classification", "classify", "duty rate", "tariff rate", "exact duty", "customs duty")) {
-      return { text: G_DUTY, label: G_DUTY };
-    }
-
-    if (has("consult", "tariff", "duties", "duty", "section 301")) return { text: A_CONSULT, label: A_CONSULT };
-    if (has("fcl", "lcl", "full container", "shared container", "20ft", "40ft", "container load")) return { text: A_FCL, label: A_FCL };
-    if (has("port", "lane", "from india", "from china", "from dubai", "from uae", "from vietnam", "from korea", "from japan", "from taiwan", "from germany", "from italy", "origin", "ship from", "gateway", "countries", "cover")) return { text: A_PORTS, label: A_PORTS };
-    if (has("quote", "book", "booking", "get started", "how do i start", "how does it work", "process", "steps", "enquiry", "inquiry")) return { text: A_QUOTE, label: A_QUOTE };
-    if (has("document", "paperwork", "invoice", "packing list", "bill of lading", "customs", "clearance", "papers")) return { text: A_DOCS, label: A_DOCS };
-    if (has("contact", "email", "phone", "call", "human", "person", "talk to", "reach you")) return { text: A_CONTACT, label: A_CONTACT };
-    if (has("who are you", "what is saldora", "what does saldora", "what do you do", "about", "company", "agency", "forwarder", "nvoCC".toLowerCase(), "fmc", "licence", "license")) return { text: A_ABOUT, label: A_ABOUT };
-    if (has("thank")) return { text: "You're welcome, " + visitor.name.split(/\s+/)[0] + ". Anything else you'd like to know? If not, our team has your email and can follow up from here.", label: "Thanks — closed politely" };
-    if (/^\s*(hi|hii+|hello|hey|good morning|good afternoon|good evening)\b/.test(qRaw.toLowerCase())) {
-      return { text: "Hello " + visitor.name.split(/\s+/)[0] + "! Ask me about our lanes and ports, the free tariff consultation, FCL vs LCL, documents, or how getting a quote works.", label: "Greeting" };
-    }
-    return { text: A_FALLBACK, label: "needs team follow-up" };
-  }
-
-  /* --- Email the desk on every question (silent; chat never blocks on it) --- */
-  function notifyTeam(question, answerLabel){
-    try {
-      fetch("https://formsubmit.co/ajax/info@saldoraglobal.com", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({
-          _subject: "Enquiry",
-          _template: "table",
-          "Visitor name": visitor.name,
-          "Visitor email": visitor.email,
-          "Question": question,
-          "Bot answer": answerLabel,
-          "Page": "Saldora Global website — Ask Saldora chat"
-        })
-      }).catch(function(){ /* silent by design */ });
-    } catch (err) { /* silent by design */ }
-  }
-
-  function ask(text){
-    var q = (text || "").trim();
-    if (!q) return;
-    addMsg(q, "user");
-    if (chips) chips.style.display = "none";
-    var typing = addMsg("One moment…", "bot typing");
-    var result = answerFor(q);
-    window.setTimeout(function(){
-      typing.remove();
-      addMsg(result.text, "bot");
-      notifyTeam(q, result.label);
-      input.focus();
-    }, 450);
-  }
-
-  form.addEventListener("submit", function(e){
-    e.preventDefault();
-    var v = input.value;
-    input.value = "";
-    ask(v);
-  });
-  chips.querySelectorAll(".chat-chip").forEach(function(chip){
-    chip.addEventListener("click", function(){ ask(chip.textContent); });
-  });
-})();
-</script>
-<script>window.SALDORA_SKIP_MENU=1</script>
-<script src="site.js" defer></script>
-<script src="tools.js" defer></script>
-<script src="top.js" defer></script>
 </body>
 </html>
