@@ -192,6 +192,85 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);padding:70px 0 40px;fon
 .foot a{display:block;margin-bottom:.5rem}.foot a:hover{color:var(--gold2)}
 .legal{padding-top:2rem;font-size:.76rem;line-height:1.7;color:rgba(255,255,255,.42)}
 
+/* globe (d3) */
+.globewrap{position:relative;max-width:560px;margin-left:auto;width:100%}
+#globe .sphere{fill:url(#sph)}
+#globe .grat{fill:none;stroke:rgba(255,255,255,.07);stroke-width:.6}
+#globe .land{fill:rgba(201,162,39,.22);stroke:rgba(233,207,122,.35);stroke-width:.4}
+#globe .route{fill:none;stroke:#E9CF7A;stroke-width:1.8;stroke-linecap:round;stroke-dasharray:5 7;animation:flow 1.1s linear infinite;transition:opacity .5s}
+#globe .route.dim{opacity:.12}
+@keyframes flow{to{stroke-dashoffset:-12}}
+#globe .hub{fill:#fff}#globe .us{fill:#E9CF7A}
+#globe .lbl{font:600 9px var(--sans);letter-spacing:.12em;fill:rgba(255,255,255,.7)}
+#globe .lbl.u{fill:#E9CF7A}
+#globe .halo{fill:none;stroke:rgba(201,162,39,.35);stroke-dasharray:2 10}
+.lanes{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem;margin-top:.6rem;position:relative;z-index:2}
+.chip{font:600 .78rem var(--sans);color:rgba(255,255,255,.75);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:.5rem .95rem;cursor:pointer;transition:all .3s}
+.chip:hover{border-color:var(--gold);color:#fff}
+.chip.on{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+/* compare in rule card */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.4rem 0}
+.cmp div{border-radius:14px;padding:1rem 1.1rem;font-size:.88rem;color:rgba(255,255,255,.72)}
+.cmp b{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.35rem}
+.cmp .old{border:1px solid rgba(255,120,120,.3);background:rgba(255,120,120,.05)}.cmp .old b{color:#FF9C9C}
+.cmp .new{border:1px solid rgba(61,220,151,.3);background:rgba(61,220,151,.05)}.cmp .new b{color:#6FE3B0}
+
+/* tools */
+.tools{background:var(--ivory);padding-top:40px}
+.tool-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.4rem}
+.tool{background:var(--navy);color:#fff;border-radius:26px;padding:2.4rem;position:relative;overflow:hidden;box-shadow:0 40px 80px -45px rgba(7,21,40,.6)}
+.tool::after{content:"";position:absolute;inset:auto -120px -160px auto;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.14),transparent 70%);pointer-events:none}
+.tool h3{font-size:2rem;margin:.6rem 0 .4rem}
+.tool .sub{color:rgba(255,255,255,.6);font-size:.92rem;margin-bottom:1.6rem}
+.q{margin-bottom:1.2rem}
+.q p{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:.55rem}
+.opts{display:flex;flex-wrap:wrap;gap:.45rem}
+.result{margin-top:1.6rem;border:1px solid var(--line);border-radius:18px;padding:1.4rem;background:rgba(7,21,40,.45);position:relative;z-index:1}
+.flag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;background:rgba(201,162,39,.16);color:var(--gold2);margin-bottom:.7rem}
+.flag.ok{background:rgba(61,220,151,.14);color:#6FE3B0}
+.result h4{font-family:var(--serif);font-size:1.5rem;font-weight:500;margin-bottom:.4rem}
+.result p{font-size:.9rem;color:rgba(255,255,255,.7)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 1.2rem}
+.tags span{font-size:.74rem;border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:.3rem .6rem;color:rgba(255,255,255,.8)}
+.result .btn{padding:.7rem 1.1rem;font-size:.85rem;border:0;cursor:pointer}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;position:relative;z-index:1}
+.calc label{color:rgba(255,255,255,.6)}
+.calc .full{grid-column:1/-1}
+.seg{display:flex;gap:.4rem}
+.out{margin-top:1.4rem;border-top:1px solid var(--line);padding-top:1.2rem;display:grid;gap:.55rem;position:relative;z-index:1}
+.out div{display:flex;justify-content:space-between;font-size:.92rem;color:rgba(255,255,255,.7)}
+.out div b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.out .tot{margin-top:.4rem;padding-top:.8rem;border-top:1px solid rgba(255,255,255,.1);font-size:1rem}
+.out .tot b{font-family:var(--serif);font-size:1.9rem;font-weight:500;color:var(--gold2)}
+.fine{font-size:.74rem;color:rgba(255,255,255,.42);margin-top:1rem;position:relative;z-index:1}
+
+/* stage panel */
+.step{cursor:pointer}
+.step.on .c{background:var(--navy);color:var(--gold2);box-shadow:0 0 0 6px rgba(201,162,39,.18)}
+.stage-panel{margin-top:2.6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#E2D7BF;border:1px solid #E2D7BF;border-radius:20px;overflow:hidden}
+.stage-panel div{background:#fff;padding:1.5rem 1.6rem}
+.stage-panel b{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem}
+.stage-panel p{font-size:.94rem;color:var(--ink);transition:opacity .3s}
+.hint{font-size:.85rem;color:var(--mute);margin-top:.4rem}
+
+/* faq tools */
+.faqbar{display:flex;gap:.6rem;margin-bottom:.6rem;flex-wrap:wrap}
+.faqbar input{flex:1;min-width:200px;color:var(--ink);background:#fff;border:1px solid #E2D7BF}
+.faqbar button{font:600 .82rem var(--sans);background:none;border:1px solid #E2D7BF;border-radius:12px;padding:0 1rem;cursor:pointer;color:var(--navy)}
+.faqbar button:hover{border-color:var(--gold)}
+.nores{display:none;color:var(--mute);padding:1.2rem 0}
+
+/* summary */
+.summary{grid-column:1/-1;display:none;border:1px solid var(--gold);border-radius:16px;padding:1.2rem;background:rgba(7,21,40,.6)}
+.summary.show{display:block;animation:pop .5s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.summary h4{font-family:var(--serif);font-size:1.3rem;font-weight:500;color:var(--gold2);margin-bottom:.6rem}
+.summary pre{white-space:pre-wrap;font:.82rem/1.6 ui-monospace,Menlo,monospace;color:rgba(255,255,255,.8);margin-bottom:1rem}
+.summary .row{display:flex;gap:.6rem;flex-wrap:wrap}
+.summary .btn{grid-column:auto;padding:.7rem 1.1rem;font-size:.85rem}
+.links a.active{color:#fff}.links a.active::after{width:100%}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -205,6 +284,8 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);padding:70px 0 40px;fon
   .steps{grid-template-columns:1fr;gap:2rem}.steps::before,.steps .bar{display:none}
   .step{display:grid;grid-template-columns:56px 1fr;gap:1.2rem;text-align:left}.step .c{margin:0}
   .count{border-left:0;border-top:1px solid var(--line)}
+  .tool-grid{grid-template-columns:1fr}
+  .globewrap{margin:0 auto;max-width:460px}
   .foot{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
@@ -218,46 +299,26 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);padding:70px 0 40px;fon
   .rule-copy{padding:2.2rem}
   .fc1{left:0}.fc2{right:0}
   .foot{grid-template-columns:1fr}
+  .cmp,.calc,.stage-panel{grid-template-columns:1fr}
+  .tool{padding:1.6rem}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv{opacity:1;transform:none}
 }
 
-/* ——— v2 polish ——— */
+/* ——— final additions: polish + chat assistant ——— */
 ::selection{background:var(--gold);color:var(--ink)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
-.eyebrow{display:inline-flex;align-items:center;gap:.7rem}
-.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));flex:none}
-section:not(.hero):not(.lux):not(.contact):not(.rule):not(.who):not(.comp){background-image:radial-gradient(rgba(11,31,58,.05) 1px,transparent 1.4px);background-size:22px 22px}
-.globe{z-index:0}
-.globe::after{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%);z-index:-1}
-.btn{letter-spacing:.01em}
-.btn:active{transform:translateY(0) scale(.98)}
-.card{position:relative;overflow:hidden}
-.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
-.card:hover::before{transform:scaleX(1)}
-.count .num{text-shadow:0 0 60px rgba(233,207,122,.35)}
 .hms{position:relative;margin-top:.9rem;font-size:.82rem;letter-spacing:.14em;color:rgba(255,255,255,.55);text-transform:uppercase}
 .hms b{color:var(--gold2);font-weight:600}
-.marquee:hover .track{animation-play-state:paused}
-.step:hover .c{box-shadow:0 0 0 6px rgba(201,162,39,.15)}
-details summary{transition:color .3s}
-details summary:hover{color:var(--navy)}
-input::placeholder,textarea::placeholder{color:rgba(255,255,255,.35)}
-.who-item{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
-.who-item:hover{transform:translateY(-6px);box-shadow:0 26px 50px -28px rgba(11,31,58,.3)}
-.rulebar{box-shadow:0 1px 0 rgba(7,21,40,.15)}
-header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transparent)}
-
-/* ——— chat assistant ——— */
 .chatbtn{position:fixed;right:22px;bottom:22px;z-index:90;display:inline-flex;align-items:center;gap:.55rem;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--ink);border:0;border-radius:999px;padding:.85rem 1.3rem;font:600 .92rem var(--sans);cursor:pointer;box-shadow:0 16px 40px -12px rgba(201,162,39,.8);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .chatbtn:hover{transform:translateY(-2px);box-shadow:0 22px 48px -14px rgba(201,162,39,.9)}
 .chatbtn svg{width:20px;height:20px}
 .chatpanel{position:fixed;right:22px;bottom:86px;z-index:91;width:min(380px,calc(100vw - 32px));height:min(560px,calc(100dvh - 120px));background:#fff;border:1px solid #E6DCC6;border-radius:22px;box-shadow:0 40px 90px -30px rgba(7,21,40,.5);display:none;flex-direction:column;overflow:hidden}
 .chatpanel.open{display:flex}
 .chathead{background:var(--navy);color:#fff;padding:1rem 1.2rem;display:flex;align-items:center;gap:.8rem}
-.chathead .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));display:grid;place-items:center;font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1.05rem;flex:none}
+.chathead .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));display:grid;place-items:center;font-family:var(--serif,Georgia,serif);font-weight:600;color:var(--ink);font-size:1.05rem;flex:none}
 .chathead b{display:block;font-size:.98rem}
 .chathead small{color:rgba(255,255,255,.6);font-size:.74rem}
 .chathead .x{margin-left:auto;background:none;border:0;color:rgba(255,255,255,.75);font-size:1.3rem;cursor:pointer;line-height:1}
@@ -266,10 +327,9 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
 @keyframes msgin{from{opacity:0;transform:translateY(6px)}}
 .msg.bot{background:#fff;border:1px solid #ECE4D2;border-bottom-left-radius:4px;align-self:flex-start}
 .msg.user{background:var(--navy);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
-.msg a{color:var(--gold);text-decoration:underline}
 .chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:.7rem 1rem;background:var(--ivory);border-top:1px solid #ECE4D2}
-.chip{border:1px solid var(--gold);background:#fff;color:var(--navy);border-radius:999px;padding:.38rem .8rem;font:500 .78rem var(--sans);cursor:pointer;transition:background .3s,color .3s}
-.chip:hover{background:var(--navy);color:var(--gold2)}
+.qchip{border:1px solid var(--gold);background:#fff;color:var(--navy);border-radius:999px;padding:.38rem .8rem;font:500 .78rem var(--sans);cursor:pointer;transition:background .3s,color .3s}
+.qchip:hover{background:var(--navy);color:var(--gold2)}
 .chatinput{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid #ECE4D2;background:#fff}
 .chatinput input{flex:1;color:var(--ink);background:var(--ivory);border:1px solid #E2D7BF;border-radius:999px;padding:.6rem 1rem;font-size:.9rem}
 .chatinput input::placeholder{color:#9AA3B2}
@@ -280,13 +340,10 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
 @keyframes tp{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
 @media (max-width:760px){.chatpanel{right:16px;bottom:82px}.chatbtn{right:16px;bottom:16px}}
 </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Saldora Global","url":"https://saldoraglobal.com/","email":"info@saldoraglobal.com","description":"US Importer of Record service for foreign brands, exporters and luxury goods.","address":{"@type":"PostalAddress","addressLocality":"New York","addressCountry":"US"}}
-</script>
 </head>
 <body>
 
-<div class="rulebar">New CBP rule from January 5, 2027: foreign importers must be CTPAT-validated or use a CTPAT-validated broker. <a href="#rule">See what it means →</a></div>
+<div class="rulebar">New CBP rule from January 5, 2027: foreign importers must be CTPAT-validated or use a CTPAT-validated broker. <a href="#tools">Check your readiness →</a></div>
 
 <header id="top">
   <div class="wrap nav">
@@ -296,8 +353,9 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
     </a>
     <button class="burger" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <nav class="links">
+      <a href="#rule">2027 rule</a>
+      <a href="#tools">Tools</a>
       <a href="#service">Service</a>
-      <a href="#who">Who it's for</a>
       <a href="#luxury">Luxury &amp; furniture</a>
       <a href="#process">Process</a>
       <a href="#faq">FAQ</a>
@@ -314,7 +372,7 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
       <p class="lead rv d2">No US company? No problem. Saldora Global acts as your Importer of Record, so your products clear US Customs and reach your buyers, Amazon or 3PL warehouse, compliant from day one.</p>
       <div class="ctas rv d3">
         <a class="btn btn-gold" href="#contact">Request IOR Coverage <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="#process">See how it works</a>
+        <a class="btn btn-ghost" href="#tools">Run 2027 readiness check</a>
       </div>
       <div class="trust rv d4">
         <div><b>CTPAT-ready</b>Entries via a validated broker</div>
@@ -322,41 +380,22 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
         <div><b>5-year</b>Records kept for CBP</div>
       </div>
     </div>
-    <div class="globe rv d2" aria-hidden="true">
-      <svg viewBox="0 0 560 560">
-        <defs>
-          <radialGradient id="sph" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#1F4A80"/><stop offset=".6" stop-color="#0F2A4E"/><stop offset="1" stop-color="#081A33"/></radialGradient>
-          <linearGradient id="arcg" x1="0" x2="1"><stop offset="0" stop-color="#E9CF7A" stop-opacity="0"/><stop offset=".5" stop-color="#E9CF7A"/><stop offset="1" stop-color="#C9A227"/></linearGradient>
-          <clipPath id="cp"><circle cx="280" cy="280" r="210"/></clipPath>
-        </defs>
-        <circle cx="280" cy="280" r="250" fill="none" stroke="rgba(201,162,39,.12)"/>
-        <g class="ring"><circle cx="280" cy="280" r="250" fill="none" stroke="rgba(201,162,39,.5)" stroke-dasharray="2 14"/><circle cx="530" cy="280" r="4" fill="#E9CF7A"/></g>
-        <circle cx="280" cy="280" r="210" fill="url(#sph)"/>
-        <g clip-path="url(#cp)" fill="none" stroke="rgba(255,255,255,.09)">
-          <ellipse cx="280" cy="280" rx="210" ry="70"/><ellipse cx="280" cy="280" rx="210" ry="140"/>
-          <line x1="70" y1="280" x2="490" y2="280"/>
-          <ellipse cx="280" cy="280" rx="70" ry="210"/><ellipse cx="280" cy="280" rx="140" ry="210"/>
-          <line x1="280" y1="70" x2="280" y2="490"/>
-        </g>
-        <g clip-path="url(#cp)" fill="rgba(201,162,39,.16)">
-          <path d="M120 170q40-30 90-20t60 40q-10 30-50 30t-60 30q-30 0-40-30t0-50z"/>
-          <path d="M300 150q50-20 110 0t60 50q-20 40-70 40t-80-20q-30-30-20-70z"/>
-          <path d="M330 290q40 0 60 30t-10 70q-30 30-60 10t-20-60q5-40 30-50z"/>
-          <path d="M160 300q30-10 50 20t0 80q-20 30-40 10t-20-60q0-40 10-50z"/>
-        </g>
-        <circle cx="430" cy="320" r="210" fill="none" stroke="none"/>
-        <!-- US destination -->
-        <circle cx="175" cy="215" r="5" fill="#E9CF7A"/><circle class="pulse" cx="175" cy="215" r="5" fill="none" stroke="#E9CF7A"/>
-        <!-- origins -->
-        <circle cx="395" cy="250" r="3.5" fill="#fff"/><circle cx="440" cy="200" r="3.5" fill="#fff"/><circle cx="330" cy="185" r="3.5" fill="#fff"/><circle cx="365" cy="330" r="3.5" fill="#fff"/><circle cx="460" cy="260" r="3.5" fill="#fff"/>
-        <path class="arc" d="M395 250 Q290 110 175 215"/>
-        <path class="arc a2" d="M440 200 Q310 60 175 215"/>
-        <path class="arc a3" d="M330 185 Q250 120 175 215"/>
-        <path class="arc a4" d="M365 330 Q260 230 175 215"/>
-        <path class="arc a5" d="M460 260 Q330 90 175 215"/>
-      </svg>
-      <div class="floatcard fc1"><span class="dot"></span>Entry status<b>Released by CBP</b></div>
-      <div class="floatcard fc2">Duties<b>Pre-funded · Paid on arrival</b></div>
+    <div class="globewrap rv d2">
+      <div class="globe" aria-hidden="true">
+        <svg id="globe" viewBox="0 0 560 560">
+          <defs><radialGradient id="sph" cx="38%" cy="32%" r="72%"><stop offset="0" stop-color="#1F4A80"/><stop offset=".6" stop-color="#0F2A4E"/><stop offset="1" stop-color="#081A33"/></radialGradient></defs>
+          <circle class="halo" cx="280" cy="280" r="250"/>
+          <circle class="sphere" cx="280" cy="280" r="215"/>
+        </svg>
+        <div class="floatcard fc1"><span class="dot"></span><span id="fcl">Entry status</span><b id="fcs">Released by CBP</b></div>
+        <div class="floatcard fc2">Duties<b>Pre-funded · Paid on arrival</b></div>
+      </div>
+      <div class="lanes" role="group" aria-label="Trade corridors">
+        <button class="chip on" data-lane="all">All corridors</button>
+        <button class="chip" data-lane="eu">Italy &amp; EU → US</button>
+        <button class="chip" data-lane="in">India → US</button>
+        <button class="chip" data-lane="as">Vietnam &amp; Asia → US</button>
+      </div>
     </div>
   </div>
 </section>
@@ -373,7 +412,10 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
         <div class="eyebrow">The January 5, 2027 rule</div>
         <h2>The rules for foreign importers are <em>changing.</em></h2>
         <p>Under CBP's interim final rule, from January 5, 2027 a foreign importer of record can only enter goods for consumption if it is CTPAT-validated, or uses a licensed customs broker that is.</p>
-        <p>A US mailing address or US incorporation on its own will no longer make a company a US importer. If you've been importing as a foreign company, your setup may stop working. Saldora gives you a compliant path, without building a US entity yourself.</p>
+        <div class="cmp">
+          <div class="old"><b>Old foreign setup</b>A US mailing address or US incorporation on its own no longer makes a company a US importer.</div>
+          <div class="new"><b>The Saldora path</b>We act as your importer, with entries filed through a licensed, CTPAT-validated broker partner.</div>
+        </div>
         <p class="src">Source: CBP, <a href="https://www.federalregister.gov/documents/2026/11/06/2026-22735/heightened-requirements-for-foreign-importers-of-record" target="_blank" rel="noopener">"Heightened Requirements for Foreign Importers of Record,"</a> Federal Register, Nov 6, 2026.</p>
       </div>
       <div class="count">
@@ -381,6 +423,56 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
         <div class="lbl" id="dayslbl">days to go</div>
         <div class="date">January 5, 2027</div>
         <div class="hms" id="hms"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="tools" id="tools">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow rv">Free tools</div><h2 class="rv d1">Know where you stand <em>in two minutes.</em></h2></div>
+      <p class="lead rv d2">Check how the 2027 rule affects you, and estimate duties and landed cost before you ship.</p>
+    </div>
+    <div class="tool-grid">
+      <div class="tool rv">
+        <div class="eyebrow">Readiness check</div>
+        <h3>2027 IOR readiness</h3>
+        <p class="sub">Three questions. Instant answer on what you need.</p>
+        <div class="q"><p>1 · How do you import today?</p><div class="opts" data-q="setup">
+          <button class="chip on" data-v="foreign">Foreign company as IOR</button><button class="chip" data-v="ddp">Selling DDP to US buyers</button><button class="chip" data-v="first">First US shipment</button><button class="chip" data-v="us">We have a US company</button></div></div>
+        <div class="q"><p>2 · What do you ship?</p><div class="opts" data-q="cat">
+          <button class="chip on" data-v="wood">Wood &amp; furniture</button><button class="chip" data-v="tex">Textiles &amp; leather</button><button class="chip" data-v="light">Lighting &amp; décor</button><button class="chip" data-v="food">Food &amp; cosmetics</button><button class="chip" data-v="other">Other goods</button></div></div>
+        <div class="q"><p>3 · Where do goods go in the US?</p><div class="opts" data-q="dest">
+          <button class="chip on" data-v="fba">Amazon FBA</button><button class="chip" data-v="3pl">3PL / warehouse</button><button class="chip" data-v="ddp">Direct to buyers</button><button class="chip" data-v="show">Showroom / project</button></div></div>
+        <div class="result" aria-live="polite">
+          <span class="flag" id="rflag">Action needed</span>
+          <h4 id="rh">—</h4>
+          <p id="rp">—</p>
+          <div class="tags" id="rtags"></div>
+          <button class="btn btn-gold" id="ruse">Use these answers in my request <span class="arr">→</span></button>
+        </div>
+      </div>
+      <div class="tool rv d1">
+        <div class="eyebrow">Estimator</div>
+        <h3>Duty &amp; landed cost</h3>
+        <p class="sub">Example figures shown. Enter your own.</p>
+        <div class="calc">
+          <label>Goods value (USD)<input id="cv" type="number" min="0" step="100" value="50000"></label>
+          <label>Freight &amp; insurance (USD)<input id="cf" type="number" min="0" step="50" value="3500"></label>
+          <label>Base duty rate (%)<input id="cd" type="number" min="0" step="0.1" value="3.5"></label>
+          <label>Added tariffs (%)<input id="ca" type="number" min="0" step="0.5" value="10"></label>
+          <div class="full"><label style="margin-bottom:.4rem">Mode</label><div class="seg" id="cm"><button class="chip on" data-v="ocean">Ocean</button><button class="chip" data-v="air">Air</button></div></div>
+        </div>
+        <div class="out" aria-live="polite">
+          <div><span>Duties</span><b id="od">—</b></div>
+          <div><span>Merchandise Processing Fee</span><b id="om">—</b></div>
+          <div><span>Harbor Maintenance Fee</span><b id="oh">—</b></div>
+          <div><span>Duties &amp; fees, % of value</span><b id="op">—</b></div>
+          <div class="tot"><span>Estimated landed cost</span><b id="ol">—</b></div>
+        </div>
+        <p class="fine" id="cnote">Estimate only. MPF 0.3464% (min $34.58, max $670.86, from Oct 1, 2026); HMF 0.125% on ocean cargo. Duty is calculated here on goods value; final classification and duty are confirmed by a licensed customs broker.</p>
       </div>
     </div>
   </div>
@@ -438,13 +530,19 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
       <div><div class="eyebrow rv">How it works</div><h2 class="rv d1">Five steps from your factory <em>to your US buyer.</em></h2></div>
       <p class="lead rv d2">Clear stages, written confirmations and no surprises at the port.</p>
     </div>
-    <div class="steps" id="steps">
+    <p class="hint rv">Tap a stage to see who does what.</p>
+    <div class="steps" id="steps" style="margin-top:2rem">
       <div class="bar"></div>
-      <div class="step rv"><div class="c">1</div><div><h3>Onboard</h3><p>We verify your company and products and sign a clear IOR agreement.</p></div></div>
-      <div class="step rv d1"><div class="c">2</div><div><h3>Classify &amp; quote</h3><p>Tariff codes, duty estimate and agency requirements, quoted in writing.</p></div></div>
-      <div class="step rv d2"><div class="c">3</div><div><h3>Pre-fund</h3><p>You fund duties and our fee before arrival. No credit risk, no delays.</p></div></div>
-      <div class="step rv d3"><div class="c">4</div><div><h3>Clear</h3><p>Entry filed by our licensed, CTPAT-validated broker partner. Duties paid to CBP.</p></div></div>
-      <div class="step rv d4"><div class="c">5</div><div><h3>Deliver &amp; record</h3><p>Goods released to your warehouse or buyer. Records kept for five years.</p></div></div>
+      <div class="step rv on" data-s="0" tabindex="0" role="button"><div class="c">1</div><div><h3>Onboard</h3><p>We verify your company and products and sign a clear IOR agreement.</p></div></div>
+      <div class="step rv d1" data-s="1" tabindex="0" role="button"><div class="c">2</div><div><h3>Classify &amp; quote</h3><p>Tariff codes, duty estimate and agency requirements, quoted in writing.</p></div></div>
+      <div class="step rv d2" data-s="2" tabindex="0" role="button"><div class="c">3</div><div><h3>Pre-fund</h3><p>You fund duties and our fee before arrival. No credit risk, no delays.</p></div></div>
+      <div class="step rv d3" data-s="3" tabindex="0" role="button"><div class="c">4</div><div><h3>Clear</h3><p>Entry filed by our licensed, CTPAT-validated broker partner. Duties paid to CBP.</p></div></div>
+      <div class="step rv d4" data-s="4" tabindex="0" role="button"><div class="c">5</div><div><h3>Deliver &amp; record</h3><p>Goods released to your warehouse or buyer. Records kept for five years.</p></div></div>
+    </div>
+    <div class="stage-panel rv">
+      <div><b>Saldora handles</b><p id="sp1"></p></div>
+      <div><b>You provide</b><p id="sp2"></p></div>
+      <div><b>Written output</b><p id="sp3"></p></div>
     </div>
   </div>
 </section>
@@ -475,7 +573,8 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
       <h2 class="rv d1">Straight answers, <em>up front.</em></h2>
       <p class="lead rv d2" style="margin-top:1.2rem">Can't find yours? Write to us. A specialist replies within one business day.</p>
     </div>
-    <div class="rv d1">
+    <div class="rv d1" id="faqs">
+      <div class="faqbar"><input id="fq" type="search" placeholder="Search questions" aria-label="Search questions"><button id="fx">Expand all</button><button id="fc">Collapse all</button></div>
       <details open><summary>What is an Importer of Record?</summary><p>The IOR is the party legally responsible to US Customs and Border Protection for an import: making sure goods are correctly classified and valued, that duties and fees are paid, and that all rules are met. Foreign companies without a US entity often use an IOR service.</p></details>
       <details><summary>Do I need a US company to use Saldora?</summary><p>No. That's the point of the service. We act as the importer so you can sell into the US without setting up a US entity.</p></details>
       <details><summary>How does the January 5, 2027 rule affect me?</summary><p>From that date, foreign importers of record must be CTPAT-validated or use a licensed, CTPAT-validated customs broker. If you currently import as a foreign company, your existing setup may need to change. Tell us how you import today and we'll explain your options.</p></details>
@@ -483,6 +582,7 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
       <details><summary>How are duties paid?</summary><p>You pre-fund the estimated duties and fees before your goods arrive. We pay CBP and send you an itemised statement. Any difference is settled transparently.</p></details>
       <details><summary>What goods won't you take?</summary><p>We don't act as IOR for counterfeit or restricted goods, or for shipments we can't verify. We focus on premium, well-documented products, especially furniture, décor, textiles and luxury goods.</p></details>
       <details><summary>How much does it cost?</summary><p>Pricing depends on shipment value, frequency and product complexity. You'll get a written quote before anything ships, with our fee shown separately from duties.</p></details>
+      <p class="nores" id="nores">No matching questions. Write to us and we'll answer directly.</p>
     </div>
   </div>
 </section>
@@ -506,8 +606,13 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
       <label>How often?<select name="freq"><option>One-off / first shipment</option><option>Monthly</option><option>Weekly</option><option>Several per week</option></select></label>
       <label class="full">Where do the goods go in the US?<select name="dest"><option>Amazon FBA warehouse</option><option>3PL or own warehouse</option><option>Direct to US buyers (DDP)</option><option>Showroom / project site</option><option>Not sure yet</option></select></label>
       <label class="full">Anything else?<textarea name="notes" rows="3" placeholder="How you import today, timelines, questions"></textarea></label>
-      <button class="btn btn-gold" type="submit">Request IOR Coverage <span class="arr">→</span></button>
-      <p class="formnote">This opens your email app with your details filled in. Nothing is stored by this page.</p>
+      <button class="btn btn-gold" type="submit">Prepare my coverage request <span class="arr">→</span></button>
+      <div class="summary" id="sum" aria-live="polite">
+        <h4>Your request is ready</h4>
+        <pre id="sumtxt"></pre>
+        <div class="row"><a class="btn btn-gold" id="sumgo" href="#">Open in email app →</a><button type="button" class="btn btn-ghost" id="sumcp">Copy details</button></div>
+      </div>
+      <p class="formnote">Nothing is sent or stored by this page. You send the request from your own email.</p>
     </form>
   </div>
 </section>
@@ -519,41 +624,157 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
         <a class="brand" href="#top" style="margin-bottom:1rem"><span><b>SALDORA</b><small>IMPORTER OF RECORD</small></span></a>
         <p style="max-width:340px">US Importer of Record services for foreign brands, exporters and luxury goods. Worldwide origins, one destination: the United States.</p>
       </div>
-      <div><h5>Explore</h5><a href="#service">Service</a><a href="#who">Who it's for</a><a href="#luxury">Luxury &amp; furniture</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+      <div><h5>Explore</h5><a href="#rule">2027 rule</a>
+      <a href="#tools">Tools</a>
+      <a href="#service">Service</a><a href="#who">Who it's for</a><a href="#luxury">Luxury &amp; furniture</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
       <div><h5>Contact</h5><a href="mailto:info@saldoraglobal.com">info@saldoraglobal.com</a><a href="#contact">Request IOR coverage</a><span>New York, USA</span></div>
     </div>
     <p class="legal"><b>Important:</b> Customs entries are filed by a licensed, CTPAT-validated customs broker partner. Saldora Global coordinates Importer of Record services and acts as the importer of record under written agreement with each client. Information on this site is general and is not legal advice; tariff rates and regulations change without notice. Acceptance of any client or shipment is subject to verification.<br>© <span id="yr">2026</span> Saldora Global. All rights reserved.</p>
   </div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script>
 (function(){
-  // sticky header
-  var h=document.querySelector('header');
-  var onS=function(){h.classList.toggle('scrolled',scrollY>30)};onS();addEventListener('scroll',onS,{passive:true});
+  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(q,c){return (c||document).querySelector(q)},$$=function(q,c){return Array.from((c||document).querySelectorAll(q))};
+  var money=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+
+  // header + nav
+  var h=$('header');var onS=function(){h.classList.toggle('scrolled',scrollY>30)};onS();addEventListener('scroll',onS,{passive:true});
+  $$('.links a').forEach(function(a){a.addEventListener('click',function(){$('.links').classList.remove('open')})});
+  var navA=$$('.links a:not(.btn)');
+  var sio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){navA.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+  navA.forEach(function(a){var t=$(a.getAttribute('href'));if(t)sio.observe(t)});
+
   // reveal
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
-  document.querySelectorAll('.rv,#steps').forEach(function(el){io.observe(el)});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  $$('.rv,#steps').forEach(function(el){io.observe(el)});
+
   // countdown
   var target=new Date('2027-01-05T00:00:00-05:00'),now=new Date(),d=Math.ceil((target-now)/864e5);
-  var n=document.getElementById('days'),l=document.getElementById('dayslbl');
-  if(d>0){var i=0,step=Math.max(1,Math.round(d/40));var t=setInterval(function(){i=Math.min(d,i+step);n.textContent=i;if(i>=d)clearInterval(t)},30)}
+  var n=$('#days'),l=$('#dayslbl');
+  if(d>0){if(RM){n.textContent=d}else{var i=0,st=Math.max(1,Math.round(d/40)),t=setInterval(function(){i=Math.min(d,i+st);n.textContent=i;if(i>=d)clearInterval(t)},30)}}
   else{n.textContent='Now';l.textContent='in effect'}
-  var hms=document.getElementById('hms');
-  var tick=function(){var ms=target-new Date();if(ms<=0){hms.textContent='';return}
-    var sec=Math.floor(ms/1000),hh=Math.floor(sec%86400/3600),mm=Math.floor(sec%3600/60),ss=sec%60;
-    var pad=function(x){return (x<10?'0':'')+x};
-    hms.innerHTML='plus <b>'+hh+'</b> hrs · <b>'+pad(mm)+'</b> min · <b>'+pad(ss)+'</b> sec';};
-  tick();setInterval(tick,1000);
-  document.getElementById('yr').textContent=now.getFullYear();
-  // close mobile menu on click
-  document.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.links').classList.remove('open')})});
-  // form -> mailto
-  document.getElementById('f').addEventListener('submit',function(e){
-    e.preventDefault();var f=new FormData(this),b='';
-    [['name','Name'],['company','Company'],['email','Email'],['origin','Origin country'],['goods','Goods'],['value','Typical shipment value'],['freq','Frequency'],['dest','US destination'],['notes','Notes']].forEach(function(k){b+=k[1]+': '+(f.get(k[0])||'')+'\n'});
-    location.href='mailto:info@saldoraglobal.com?subject='+encodeURIComponent('IOR coverage request — '+(f.get('company')||''))+'&body='+encodeURIComponent(b);
+  $('#yr').textContent=now.getFullYear();
+
+  // chip groups helper
+  function group(el,cb){$$('.chip',el).forEach(function(c){c.addEventListener('click',function(){$$('.chip',el).forEach(function(x){x.classList.remove('on')});c.classList.add('on');cb(c.dataset.v||c.dataset.lane)})})}
+
+  // ---------- GLOBE ----------
+  var lanes={
+    all:{rot:[40,-28],l:'Entry status',s:'Released by CBP'},
+    eu:{rot:[35,-38],l:'Milan & Hamburg → NY/NJ',s:'Luxury & design entries'},
+    in:{rot:[-5,-35],l:'Nhava Sheva & Mundra → US East',s:'Lacey Act & textile checks'},
+    as:{rot:[175,-25],l:'Ho Chi Minh & Shanghai → LA/LB',s:'Furniture containers'}
+  };
+  var routes=[
+    {id:'eu',from:[9.19,45.46],to:[-74.0,40.7],lbl:'MILAN'},
+    {id:'eu',from:[9.99,53.55],to:[-74.0,40.7],lbl:'HAMBURG'},
+    {id:'in',from:[72.95,18.95],to:[-74.0,40.7],lbl:'NHAVA SHEVA'},
+    {id:'in',from:[69.7,22.8],to:[-81.09,32.08],lbl:'MUNDRA'},
+    {id:'as',from:[106.7,10.8],to:[-118.24,33.75],lbl:'HCMC'},
+    {id:'as',from:[121.47,31.23],to:[-118.24,33.75],lbl:'SHANGHAI'}
+  ];
+  var ports=[{c:[-74.0,40.7],t:'NY/NJ'},{c:[-118.24,33.75],t:'LA/LB'},{c:[-81.09,32.08],t:'SAVANNAH'}];
+  var setLane=function(){};
+  function initGlobe(world){
+    var svg=d3.select('#globe'),proj=d3.geoOrthographic().scale(215).translate([280,280]).clipAngle(90).rotate(lanes.all.rot),path=d3.geoPath(proj);
+    var grat=svg.append('path').datum(d3.geoGraticule10()).attr('class','grat');
+    var land=world?svg.append('path').datum(topojson.feature(world,world.objects.land)).attr('class','land'):null;
+    var rg=svg.append('g'),hg=svg.append('g');
+    var rp=routes.map(function(r){return rg.append('path').datum({type:'LineString',coordinates:[r.from,r.to]}).attr('class','route').attr('data-l',r.id)});
+    var pts=routes.map(function(r){return {c:r.from,t:r.lbl,u:false}}).concat(ports.map(function(p){return {c:p.c,t:p.t,u:true}}));
+    var dots=pts.map(function(p){return {p:p,g:hg.append('g'),}});
+    dots.forEach(function(o){o.g.append('circle').attr('r',o.p.u?4.5:3).attr('class',o.p.u?'us':'hub');o.g.append('text').attr('class','lbl'+(o.p.u?' u':'')).attr('x',7).attr('y',3).text(o.p.t)});
+    var cur=lanes.all.rot.slice(),active='all',pauseUntil=0;
+    function draw(){
+      proj.rotate(cur);grat.attr('d',path);if(land)land.attr('d',path);
+      rp.forEach(function(p){p.attr('d',path)});
+      var ctr=[-cur[0],-cur[1]];
+      dots.forEach(function(o){var vis=d3.geoDistance(o.p.c,ctr)<Math.PI/2-.05;o.g.style('display',vis?null:'none');if(vis){var xy=proj(o.p.c);o.g.attr('transform','translate('+xy[0]+','+xy[1]+')')}});
+    }
+    draw();
+    if(!RM){d3.timer(function(){if(Date.now()>pauseUntil&&active==='all'){cur[0]+=.08;draw()}})}
+    setLane=function(id){
+      active=id;rp.forEach(function(p){p.classed('dim',id!=='all'&&p.attr('data-l')!==id)});
+      $('#fcl').textContent=lanes[id].l;$('#fcs').textContent=lanes[id].s;
+      var from=cur.slice(),to=lanes[id].rot.slice();
+      var dl=((to[0]-from[0])%360+540)%360-180;to[0]=from[0]+dl;
+      if(RM){cur=to;draw();return}
+      pauseUntil=Date.now()+1400;
+      d3.transition().duration(1300).ease(d3.easeCubicInOut).tween('r',function(){var it=d3.interpolate(from,to);return function(t){cur=it(t);draw()}});
+    };
+  }
+  if(window.d3){
+    var go=function(w){try{initGlobe(w)}catch(e){}};
+    if(window.topojson){fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(function(r){return r.json()}).then(go).catch(function(){go(null)})}else{go(null)}
+  }
+  group($('.lanes'),function(v){setLane(v)});
+
+  // ---------- READINESS ----------
+  var ans={setup:'foreign',cat:'wood',dest:'fba'};
+  var H={
+    foreign:['Action needed before January 5, 2027','Your current setup needs a CTPAT-validated path','From January 5, 2027, a foreign importer of record must be CTPAT-validated or use a licensed, CTPAT-validated customs broker. Otherwise entries risk rejection. Saldora can act as your importer, with entries filed through a validated broker partner.',0],
+    ddp:['You carry the import risk','Selling DDP puts US customs liability on you','Under "delivered, duties paid" terms you are responsible for the entry, duties and compliance. Saldora takes the importer role and pays duties from funds you pre-load, so your buyer gets a clean delivery.',0],
+    first:['Start right','Set up compliant from your first shipment','A first US shipment is the best time to get classification, valuation and agency rules right. We review everything before the goods sail.',1],
+    us:['You may not need us','You may be able to import in your own name','Under the new rule, a US company qualifies as a US importer only if it meets CBP\'s ownership or real-property tests. A US address or incorporation alone isn\'t enough. Tell us your structure and we\'ll help you check.',1]
+  };
+  var T={wood:['Lacey Act declaration','CITES check for exotic woods','Valuation & assists review'],tex:['Textile labeling review','CITES check for exotic leather','Country-of-origin marking'],light:['CPSC & electrical safety review','Country-of-origin marking','Valuation review'],food:['FDA prior notice','FDA facility registration check','Labeling review'],other:['Tariff classification review','Partner-agency screening','Valuation review']};
+  var D={fba:'Amazon FBA delivery coordination',"3pl":'Warehouse release coordination',ddp:'DDP duty pre-funding',show:'Project / showroom delivery'};
+  function upd(){var x=H[ans.setup];$('#rflag').textContent=x[0];$('#rflag').classList.toggle('ok',!!x[3]);$('#rh').textContent=x[1];$('#rp').textContent=x[2];
+    $('#rtags').innerHTML=T[ans.cat].concat([D[ans.dest],'Continuous customs bond']).map(function(t){return '<span>'+t+'</span>'}).join('')}
+  $$('.opts').forEach(function(o){group(o,function(v){ans[o.dataset.q]=v;upd()})});upd();
+  var lbl=function(q){return $('.opts[data-q="'+q+'"] .chip.on').textContent};
+  $('#ruse').addEventListener('click',function(){
+    var f=$('#f');f.notes.value='Readiness check: '+lbl('setup')+' · '+lbl('cat')+' · '+lbl('dest')+'\n'+(f.notes.value||'');
+    var m={fba:0,'3pl':1,ddp:2,show:3};f.dest.selectedIndex=m[ans.dest];
+    $('#contact').scrollIntoView({behavior:RM?'auto':'smooth'});
   });
+
+  // ---------- ESTIMATOR ----------
+  var mode='ocean';
+  function calc(){
+    var v=+$('#cv').value||0,fr=+$('#cf').value||0,du=+$('#cd').value||0,ad=+$('#ca').value||0;
+    var duty=v*(du+ad)/100,mpf=v>2500?Math.min(670.86,Math.max(34.58,v*.003464)):0,hmf=mode==='ocean'?v*.00125:0,tot=duty+mpf+hmf;
+    $('#od').textContent=money(duty);$('#om').textContent=v>2500?money(mpf):'Informal entry';$('#oh').textContent=money(hmf);
+    $('#op').textContent=v?(tot/v*100).toFixed(1)+'%':'—';$('#ol').textContent=money(v+fr+tot);
+  }
+  $$('.calc input').forEach(function(i){i.addEventListener('input',calc)});
+  group($('#cm'),function(v){mode=v;calc()});calc();
+
+  // ---------- STAGES ----------
+  var S=[
+    ['Know-your-importer verification, ownership screening and product eligibility review.','Company registration, ownership details, product catalogue and how you sell in the US.','Signed IOR service agreement and onboarding approval.'],
+    ['Tariff classification, duty estimate, and partner-agency (FDA, CPSC, Lacey Act) review.','Commercial invoice, product specs, materials and photos.','Written quote with our fee shown separately from duties.'],
+    ['Duty and fee calculation per shipment, with funding instructions.','Pre-funded duties and our service fee before arrival.','Funding confirmation tied to the entry.'],
+    ['Entry filed by our licensed, CTPAT-validated broker partner, backed by a continuous bond. Duties paid to CBP.','Bill of lading and final shipping documents.','CBP release notice.'],
+    ['Release coordination with your warehouse, 3PL or buyer, and five-year record archiving.','Delivery address and receiving contact.','Itemised duty statement and archived entry packet.']
+  ];
+  var steps=$$('.step');
+  function stage(i){steps.forEach(function(s,k){s.classList.toggle('on',k===i)});$('#sp1').textContent=S[i][0];$('#sp2').textContent=S[i][1];$('#sp3').textContent=S[i][2]}
+  steps.forEach(function(s,k){s.addEventListener('click',function(){stage(k)});s.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();stage(k)}})});stage(0);
+
+  // ---------- FAQ ----------
+  var dets=$$('#faqs details');
+  $('#fx').addEventListener('click',function(){dets.forEach(function(d){if(d.style.display!=='none')d.open=true})});
+  $('#fc').addEventListener('click',function(){dets.forEach(function(d){d.open=false})});
+  $('#fq').addEventListener('input',function(){var q=this.value.trim().toLowerCase(),hits=0;
+    dets.forEach(function(d){var m=!q||d.textContent.toLowerCase().indexOf(q)>-1;d.style.display=m?'':'none';if(m)hits++;if(q&&m)d.open=true});
+    $('#nores').style.display=hits?'none':'block'});
+
+  // ---------- FORM ----------
+  var mail='';
+  $('#f').addEventListener('submit',function(e){
+    e.preventDefault();var f=new FormData(this),b='';
+    [['name','Name'],['company','Company'],['email','Email'],['origin','Origin country'],['goods','Goods'],['value','Typical shipment value'],['freq','Frequency'],['dest','US destination'],['notes','Notes']].forEach(function(k){var v=(f.get(k[0])||'').trim();if(v)b+=k[1]+': '+v+'\n'});
+    $('#sumtxt').textContent=b;
+    mail='mailto:info@saldoraglobal.com?subject='+encodeURIComponent('IOR coverage request: '+(f.get('company')||''))+'&body='+encodeURIComponent(b);
+    $('#sumgo').href=mail;$('#sum').classList.add('show');$('#sum').scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'});
+  });
+  $('#sumcp').addEventListener('click',function(){var t=$('#sumtxt').textContent,btn=this;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){btn.textContent='Copied ✓'},function(){btn.textContent='Select and copy above'})});
 })();
 </script>
 
@@ -576,6 +797,14 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
 </div>
 <script>
 (function(){
+  // live h/m/s under the day countdown
+  var target=new Date('2027-01-05T00:00:00-05:00'),hms=document.getElementById('hms');
+  if(hms){var tick=function(){var ms=target-new Date();if(ms<=0){hms.textContent='';return}
+    var sec=Math.floor(ms/1000),hh=Math.floor(sec%86400/3600),mm=Math.floor(sec%3600/60),ss=sec%60;
+    var pad=function(x){return (x<10?'0':'')+x};
+    hms.innerHTML='plus <b>'+hh+'</b> hrs · <b>'+pad(mm)+'</b> min · <b>'+pad(ss)+'</b> sec';};
+    tick();setInterval(tick,1000);}
+  // chat assistant
   var panel=document.getElementById('chatpanel'),body=document.getElementById('chatbody'),
       chips=document.getElementById('chatchips'),form=document.getElementById('chatform'),
       text=document.getElementById('chattext'),opened=false;
@@ -586,7 +815,7 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
     {k:['dut','pre-fund','prefund','pay'],a:"You pre-fund the estimated duties and fees before your goods arrive. We pay CBP on arrival and send you an itemised statement showing exactly what CBP charged, what we paid, and our fee. Any difference is settled transparently."},
     {k:['us company','us entity','need a company','set up','incorporat'],a:"No — that's the point of the service. We act as the importer, so you can sell into the US without setting up a US entity."},
     {k:['who files','broker','file the entry','customs entry'],a:"Entries are filed by our licensed, CTPAT-validated customs broker partner. Saldora coordinates the full IOR service and is your single point of contact."},
-    {k:['goods','products','take','accept','wont','won\'t','restrict','counterfeit'],a:"We focus on premium, well-documented products — furniture, décor, textiles, leather goods and luxury categories. We don't act as IOR for counterfeit or restricted goods, or for shipments we can't verify."},
+    {k:['goods','products','take','accept','restrict','counterfeit'],a:"We focus on premium, well-documented products — furniture, décor, textiles, leather goods and luxury categories. We don't act as IOR for counterfeit or restricted goods, or for shipments we can't verify."},
     {k:['furniture','wood','lacey','luxury'],a:"High-value goods are our specialty. For wood furniture we collect Lacey Act species and country-of-harvest declarations before the goods sail, and we flag materials that may need CITES permits early. Valuation is checked carefully, because CBP looks closely at high-value entries."},
     {k:['record','five year','5 year','documents'],a:"Entry documents are kept for five years, as CBP requires, and are ready for any CBP request. Post-entry questions and corrections are handled promptly."},
     {k:['process','how it works','steps','start'],a:"Five steps: 1) Onboard — we verify your company and products and sign an IOR agreement. 2) Classify & quote — tariff codes, duty estimate and agency requirements in writing. 3) Pre-fund duties and our fee. 4) Clear — entry filed by our broker partner, duties paid. 5) Deliver & record — goods released to your warehouse or buyer, records kept five years."},
@@ -605,7 +834,7 @@ header:not(.scrolled){background:linear-gradient(180deg,rgba(7,21,40,.35),transp
     setTimeout(function(){t.remove();add(best?best.a:FALLBACK,'bot')},650);
   }
   function open(){panel.classList.add('open');if(!opened){opened=true;add("Hello — I'm the Saldora assistant. Ask me about the Importer of Record service, duties, or the January 5, 2027 rule.",'bot');
-    STARTERS.forEach(function(q){var c=document.createElement('button');c.className='chip';c.type='button';c.textContent=q;c.addEventListener('click',function(){add(q,'user');answer(q)});chips.appendChild(c)});}text.focus()}
+    STARTERS.forEach(function(q){var c=document.createElement('button');c.className='qchip';c.type='button';c.textContent=q;c.addEventListener('click',function(){add(q,'user');answer(q)});chips.appendChild(c)});}text.focus()}
   function close(){panel.classList.remove('open')}
   document.getElementById('chatbtn').addEventListener('click',function(){panel.classList.contains('open')?close():open()});
   document.getElementById('chatclose').addEventListener('click',close);
